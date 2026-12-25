@@ -106,7 +106,9 @@ const $=i=>document.getElementById(i),e=s=>String(s??'').replace(/[&<>"']/g,c=>'
 const MN='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
 const day=s=>{const[,b,c]=s.split('-');return +c+' '+MN[b-1]};
 const span=({from:a,to:c})=>{const y=c.slice(0,4);return a===c?day(c)+' '+y:(a.slice(0,7)===c.slice(0,7)?+a.slice(8):day(a)+(a.slice(0,4)===y?'':' '+a.slice(0,4)))+' - '+day(c)+' '+y};
-let B=[],lv='',dep='',q='',lim=PAGE;
+// A link ending in #significant, #notable or #changed opens the page filtered to that level.
+const fromUrl=()=>L.find(k=>'#'+k.toLowerCase()===location.hash.toLowerCase())||'';
+let B=[],lv=fromUrl(),dep='',q='',lim=PAGE;
 const all=()=>B.flatMap(b=>b.cards),cnt=f=>all().filter(f).length;
 // Sign-up address. While this is empty, sign-up boxes show only in the private preview.
 const SIGNUP='';
@@ -126,8 +128,9 @@ const T=all().length;$('ct').textContent=n===T?T+' changes':n+' of '+T;$('cl').h
 function head(){const b=B[0];$('bh').textContent='Changes: '+span(b);$('bb').textContent=b.blurb;
 $('bar').innerHTML=L.map((k,i)=>{const n=b.cards.filter(d=>d.level===k).length;return n?`<button data-l="${k}" style="flex:${n}"><i style="background:${col[i]}"></i><b>${n}</b><span>${k}</span></button>`:''}).join('');
 }
+addEventListener('hashchange',()=>{lv=fromUrl();lim=PAGE;if(B.length)draw()});
 $('lv').innerHTML=`<button class="ctl" data-l="">All</button>`+L.map(k=>`<button class="ctl" data-l="${k}">${k}</button>`).join('');
-const top=()=>{lim=PAGE;draw();const t=$('tools');if(t.getBoundingClientRect().top<=0)scrollTo(0,$('g').offsetTop-t.offsetHeight)};
+const top=()=>{lim=PAGE;try{history.replaceState(null,'',lv?'#'+lv.toLowerCase():location.pathname+location.search)}catch{}draw();const t=$('tools');if(t.getBoundingClientRect().top<=0)scrollTo(0,$('g').offsetTop-t.offsetHeight)};
 document.addEventListener('click',x=>{const b=x.target.closest('[data-l]'),c=x.target.closest('[data-d]');
 if(b){lv=lv===b.dataset.l?'':b.dataset.l;top()}
 else if(c){dep=c.dataset.d;$('df').value='';open(false);top();$('db').focus({preventScroll:true})}
@@ -143,6 +146,6 @@ $('more').onclick=()=>{lim+=PAGE;draw()};
 (async()=>{
 const get=async f=>{const r=await fetch('batches/'+f+'.json',{cache:'no-cache'});if(!r.ok)throw Error(f);return r.json()};
 try{const ix=await get('index');if(!ix.length){$('bh').textContent='The first changes are coming soon';$('tools').hidden=true;signup();return}
-B=[await get(ix[0])];head();draw();for(const f of ix.slice(1)){try{B.push(await get(f))}catch{}}if(ix.length>1)draw()}
+B=[await get(ix[0])];head();draw();if(lv&&$('g').getBoundingClientRect().top>innerHeight*.95)$('tools').scrollIntoView();for(const f of ix.slice(1)){try{B.push(await get(f))}catch{}}if(ix.length>1)draw()}
 catch{$('bh').textContent='The changes could not be loaded';$('bb').textContent='Please try again in a few minutes.'}})();
 }</script></body></html>
