@@ -111,9 +111,9 @@ const fromUrl=()=>L.find(k=>'#'+k.toLowerCase()===location.hash.toLowerCase())||
 let B=[],lv=fromUrl(),dep='',q='',lim=PAGE;
 const all=()=>B.flatMap(b=>b.cards),cnt=f=>all().filter(f).length;
 // Sign-up address. While this is empty, sign-up boxes show only in the private preview.
-const SIGNUP='';
+const SIGNUP='signup.html';
 const box=()=>`<section class="box su"><div><h2>Sign up for updates</h2><p>Get an email when new changes go up.</p></div><a>Sign up</a></section>`;
-function signup(){const on=!!(SIGNUP||B[0]?.draft);$('su1').hidden=$('ts').hidden=!on;document.querySelectorAll('.su a,#ts').forEach(a=>{if(SIGNUP){a.href=SIGNUP;a.target='_blank';a.rel='noopener'}else{a.title='Sign-up link to come'}});return on}
+function signup(){const on=!!(SIGNUP||B[0]?.draft);$('su1').hidden=$('ts').hidden=!on;document.querySelectorAll('.su a,#ts').forEach(a=>{if(SIGNUP){a.href=SIGNUP}else{a.title='Sign-up link to come'}});return on}
 function list(){const uniq=k=>[...new Set(all().map(d=>d[k]).filter(Boolean))].sort(),s=$('df').value.trim().toLowerCase(),row=(k,v)=>`<button data-d="${e(k+':'+v)}" aria-pressed="${dep===k+':'+v}"><span>${e(v)}</span><span class="mono">${cnt(d=>d[k]===v)}</span></button>`;
 const a=uniq('source').filter(v=>v.toLowerCase().includes(s)),b=uniq('agency').filter(v=>v.toLowerCase().includes(s));
 $('dl').innerHTML=(s?'':`<button data-d="" aria-pressed="${!dep}">All departments</button>`)+(a.length?'<h3>Websites</h3>'+a.map(v=>row('source',v)).join(''):'')+(b.length?'<h3>Agencies named on cards</h3>'+b.map(v=>row('agency',v)).join(''):'')+(a.length+b.length?'':'<h3>No department matches</h3>')}

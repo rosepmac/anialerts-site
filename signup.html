@@ -49,8 +49,10 @@ $('f').onsubmit=async x=>{x.preventDefault();const email=$('em').value.trim();
 if(!email||!$('em').checkValidity()){err('Enter a valid email address.');$('em').focus();return}
 if($('hp').value)return;
 $('go').disabled=true;$('go').textContent='Sending';err('');
-try{const t=await fetch(GHOST+'/members/api/integrity-token/');if(!t.ok)throw 0;
-const r=await fetch(GHOST+'/members/api/send-magic-link/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email,emailType:'signup',labels:[LIST],newsletters:[{name:LIST}],integrityToken:await t.text()})});
+// If Ghost has no newsletter with that name yet, save the person with the label only, on no newsletter.
+const send=async newsletters=>{const t=await fetch(GHOST+'/members/api/integrity-token/');if(!t.ok)throw 0;
+return fetch(GHOST+'/members/api/send-magic-link/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email,emailType:'signup',labels:[LIST],newsletters,integrityToken:await t.text()})})};
+try{let r=await send([{name:LIST}]);if(r.status===400)r=await send([]);
 if(!r.ok)throw 0;$('in').hidden=true;$('ok').hidden=false;$('ok').focus()}
 catch{err("That didn't go through. Please try again in a minute.")}
 $('go').disabled=false;$('go').textContent='Sign up'}
