@@ -1,0 +1,688 @@
+{
+ "id": "2026-12-16",
+ "from": "2026-11-28",
+ "to": "2026-12-16",
+ "blurb": "Victoria's change of government is showing up on its websites: Treaty, anti-racism and housing are gone from the Premier's department homepage, and victim support is no longer a listed portfolio. On AusTender, one Rheinmetall contract more than tripled, while a Canberra Airport lease dropped from $158.3m to $1.2m on paper.",
+ "draft": false,
+ "cards": [
+  {
+   "ids": [
+    "567824"
+   ],
+   "level": "Significant",
+   "source": "Vic Premier and Cabinet",
+   "agency": "",
+   "ref": "",
+   "headline": "Premier's department drops Treaty and anti-racism from its homepage",
+   "changed": "The \"Areas of focus\" section, featuring Victoria's Treaty, the anti-racism strategy and More homes for Victorians, was removed.",
+   "why": "The page changed on 30 November, two days after the state election.",
+   "date": "2026-11-30",
+   "link": "https://anialerts.com/link/fc694ef8289f4d61d0f69d4f6c02793b"
+  },
+  {
+   "ids": [
+    "578887"
+   ],
+   "level": "Significant",
+   "source": "Vic Justice",
+   "agency": "",
+   "ref": "",
+   "headline": "Victim support portfolio disappears from Victorian Justice page",
+   "changed": "Ministers for Victim Support and Crime Prevention no longer appear on the legislation page. Ten listed portfolios became seven.",
+   "why": "The page shows which minister answers for each of the state's justice laws.",
+   "date": "2026-12-12",
+   "link": "https://anialerts.com/link/9f0ef0b78e6d7d4935d295469ade526b"
+  },
+  {
+   "ids": [
+    "569111"
+   ],
+   "level": "Significant",
+   "source": "AusTender",
+   "agency": "Defence",
+   "ref": "CN4005625",
+   "headline": "Rheinmetall vehicle equipment contract more than triples to $199.7m",
+   "changed": "Contract value rose from $59.7m to $199.7m, and the end date moved from June 2026 to June 2029.",
+   "why": "It began at $14.6m in 2023, by limited tender with one supplier invited.",
+   "date": "2026-12-06",
+   "link": "https://anialerts.com/link/599813599fa6e7b46876310b699e6688"
+  },
+  {
+   "ids": [
+    "585866",
+    "572207",
+    "580167",
+    "572243",
+    "580168",
+    "585957",
+    "573375",
+    "573444",
+    "586016"
+   ],
+   "level": "Significant",
+   "source": "AusTender",
+   "agency": "Defence",
+   "ref": "CN3522193, CN3522126",
+   "headline": "Defence lease values swing by up to $157m",
+   "changed": "A Canberra Airport lease went from $158.3m to $1.2m. Another fell from $107.1m to $0.4m, then went back.",
+   "why": "Both were logged as administrative corrections, so AusTender's figure can depend on the day you look.",
+   "date": "2026-12-15",
+   "link": "https://anialerts.com/link/e9aed81d944975d5463379c89b0c9a4d"
+  },
+  {
+   "ids": [
+    "577618"
+   ],
+   "level": "Significant",
+   "source": "AusTender",
+   "agency": "Defence",
+   "ref": "CN3533145",
+   "headline": "Army combat vehicle contract climbs to $4.71b",
+   "changed": "Contract value rose from $4.68b to $4.71b.",
+   "why": "The Rheinmetall contract was originally listed at $4.12b in 2018.",
+   "date": "2026-12-06",
+   "link": "https://anialerts.com/link/876d34b507aa3846612115075f4c3ba0"
+  },
+  {
+   "ids": [
+    "584115"
+   ],
+   "level": "Notable",
+   "source": "Vic Premier and Cabinet",
+   "agency": "",
+   "ref": "",
+   "headline": "Victoria's First Peoples portfolio becomes Indigenous Affairs",
+   "changed": "In the department's portfolio list, \"First Peoples\" was replaced by \"Indigenous Affairs\".",
+   "why": "The branch doing the work is still listed under the First Peoples name.",
+   "date": "2026-12-14",
+   "link": "https://anialerts.com/link/ccd93e3b20fe98e2513c0c0a3d4ddbae"
+  },
+  {
+   "ids": [
+    "584113",
+    "585158",
+    "584208",
+    "584197",
+    "584182",
+    "584181"
+   ],
+   "level": "Notable",
+   "source": "Vic Premier and Cabinet",
+   "agency": "",
+   "ref": "",
+   "headline": "Two Victorian departments get new names",
+   "changed": "Jobs, Skills, Industry and Regions became Business, Investment and Skills. Families, Fairness and Housing became Human Services and Communities.",
+   "why": "The names are changing page by page, so old and new are both in use.",
+   "date": "2026-12-14",
+   "link": "https://anialerts.com/link/26e107c634248278b3d150418303ca7b"
+  },
+  {
+   "ids": [
+    "583570",
+    "583568",
+    "583565",
+    "583553",
+    "583547"
+   ],
+   "level": "Notable",
+   "source": "Vic Premier and Cabinet",
+   "agency": "",
+   "ref": "",
+   "headline": "Five Victorian ministers' final diaries published, lobbyists included",
+   "changed": "July to September diaries were published for Natalie Suleyman, Sonya Kilkenny, Melissa Horne, Jaclyn Symes and Gabrielle Williams.",
+   "why": "They record who met ministers, and flag registered lobbyists among them.",
+   "date": "2026-12-13",
+   "link": "https://anialerts.com/link/2172ea779d6041ec191a99b12323126b"
+  },
+  {
+   "ids": [
+    "582825"
+   ],
+   "level": "Notable",
+   "source": "Vic Premier and Cabinet",
+   "agency": "Transport and Planning",
+   "ref": "",
+   "headline": "Transport department spent $35.6m on consultants",
+   "changed": "The 2025-26 consultancy list was published, showing 152 engagements worth $35.6m excluding GST.",
+   "why": "It names each firm and the work it was hired for. Deloitte, EY, KPMG and Aurecon are among them.",
+   "date": "2026-12-13",
+   "link": "https://anialerts.com/link/bfba530fdfae7402090ce35207ce11b0"
+  },
+  {
+   "ids": [
+    "584178"
+   ],
+   "level": "Notable",
+   "source": "Vic Premier and Cabinet",
+   "agency": "Education",
+   "ref": "",
+   "headline": "Four north-east Victorian schools listed as closing or relocating",
+   "changed": "Osbornes Flat and Wooragee primary schools were listed as relocating, and St Joseph's in Chiltern and Beechworth as closed.",
+   "why": "All four are small-town schools in the same corner of the state.",
+   "date": "2026-12-14",
+   "link": "https://anialerts.com/link/6d6daea08ebf7d53161bc84d7ea47a84"
+  },
+  {
+   "ids": [
+    "581705",
+    "581704"
+   ],
+   "level": "Notable",
+   "source": "Vic Premier and Cabinet",
+   "agency": "Social Services Regulator",
+   "ref": "",
+   "headline": "Mental health training made mandatory in supported residences",
+   "changed": "A notice was published requiring providers, support coordinators and managers to complete mental health training from 25 November 2026.",
+   "why": "A second notice sets at least 40 hours of training over three years for support coordinators.",
+   "date": "2026-12-13",
+   "link": "https://anialerts.com/link/40f03a5160ad60607c3ddcc80d9ae4a0"
+  },
+  {
+   "ids": [
+    "583421"
+   ],
+   "level": "Notable",
+   "source": "Vic Premier and Cabinet",
+   "agency": "Transport and Planning",
+   "ref": "",
+   "headline": "Fishermans Bend builders face new metro tunnel limits",
+   "changed": "An information sheet was published on rules requiring a planning permit for foundations deeper than four metres.",
+   "why": "The rules protect the route of a future rail tunnel, and restrict structures deeper than 15 metres.",
+   "date": "2026-12-13",
+   "link": "https://anialerts.com/link/d06ea3f06559fcd4537b0185d2ef7276"
+  },
+  {
+   "ids": [
+    "582085"
+   ],
+   "level": "Notable",
+   "source": "Vic Premier and Cabinet",
+   "agency": "Education",
+   "ref": "",
+   "headline": "Victoria sets 10-year First Nations education strategy",
+   "changed": "The Marrung 2026-2036 strategy was published, building on the 2016-2026 plan.",
+   "why": "It sets priorities for Koorie learners, including workforce, languages and curriculum.",
+   "date": "2026-12-13",
+   "link": "https://anialerts.com/link/415d84dd76df493fa8dce15616f68571"
+  },
+  {
+   "ids": [
+    "568600"
+   ],
+   "level": "Notable",
+   "source": "Vic Jobs and Skills",
+   "agency": "",
+   "ref": "",
+   "headline": "Jobs department drops \"Aboriginal inclusion\" from policy page",
+   "changed": "\"Aboriginal inclusion\" was removed from the description of policies the department administers.",
+   "why": "The same line still names the department's other example, protected disclosures.",
+   "date": "2026-12-06",
+   "link": "https://anialerts.com/link/3b583aa4095a8566f0800faf14e67589"
+  },
+  {
+   "ids": [
+    "568379"
+   ],
+   "level": "Notable",
+   "source": "Vic Treasury and Finance",
+   "agency": "",
+   "ref": "",
+   "headline": "Labor's public service cap would have saved nothing",
+   "changed": "Treasury published a costing that put savings at $0 over the four years to 2029-30.",
+   "why": "It found back-office staff numbers had already fallen since June 2025, the level the cap would use.",
+   "date": "2026-11-30",
+   "link": "https://anialerts.com/link/d067084fb49b0581ec59f73fa6941f4b"
+  },
+  {
+   "ids": [
+    "567823"
+   ],
+   "level": "Notable",
+   "source": "Vic Treasury and Finance",
+   "agency": "",
+   "ref": "",
+   "headline": "Victorian Treasury posts 120 Labor election costing documents",
+   "changed": "A section titled \"Election policy costings\" was added to the election page.",
+   "why": "The documents set Labor's own estimates beside Treasury's assessment of each promise.",
+   "date": "2026-11-28",
+   "link": "https://anialerts.com/link/56aac7912609b94532c042220bd36905"
+  },
+  {
+   "ids": [
+    "568509"
+   ],
+   "level": "Notable",
+   "source": "Vic Justice",
+   "agency": "",
+   "ref": "",
+   "headline": "Victorian Justice Department gets a new secretary",
+   "changed": "Phoebe Dunn replaced Emma Cassar as Secretary in the board and structure lists.",
+   "why": "The secretary is the department's most senior public servant.",
+   "date": "2026-12-02",
+   "link": "https://anialerts.com/link/a0df8cf97d632befb1a293e37a943f7b"
+  },
+  {
+   "ids": [
+    "571962"
+   ],
+   "level": "Notable",
+   "source": "AusTender",
+   "agency": "Defence",
+   "ref": "CN4120758",
+   "headline": "MSS Security's Defence base contract rises to $1.17b",
+   "changed": "Contract value rose from $1.13b to $1.17b.",
+   "why": "Even after the rise, the base services contract sits below its original $1.19b.",
+   "date": "2026-12-06",
+   "link": "https://anialerts.com/link/f19dfeb99804bd6832777adfd77f4aff"
+  },
+  {
+   "ids": [
+    "573720"
+   ],
+   "level": "Notable",
+   "source": "AusTender",
+   "agency": "Defence",
+   "ref": "CN3934887",
+   "headline": "Defence jammer contract nears $1b and becomes \"war weapons\"",
+   "changed": "Contract value rose from $923m to $964m, and the category changed from \"Aircraft\" to \"Conventional war weapons\".",
+   "why": "The contract covers aircraft component upgrades under the NGJ Cooperative Program.",
+   "date": "2026-12-06",
+   "link": "https://anialerts.com/link/44a05d37264b76741a81353ddf83ab49"
+  },
+  {
+   "ids": [
+    "575495"
+   ],
+   "level": "Notable",
+   "source": "AusTender",
+   "agency": "Defence",
+   "ref": "CN3710009",
+   "headline": "Boeing aircraft contract rises to $859.7m",
+   "changed": "Contract value rose from $843.4m to $859.7m.",
+   "why": "The aircraft sustainment work was awarded to Boeing Defence Australia by limited tender.",
+   "date": "2026-12-06",
+   "link": "https://anialerts.com/link/7d2ad726ffc55209b1b7983c048e8ba3"
+  },
+  {
+   "ids": [
+    "575263"
+   ],
+   "level": "Notable",
+   "source": "AusTender",
+   "agency": "Defence",
+   "ref": "CN3834199",
+   "headline": "CAE simulator contract grows $38.7m, runs to 2032",
+   "changed": "Contract value rose from $320.3m to $358.9m, and the end date moved from March 2031 to March 2032.",
+   "why": "An amendment in August had cut the contract by $12.6m.",
+   "date": "2026-12-06",
+   "link": "https://anialerts.com/link/48c0d687aa6fe81f6ead7c7662947efa"
+  },
+  {
+   "ids": [
+    "575747"
+   ],
+   "level": "Notable",
+   "source": "AusTender",
+   "agency": "Defence",
+   "ref": "CN4071951",
+   "headline": "Defence insurance bill rises $39m to $177.8m",
+   "changed": "The value of Marsh's contract rose from $138.8m to $177.8m.",
+   "why": "It covers insurance for structures, property and possessions, and can be extended to 2029.",
+   "date": "2026-12-06",
+   "link": "https://anialerts.com/link/7aae36915506a7cdd2aeb9e52219de48"
+  },
+  {
+   "ids": [
+    "576261",
+    "580857"
+   ],
+   "level": "Notable",
+   "source": "AusTender",
+   "agency": "Defence",
+   "ref": "CN3943673",
+   "headline": "Defence trims $45.9m from naval ship support contract",
+   "changed": "Contract value fell from $204.1m to $196.7m, then to $158.2m.",
+   "why": "Both cuts were logged as variations to the contract value, not as corrections.",
+   "date": "2026-12-06",
+   "link": "https://anialerts.com/link/9c0023167848a4fd0ce08fedffe2f302"
+  },
+  {
+   "ids": [
+    "580818"
+   ],
+   "level": "Notable",
+   "source": "AusTender",
+   "agency": "Defence",
+   "ref": "CN3951963",
+   "headline": "Thales contract jumps from $9.8m to $25.2m",
+   "changed": "Contract value rose from $9.8m to $25.2m, and the end date moved from July 2027 to December 2028.",
+   "why": "Defence logged it as an option or extension built into the original contract.",
+   "date": "2026-12-12",
+   "link": "https://anialerts.com/link/7934d35543f3957fa50a68235bc0b15f"
+  },
+  {
+   "ids": [
+    "580445"
+   ],
+   "level": "Notable",
+   "source": "AusTender",
+   "agency": "Defence",
+   "ref": "CN4138262",
+   "headline": "Evaluation contract more than doubles to $18.9m",
+   "changed": "The value of Omni Executive's contract rose from $8.7m to $18.9m, and the end date moved from February 2027 to February 2029.",
+   "why": "It was awarded by limited tender, with three suppliers invited.",
+   "date": "2026-12-12",
+   "link": "https://anialerts.com/link/fa1ab53c5a1d317b53e95411a0957b8f"
+  },
+  {
+   "ids": [
+    "569469",
+    "579109"
+   ],
+   "level": "Notable",
+   "source": "AusTender",
+   "agency": "Whole of government",
+   "ref": "SON3751667",
+   "headline": "Government consulting panel swells to 592 firms",
+   "changed": "Suppliers on the panel rose from 437 to 592, and the end date moved from September 2027 to September 2029.",
+   "why": "Agencies use the Management Advisory Services panel to hire consultants.",
+   "date": "2026-12-06",
+   "link": "https://anialerts.com/link/89289d0071367fce16f647fef847e0c2"
+  },
+  {
+   "ids": [
+    "583831"
+   ],
+   "level": "Notable",
+   "source": "AusTender",
+   "agency": "Foreign Affairs and Trade",
+   "ref": "DFAT-1064",
+   "headline": "DFAT seeks operator for $60m Timor-Leste labour program",
+   "changed": "An expression of interest was published for a five-year labour mobility and skills program.",
+   "why": "It aims to open up more jobs for Timorese people, at home and in Australia.",
+   "date": "2026-12-13",
+   "link": "https://anialerts.com/link/389215cc7a51a98d90a41e79f8e113d2"
+  },
+  {
+   "ids": [
+    "581437"
+   ],
+   "level": "Notable",
+   "source": "AusTender",
+   "agency": "Defence",
+   "ref": "",
+   "headline": "Defence plans solar farm to power space radar",
+   "changed": "An expression of interest was published for a solar farm and battery system at Naval Communication Station Harold E. Holt, WA.",
+   "why": "It would power the Deep Space Advanced Radar Capability, at an estimated $80m to $100m.",
+   "date": "2026-12-13",
+   "link": "https://anialerts.com/link/e9779315e95c5b4aedd677189593eb80"
+  },
+  {
+   "ids": [
+    "581471"
+   ],
+   "level": "Notable",
+   "source": "AusTender",
+   "agency": "Defence",
+   "ref": "EST02151",
+   "headline": "Four firms shortlisted for $200m-plus Harold E Holt rebuild",
+   "changed": "A notice said four companies had been shortlisted, with a tender due in the second quarter of 2027.",
+   "why": "The project would replace ageing infrastructure at the WA naval communications base.",
+   "date": "2026-12-13",
+   "link": "https://anialerts.com/link/306d476f9517b3175d4b60f13a4fd456"
+  },
+  {
+   "ids": [
+    "568576"
+   ],
+   "level": "Notable",
+   "source": "AusTender",
+   "agency": "Industry, Science and Resources",
+   "ref": "",
+   "headline": "Northern Endeavour clean-up tender deadline pushed to January",
+   "changed": "The closing date moved from 6 November 2026 to 4 January 2027.",
+   "why": "The tender covers recovering subsea equipment from the Laminaria and Corallina oil and gas fields.",
+   "date": "2026-12-06",
+   "link": "https://anialerts.com/link/bd11178e6063b737e1852efd9c10872a"
+  },
+  {
+   "ids": [
+    "581499"
+   ],
+   "level": "Notable",
+   "source": "AusTender",
+   "agency": "Defence",
+   "ref": "",
+   "headline": "Defence expects no external workforce tenders before February",
+   "changed": "A notice said Defence is developing a new external workforce model, with no procurement expected before February 2027.",
+   "why": "It says no commitment has been made to go to market at all.",
+   "date": "2026-12-13",
+   "link": "https://anialerts.com/link/d19f14c1525ae8b38717130cb50b4d68"
+  },
+  {
+   "ids": [
+    "567885"
+   ],
+   "level": "Changed",
+   "source": "Vic Treasury and Finance",
+   "agency": "",
+   "ref": "",
+   "headline": "Treasury clears its ministers page after the election",
+   "changed": "Details of three ministers were replaced by a note that portfolios would be added once Cabinet was sworn in.",
+   "why": "It marks the change of ministers after the 28 November election.",
+   "date": "2026-11-30",
+   "link": "https://anialerts.com/link/1decd952c6cc11af5e74d427301100c7"
+  },
+  {
+   "ids": [
+    "585710"
+   ],
+   "level": "Changed",
+   "source": "Vic Treasury and Finance",
+   "agency": "",
+   "ref": "",
+   "headline": "Victoria promises simpler risk rules from 2027-28",
+   "changed": "The page now describes a revised risk framework with a more practical, streamlined approach.",
+   "why": "Agencies are told to keep using the 2026-27 framework for now.",
+   "date": "2026-12-15",
+   "link": "https://anialerts.com/link/49ce7171a1af7de47e739632a9ed4161"
+  },
+  {
+   "ids": [
+    "568559",
+    "568558",
+    "568557",
+    "568555"
+   ],
+   "level": "Changed",
+   "source": "Vic Treasury and Finance",
+   "agency": "",
+   "ref": "",
+   "headline": "Treasury removes cladding register from construction pages",
+   "changed": "The Residential Cladding Rectification Register was removed from pages on hiring construction suppliers.",
+   "why": "Cladding rectification is now listed only as a service, not as building works.",
+   "date": "2026-12-04",
+   "link": "https://anialerts.com/link/58c281a4046fed888df62411263f9ece"
+  },
+  {
+   "ids": [
+    "584180",
+    "584177"
+   ],
+   "level": "Changed",
+   "source": "Vic Premier and Cabinet",
+   "agency": "",
+   "ref": "",
+   "headline": "Child safety training now in force for clearance holders",
+   "changed": "\"Will be introduced from 19 October 2026\" became \"was introduced on 19 October 2026\".",
+   "why": "The training is mandatory for people with a Working with Children clearance.",
+   "date": "2026-12-14",
+   "link": "https://anialerts.com/link/242dfd2d2401329e76740f6f697ec5ed"
+  },
+  {
+   "ids": [
+    "584130",
+    "584131",
+    "584128",
+    "584154",
+    "584155",
+    "584156"
+   ],
+   "level": "Changed",
+   "source": "Vic Premier and Cabinet",
+   "agency": "Transport and Planning",
+   "ref": "",
+   "headline": "Transport department publishes child safety rules for contractors",
+   "changed": "Six child safety documents were published, including a policy, a contractor toolkit and a reportable conduct procedure.",
+   "why": "The toolkit sets mandatory requirements for anyone working with or for the department.",
+   "date": "2026-12-14",
+   "link": "https://anialerts.com/link/693a7c1d21fd7d07050a6c7a3a28759c"
+  },
+  {
+   "ids": [
+    "583033"
+   ],
+   "level": "Changed",
+   "source": "Vic Premier and Cabinet",
+   "agency": "",
+   "ref": "",
+   "headline": "Forty Victorian liquor licences carry demerit points",
+   "changed": "A register dated 4 December was published, listing 40 licences with 44 points between them.",
+   "why": "Points last three years and can lead to suspensions of 24 hours to 28 days.",
+   "date": "2026-12-13",
+   "link": "https://anialerts.com/link/85c16683e08e97083c712162241b6d14"
+  },
+  {
+   "ids": [
+    "585310",
+    "585311"
+   ],
+   "level": "Changed",
+   "source": "Vic Premier and Cabinet",
+   "agency": "Education",
+   "ref": "",
+   "headline": "Two programs cut from kindergarten funding menu",
+   "changed": "MOVERS and Nurture in Nature were removed from the school readiness funding menu.",
+   "why": "The menu lists programs kindergartens can choose from when spending this funding.",
+   "date": "2026-12-15",
+   "link": "https://anialerts.com/link/f8701ceed14236b556ef1952b13e35b5"
+  },
+  {
+   "ids": [
+    "584116"
+   ],
+   "level": "Changed",
+   "source": "Vic Premier and Cabinet",
+   "agency": "",
+   "ref": "",
+   "headline": "Gippsland drought support replaced by mental health program",
+   "changed": "A drought grant for East and Central Gippsland was replaced by a wellbeing program for small business owners.",
+   "why": "The drought grant covered businesses in East Gippsland and Wellington shires.",
+   "date": "2026-12-14",
+   "link": "https://anialerts.com/link/afbd55d809c2fddc46ed89dfc3a80d94"
+  },
+  {
+   "ids": [
+    "579649"
+   ],
+   "level": "Changed",
+   "source": "Vic Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Victoria releases 10-year palliative care plan",
+   "changed": "The Palliative and End-of-life Care Framework 2026-36 was published.",
+   "why": "It puts more weight on care at home, and on conditions beyond cancer.",
+   "date": "2026-12-12",
+   "link": "https://anialerts.com/link/3457026cff3cefafcd12f4d438296658"
+  },
+  {
+   "ids": [
+    "579927"
+   ],
+   "level": "Changed",
+   "source": "Vic Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Victorian COVID-19 cases up 17% in a week",
+   "changed": "The 11 December respiratory report was published, showing COVID-19 notifications up 17%.",
+   "why": "Activity was still described as low. Flu notifications fell 13% in the same week.",
+   "date": "2026-12-12",
+   "link": "https://anialerts.com/link/2e569f2a0e0090081fd736779dbd8812"
+  },
+  {
+   "ids": [
+    "578601"
+   ],
+   "level": "Changed",
+   "source": "Vic Justice",
+   "agency": "",
+   "ref": "",
+   "headline": "Youth justice night shift ad swaps \"security\" for communication",
+   "changed": "The night shift is no longer called \"security-focused\". The ad now asks for \"excellent verbal communication skills\".",
+   "why": "The page also puts more emphasis on how challenging the work is.",
+   "date": "2026-12-12",
+   "link": "https://anialerts.com/link/557a1870053a9d06de9adbffc0e1e60d"
+  },
+  {
+   "ids": [
+    "575527"
+   ],
+   "level": "Changed",
+   "source": "AusTender",
+   "agency": "",
+   "ref": "SON3726074",
+   "headline": "Oracle's standing offer with government ends",
+   "changed": "Oracle moved from current to previous suppliers when its deed ended on 24 November 2026.",
+   "why": "The notice now lists no active suppliers.",
+   "date": "2026-12-06",
+   "link": "https://anialerts.com/link/8d358ef20259b4025ce482df58010220"
+  },
+  {
+   "ids": [
+    "572025"
+   ],
+   "level": "Changed",
+   "source": "AusTender",
+   "agency": "",
+   "ref": "SON3945937",
+   "headline": "Anduril joins government supplier panel as TPG leaves",
+   "changed": "Anduril Australia was added from 11 November 2026, and TPG Network moved to previous suppliers.",
+   "why": "Agencies can buy from suppliers on a standing offer on terms already agreed.",
+   "date": "2026-12-06",
+   "link": "https://anialerts.com/link/26d4ccc7eb10bf34e492c4184efa4acc"
+  },
+  {
+   "ids": [
+    "576331",
+    "569546",
+    "568575"
+   ],
+   "level": "Changed",
+   "source": "AusTender",
+   "agency": "Defence",
+   "ref": "CN4126058",
+   "headline": "Defence warship contracts move to its maritime sustainment division",
+   "changed": "The contact changed from \"Major Surface Combatants and Combat Systems Division\" to \"Maritime Sustainment Division\".",
+   "why": "It suggests a reorganisation, though the notices don't say so.",
+   "date": "2026-12-06",
+   "link": "https://anialerts.com/link/c7dd5f7aefb652d97bb29a8cd189fa39"
+  },
+  {
+   "ids": [
+    "585832",
+    "585939",
+    "585936",
+    "585904"
+   ],
+   "level": "Changed",
+   "source": "AusTender",
+   "agency": "Defence",
+   "ref": "",
+   "headline": "Defence building maintenance contracts extended to 2030",
+   "changed": "Several contracts' end dates moved to 30 June 2030, from June 2026 or June 2027.",
+   "why": "The June 2026 contracts were already past their listed end date.",
+   "date": "2026-12-15",
+   "link": "https://anialerts.com/link/f8698b0088a87c095f44d1d060b3e5a5"
+  }
+ ]
+}
