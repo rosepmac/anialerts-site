@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en-AU"><head><meta charset="utf-8">
+<title>Sign up for ANI Alerts</title>
+<meta name="claude:search" content="The sign-up page for ANI Alerts. Readers enter an email address to hear when new Australian government website changes go up. Navy page with a large headline, an email form and three colour blocks explaining the levels. Also known as a newsletter subscribe page.">
+<meta name="description" content="Get an email when new changes to Australian government websites go up.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--red:#c0392b;--navy:#111c2e;--grey:#aab3c3;--bg:#f3f5f9}
+*{box-sizing:border-box;min-width:0}
+html{height:100%}
+body{margin:0;min-height:100%;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);background:var(--navy);color:#fff;font:17px/1.5 'Space Grotesk',system-ui,sans-serif}
+.l{padding:clamp(24px,4vw,56px);display:flex;flex-direction:column;justify-content:space-between;gap:48px}
+.l>a{color:#fff;font-weight:700;font-size:22px;text-decoration:none}
+h1{margin:0 0 18px;font-size:clamp(38px,5.4vw,68px);line-height:1.02;letter-spacing:-.025em;text-wrap:balance}
+.l p{margin:0;max-width:46ch;color:#dfe4ec}
+form{margin:30px 0 12px;display:flex;max-width:560px}
+input[type=email]{flex:1;min-height:58px;border:0;border-radius:0;padding:0 18px;font:inherit;background:#fff;color:var(--navy)}
+input::placeholder{color:#667085}
+button{min-height:58px;border:0;border-radius:0;padding:0 28px;font:inherit;font-weight:700;background:var(--red);color:#fff;cursor:pointer;white-space:nowrap}
+button:hover{background:#a93226}button:disabled{opacity:.7;cursor:default}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.l p.s{font-size:15px}.l p#er{color:#ffc9c2;font-weight:500;margin-top:12px}
+#ok h2{margin:30px 0 8px;font-size:clamp(26px,3vw,36px);line-height:1.1}#ok p+p{margin-top:12px}
+.hp{position:absolute;left:-9999px}
+.r{display:grid;grid-template-rows:1fr 1.35fr 1fr;color:#fff}
+.r div{padding:clamp(20px,2.6vw,36px);display:flex;flex-direction:column;justify-content:flex-end}
+.r h2{margin:0 0 4px;font-size:clamp(24px,2.6vw,34px);line-height:1.1;letter-spacing:-.01em}.r p{margin:0;max-width:32ch}
+.r div:nth-child(1){background:var(--red)}.r div:nth-child(2){background:#22314b}.r div:nth-child(3){background:var(--grey);color:var(--navy)}
+[hidden]{display:none!important}
+@media(max-width:760px){body{grid-template-columns:minmax(0,1fr)}.r{grid-template-rows:none}.r div{padding:22px 24px}}
+@media(max-width:480px){form{flex-direction:column;gap:10px}button{width:100%}input[type=email]{flex:none}}
+</style></head><body>
+<main class="l"><a href="./">ANI Alerts</a>
+<div><h1>Know when government pages change</h1>
+<div id="in"><p>Get an email when new changes go up: what was added, reworded or removed, and why it matters.</p>
+<form id="f" novalidate><input id="em" type="email" name="email" autocomplete="email" placeholder="Your email address" aria-label="Email address" aria-describedby="er" required><input class="hp" id="hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true"><button id="go">Sign up</button></form>
+<p class="s">Unsubscribe at any time.</p><p id="er" aria-live="polite"></p></div>
+<div id="ok" tabindex="-1" hidden><h2>Check your inbox</h2><p>We've sent you a link. Click it to confirm your sign-up.</p><p class="s">Already get FOI Weekly? You may be sent a sign-in link instead. Use it, then turn on ANI Alerts in your account settings.</p></div></div>
+<p class="s">ANI is an independent tool that tracks changes to Australian government websites.</p></main>
+<aside class="r"><div><h2>Significant</h2><p>Could stand alone as a news story.</p></div><div><h2>Notable</h2><p>Matters to a reporter on that beat.</p></div><div><h2>Changed</h2><p>Worth having on the record.</p></div></aside>
+<script>{
+// Sends sign-ups to Ghost the same way Ghost's own forms do. The newsletter name must match Ghost exactly.
+const GHOST='https://record-radar-foi-weekly.ghost.io',LIST='ANI Alerts';
+const $=i=>document.getElementById(i),err=t=>{$('er').textContent=t};
+$('em').oninput=()=>err('');
+$('f').onsubmit=async x=>{x.preventDefault();const email=$('em').value.trim();
+if(!email||!$('em').checkValidity()){err('Enter a valid email address.');$('em').focus();return}
+if($('hp').value)return;
+$('go').disabled=true;$('go').textContent='Sending';err('');
+try{const t=await fetch(GHOST+'/members/api/integrity-token/');if(!t.ok)throw 0;
+const r=await fetch(GHOST+'/members/api/send-magic-link/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email,emailType:'signup',labels:[LIST],newsletters:[{name:LIST}],integrityToken:await t.text()})});
+if(!r.ok)throw 0;$('in').hidden=true;$('ok').hidden=false;$('ok').focus()}
+catch{err("That didn't go through. Please try again in a minute.")}
+$('go').disabled=false;$('go').textContent='Sign up'}
+}</script></body></html>
