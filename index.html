@@ -105,7 +105,7 @@ const L=['Significant','Notable','Changed'],col=['var(--red)','var(--navy)','var
 const $=i=>document.getElementById(i),e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const MN='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
 const day=s=>{const[,b,c]=s.split('-');return +c+' '+MN[b-1]};
-const span=({from:a,to:c})=>{const y=c.slice(0,4);return a===c?day(c)+' '+y:(a.slice(0,7)===c.slice(0,7)?+a.slice(8):day(a)+(a.slice(0,4)===y?'':' '+a.slice(0,4)))+' to '+day(c)+' '+y};
+const span=({from:a,to:c})=>{const y=c.slice(0,4);return a===c?day(c)+' '+y:(a.slice(0,7)===c.slice(0,7)?+a.slice(8):day(a)+(a.slice(0,4)===y?'':' '+a.slice(0,4)))+' - '+day(c)+' '+y};
 let B=[],lv='',dep='',q='',lim=PAGE;
 const all=()=>B.flatMap(b=>b.cards),cnt=f=>all().filter(f).length;
 // Sign-up address. While this is empty, sign-up boxes show only in the private preview.
@@ -118,12 +118,12 @@ $('dl').innerHTML=(s?'':`<button data-d="" aria-pressed="${!dep}">All department
 const card=d=>`<article><div class="h ${d.level[0]}"><div class="mono"><span>${e(d.source)}${d.agency?', '+e(d.agency):''}<br>${e(d.level)}</span><time datetime="${e(d.date)}">${day(d.date)}</time></div><h3>${e(d.headline.replace(/-/g,'\u2011'))}</h3></div><div class="t"><p><strong>What changed:</strong> ${e(d.changed)}</p><p><strong>Why it matters:</strong> ${e(d.why)}</p><div class="f"><a href="${e(d.link)}" target="_blank" rel="noopener" aria-label="See the change: ${e(d.headline)}">See the change</a>${d.ref?`<span class="mono">${e(d.ref)}</span>`:''}</div></div></article>`;
 function draw(){const i=dep.indexOf(':'),k=dep.slice(0,i),v=dep.slice(i+1),on=!!(lv||dep||q);
 const hit=d=>(!lv||d.level===lv)&&(!dep||d[k]===v)&&(!q||[d.headline,d.changed,d.why,d.source,d.agency,d.ref].join(' ').toLowerCase().includes(q));
-let n=0,h='';B.forEach((b,x)=>{const r=b.cards.filter(hit),t=r.slice(0,Math.max(0,lim-n));if(t.length){if(x)h+=`<div class="old"><h2>${span(b)}</h2>${on?'':`<p>${e(b.blurb)}</p>`}</div>`;h+=t.map(d=>card(d)).join('');if(!on&&t.length===r.length&&(SIGNUP||B[0].draft))h+=box()}n+=r.length});
+let n=0,h='';B.forEach((b,x)=>{const r=b.cards.filter(hit),t=r.slice(0,Math.max(0,lim-n));if(t.length){if(x)h+=`<div class="old"><h2>Changes: ${span(b)}</h2>${on?'':`<p>${e(b.blurb)}</p>`}</div>`;h+=t.map(d=>card(d)).join('');if(!on&&t.length===r.length&&(SIGNUP||B[0].draft))h+=box()}n+=r.length});
 $('g').innerHTML=h||'<p class="none">Nothing matches those filters. Try clearing one.</p>';signup();$('more').hidden=n<=lim;
 document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===lv)));
 $('bar').classList.toggle('on',!!lv);$('db').firstElementChild.textContent=dep?v:'All departments';
 const T=all().length;$('ct').textContent=n===T?T+' changes':n+' of '+T;$('cl').hidden=!on;list()}
-function head(){const b=B[0];$('bh').textContent=span(b);$('bb').textContent=b.blurb;
+function head(){const b=B[0];$('bh').textContent='Changes: '+span(b);$('bb').textContent=b.blurb;
 $('bar').innerHTML=L.map((k,i)=>{const n=b.cards.filter(d=>d.level===k).length;return n?`<button data-l="${k}" style="flex:${n}"><i style="background:${col[i]}"></i><b>${n}</b><span>${k}</span></button>`:''}).join('');
 }
 $('lv').innerHTML=`<button class="ctl" data-l="">All</button>`+L.map(k=>`<button class="ctl" data-l="${k}">${k}</button>`).join('');
