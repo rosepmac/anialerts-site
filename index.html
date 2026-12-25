@@ -103,9 +103,9 @@ footer h2{color:#fff;font-size:18px;margin:0 0 6px}footer p{margin:0}
 <script>{
 const L=['Significant','Notable','Changed'],col=['var(--red)','var(--navy)','var(--grey)'],PAGE=50;
 const $=i=>document.getElementById(i),e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const MN='January February March April May June July August September October November December'.split(' ');
-const day=(s,y)=>{const[a,b,c]=s.split('-');return +c+' '+(y?MN[b-1]+' '+a:MN[b-1].slice(0,3))};
-const span=b=>{const[a,c]=[b.from,b.to];return a===c?day(c,1):(a.slice(0,4)===c.slice(0,4)?day(a,1).replace(/ \d{4}$/,''):day(a,1))+' to '+day(c,1)};
+const MN='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
+const day=s=>{const[,b,c]=s.split('-');return +c+' '+MN[b-1]};
+const span=({from:a,to:c})=>{const y=c.slice(0,4);return a===c?day(c)+' '+y:(a.slice(0,7)===c.slice(0,7)?+a.slice(8):day(a)+(a.slice(0,4)===y?'':' '+a.slice(0,4)))+' to '+day(c)+' '+y};
 let B=[],lv='',dep='',q='',lim=PAGE;
 const all=()=>B.flatMap(b=>b.cards),cnt=f=>all().filter(f).length;
 // Sign-up address. While this is empty, sign-up boxes show only in the private preview.
@@ -123,7 +123,7 @@ $('g').innerHTML=h||'<p class="none">Nothing matches those filters. Try clearing
 document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===lv)));
 $('bar').classList.toggle('on',!!lv);$('db').firstElementChild.textContent=dep?v:'All departments';
 const T=all().length;$('ct').textContent=n===T?T+' changes':n+' of '+T;$('cl').hidden=!on;list()}
-function head(){const b=B[0];$('bh').textContent='Changes found '+span(b);$('bb').textContent=b.blurb;
+function head(){const b=B[0];$('bh').textContent=span(b);$('bb').textContent=b.blurb;
 $('bar').innerHTML=L.map((k,i)=>{const n=b.cards.filter(d=>d.level===k).length;return n?`<button data-l="${k}" style="flex:${n}"><i style="background:${col[i]}"></i><b>${n}</b><span>${k}</span></button>`:''}).join('');
 }
 $('lv').innerHTML=`<button class="ctl" data-l="">All</button>`+L.map(k=>`<button class="ctl" data-l="${k}">${k}</button>`).join('');
