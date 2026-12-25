@@ -18,7 +18,6 @@ a{color:inherit;text-underline-offset:3px}button,input{font:inherit;color:inheri
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
 <style>
-.note{background:#fff;border-bottom:1px solid #d5dae4;padding-block:10px}.note .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px}#tx{width:100%;min-height:70px}
 .top{background:var(--navy);color:#fff}
 .top header{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 24px;padding-block:20px}
 .top header b{font-size:22px}
@@ -26,7 +25,16 @@ a{color:inherit;text-underline-offset:3px}button,input{font:inherit;color:inheri
 .hero h1{margin:0;font-size:clamp(34px,5.2vw,56px);line-height:1.04;letter-spacing:-.02em;font-weight:700;text-wrap:balance}
 .hero p{margin:0;max-width:54ch;color:#dfe4ec}.hero p+p{margin-top:12px}.hero strong{color:#fff;font-size:19px;line-height:1.35}
 </style>
-<div class="note" id="draft" hidden><div class="w"><span><strong>Private preview.</strong> Tick each card once you have checked it against the source.</span> <button id="cp" class="ctl"></button><textarea id="tx" readonly hidden aria-label="Checked cards"></textarea></div></div>
+<style>
+.su a,#ts{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;font-weight:700;text-decoration:none;white-space:nowrap}
+#su1{background:var(--grey)}#su1 .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding-block:10px}
+#su1 a,#ts{background:var(--navy);color:#fff}
+.box{grid-column:1/-1;background:var(--navy);color:#fff;padding:28px clamp(20px,4vw,40px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 32px}
+.box h2{margin:0 0 4px;font-size:clamp(24px,3vw,32px);line-height:1.1}.box p{margin:0;color:#dfe4ec}.box a{background:#fff;color:var(--navy)}
+#ts{margin-left:auto}#ts:not([hidden])~#ct{margin-left:0}
+@media(max-width:960px){#ts{display:none!important}}
+</style>
+<div class="su" id="su1" hidden><div class="w"><span><strong>Sign up for updates.</strong> Get an email when new changes go up.</span><a>Sign up</a></div></div>
 <div class="top"><div class="w">
 <header><b>ANI Alerts</b><span class="mono">Tracking changes to Australian government websites</span></header>
 <div class="hero"><h1>Surveillance of the state, not by it.</h1>
@@ -71,7 +79,7 @@ a{color:inherit;text-underline-offset:3px}button,input{font:inherit;color:inheri
 <div id="dp" hidden><input id="df" type="text" placeholder="Type to find a department" aria-label="Find a department" autocomplete="off"><div id="dl"></div></div></div>
 <button id="sb" class="ctl" aria-label="Search the changes" aria-expanded="false"><svg width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7.5" cy="7.5" r="5.5"/><path d="M12 12l5 5"/></svg></button>
 <input id="q" type="search" placeholder="Search the changes" aria-label="Search words" hidden>
-<button id="cl" hidden>Clear filters</button><span id="ct" class="mono" aria-live="polite"></span></div></div>
+<a id="ts" hidden>Sign up for updates</a><button id="cl" hidden>Clear filters</button><span id="ct" class="mono" aria-live="polite"></span></div></div>
 <style>
 #g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px;padding-block:24px 56px}
 article{min-height:450px;background:#fff;display:flex;flex-direction:column}
@@ -83,7 +91,6 @@ article{min-height:450px;background:#fff;display:flex;flex-direction:column}
 .t p{margin:0}.f{margin-top:auto;padding-top:6px;display:flex;justify-content:space-between;align-items:end;gap:12px}
 .f a{font-weight:700;padding-block:8px;white-space:nowrap}.f span{color:var(--mute);text-align:right;padding-block:8px}
 .old{grid-column:1/-1;border-top:2px solid var(--navy);padding-top:20px;margin-top:28px}.old h2{margin:0;font-size:clamp(22px,2.8vw,30px);line-height:1.15}.old p{max-width:72ch;margin:10px 0 4px}
-.ck{border-top:1px solid #d5dae4;margin:0 20px;padding:4px 0;display:flex;justify-content:space-between;align-items:center;gap:12px}.ck label{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}.ck input{width:20px;height:20px;accent-color:var(--navy)}
 #more{display:block;margin:0 auto 56px}
 .none{grid-column:1/-1;padding:40px 0;font-size:19px}
 footer{background:var(--navy);color:#dfe4ec;padding-block:36px}
@@ -99,24 +106,26 @@ const $=i=>document.getElementById(i),e=s=>String(s??'').replace(/[&<>"']/g,c=>'
 const MN='January February March April May June July August September October November December'.split(' ');
 const day=(s,y)=>{const[a,b,c]=s.split('-');return +c+' '+(y?MN[b-1]+' '+a:MN[b-1].slice(0,3))};
 const span=b=>{const[a,c]=[b.from,b.to];return a===c?day(c,1):(a.slice(0,4)===c.slice(0,4)?day(a,1).replace(/ \d{4}$/,''):day(a,1))+' to '+day(c,1)};
-let B=[],lv='',dep='',q='',lim=PAGE,ok=new Set();
+let B=[],lv='',dep='',q='',lim=PAGE;
 const all=()=>B.flatMap(b=>b.cards),cnt=f=>all().filter(f).length;
-const KEY='ani-checked';
+// Sign-up address. While this is empty, sign-up boxes show only in the private preview.
+const SIGNUP='';
+const box=()=>`<section class="box su"><div><h2>Sign up for updates</h2><p>Get an email when new changes go up.</p></div><a>Sign up</a></section>`;
+function signup(){const on=!!(SIGNUP||B[0]?.draft);$('su1').hidden=$('ts').hidden=!on;document.querySelectorAll('.su a,#ts').forEach(a=>{if(SIGNUP){a.href=SIGNUP;a.target='_blank';a.rel='noopener'}else{a.title='Sign-up link to come'}});return on}
 function list(){const uniq=k=>[...new Set(all().map(d=>d[k]).filter(Boolean))].sort(),s=$('df').value.trim().toLowerCase(),row=(k,v)=>`<button data-d="${e(k+':'+v)}" aria-pressed="${dep===k+':'+v}"><span>${e(v)}</span><span class="mono">${cnt(d=>d[k]===v)}</span></button>`;
 const a=uniq('source').filter(v=>v.toLowerCase().includes(s)),b=uniq('agency').filter(v=>v.toLowerCase().includes(s));
 $('dl').innerHTML=(s?'':`<button data-d="" aria-pressed="${!dep}">All departments</button>`)+(a.length?'<h3>Websites</h3>'+a.map(v=>row('source',v)).join(''):'')+(b.length?'<h3>Agencies named on cards</h3>'+b.map(v=>row('agency',v)).join(''):'')+(a.length+b.length?'':'<h3>No department matches</h3>')}
-const card=(d,dr)=>`<article><div class="h ${d.level[0]}"><div class="mono"><span>${e(d.source)}${d.agency?', '+e(d.agency):''}<br>${e(d.level)}</span><time datetime="${e(d.date)}">${day(d.date)}</time></div><h3>${e(d.headline.replace(/-/g,'\u2011'))}</h3></div><div class="t"><p><strong>What changed:</strong> ${e(d.changed)}</p><p><strong>Why it matters:</strong> ${e(d.why)}</p><div class="f"><a href="${e(d.link)}" target="_blank" rel="noopener" aria-label="See the change: ${e(d.headline)}">See the change</a>${d.ref?`<span class="mono">${e(d.ref)}</span>`:''}</div></div>${dr?`<div class="ck"><label><input type="checkbox" data-k="${e(d.ids[0])}" ${ok.has(d.ids[0])?'checked':''}>Checked</label><a href="${e(d.page)}" target="_blank" rel="noopener">Source page</a></div>`:''}</article>`;
+const card=d=>`<article><div class="h ${d.level[0]}"><div class="mono"><span>${e(d.source)}${d.agency?', '+e(d.agency):''}<br>${e(d.level)}</span><time datetime="${e(d.date)}">${day(d.date)}</time></div><h3>${e(d.headline.replace(/-/g,'\u2011'))}</h3></div><div class="t"><p><strong>What changed:</strong> ${e(d.changed)}</p><p><strong>Why it matters:</strong> ${e(d.why)}</p><div class="f"><a href="${e(d.link)}" target="_blank" rel="noopener" aria-label="See the change: ${e(d.headline)}">See the change</a>${d.ref?`<span class="mono">${e(d.ref)}</span>`:''}</div></div></article>`;
 function draw(){const i=dep.indexOf(':'),k=dep.slice(0,i),v=dep.slice(i+1),on=!!(lv||dep||q);
 const hit=d=>(!lv||d.level===lv)&&(!dep||d[k]===v)&&(!q||[d.headline,d.changed,d.why,d.source,d.agency,d.ref].join(' ').toLowerCase().includes(q));
-let n=0,h='';B.forEach((b,x)=>{const r=b.cards.filter(hit),t=r.slice(0,Math.max(0,lim-n));if(t.length){if(x)h+=`<div class="old"><h2>${span(b)}</h2>${on?'':`<p>${e(b.blurb)}</p>`}</div>`;h+=t.map(d=>card(d,b.draft)).join('')}n+=r.length});
-$('g').innerHTML=h||'<p class="none">Nothing matches those filters. Try clearing one.</p>';$('more').hidden=n<=lim;
+let n=0,h='';B.forEach((b,x)=>{const r=b.cards.filter(hit),t=r.slice(0,Math.max(0,lim-n));if(t.length){if(x)h+=`<div class="old"><h2>${span(b)}</h2>${on?'':`<p>${e(b.blurb)}</p>`}</div>`;h+=t.map(d=>card(d)).join('');if(!on&&t.length===r.length&&(SIGNUP||B[0].draft))h+=box()}n+=r.length});
+$('g').innerHTML=h||'<p class="none">Nothing matches those filters. Try clearing one.</p>';signup();$('more').hidden=n<=lim;
 document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===lv)));
 $('bar').classList.toggle('on',!!lv);$('db').firstElementChild.textContent=dep?v:'All departments';
 const T=all().length;$('ct').textContent=n===T?T+' changes':n+' of '+T;$('cl').hidden=!on;list()}
 function head(){const b=B[0];$('bh').textContent='Changes found '+span(b);$('bb').textContent=b.blurb;
 $('bar').innerHTML=L.map((k,i)=>{const n=b.cards.filter(d=>d.level===k).length;return n?`<button data-l="${k}" style="flex:${n}"><i style="background:${col[i]}"></i><b>${n}</b><span>${k}</span></button>`:''}).join('');
-$('draft').hidden=!b.draft;tick()}
-function tick(){const c=B[0].cards;$('cp').textContent=`Copy my checks (${c.filter(d=>ok.has(d.ids[0])).length} of ${c.length})`}
+}
 $('lv').innerHTML=`<button class="ctl" data-l="">All</button>`+L.map(k=>`<button class="ctl" data-l="${k}">${k}</button>`).join('');
 const top=()=>{lim=PAGE;draw();const t=$('tools');if(t.getBoundingClientRect().top<=0)scrollTo(0,$('g').offsetTop-t.offsetHeight)};
 document.addEventListener('click',x=>{const b=x.target.closest('[data-l]'),c=x.target.closest('[data-d]');
@@ -131,11 +140,9 @@ $('sb').onclick=()=>{const o=$('q').hidden;$('q').hidden=!o;$('sb').setAttribute
 $('q').oninput=()=>{q=$('q').value.trim().toLowerCase();lim=PAGE;draw()};
 $('cl').onclick=()=>{lv=dep=q='';$('q').value='';top()};
 $('more').onclick=()=>{lim+=PAGE;draw()};
-$('g').addEventListener('change',x=>{const k=x.target.dataset.k;if(!k)return;x.target.checked?ok.add(k):ok.delete(k);try{localStorage.setItem(KEY,JSON.stringify([...ok]))}catch{}tick()});
-$('cp').onclick=async()=>{const t='Checked: '+(B[0].cards.map(d=>d.ids[0]).filter(i=>ok.has(i)).join(' ')||'none');try{await navigator.clipboard.writeText(t);$('cp').textContent='Copied. Paste it in our chat'}catch{$('tx').hidden=false;$('tx').value=t;$('tx').select()}};
-(async()=>{try{ok=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch{}
+(async()=>{
 const get=async f=>{const r=await fetch('batches/'+f+'.json',{cache:'no-cache'});if(!r.ok)throw Error(f);return r.json()};
-try{const ix=await get('index');if(!ix.length){$('bh').textContent='The first changes are coming soon';$('tools').hidden=true;return}
+try{const ix=await get('index');if(!ix.length){$('bh').textContent='The first changes are coming soon';$('tools').hidden=true;signup();return}
 B=[await get(ix[0])];head();draw();for(const f of ix.slice(1)){try{B.push(await get(f))}catch{}}if(ix.length>1)draw()}
 catch{$('bh').textContent='The changes could not be loaded';$('bb').textContent='Please try again in a few minutes.'}})();
 }</script></body></html>
