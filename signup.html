@@ -37,7 +37,7 @@ button:hover{background:#a93226}button:disabled{opacity:.7;cursor:default}
 <div id="in"><p>ANI tracks changes to government web pages. Know what's been added, reworded or removed, and why it matters.</p>
 <form id="f" novalidate><input id="em" type="email" name="email" autocomplete="email" placeholder="Your email address" aria-label="Email address" aria-describedby="er" required><input class="hp" id="hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true"><button id="go">Sign up</button></form>
 <p class="s">Unsubscribe at any time.</p><p id="er" aria-live="polite"></p></div>
-<div id="ok" tabindex="-1" hidden><h2>Check your inbox</h2><p>We've sent you a link. Click it to confirm your sign-up.</p><p class="s">Already get FOI Weekly? You may be sent a sign-in link instead. Use it, then turn on ANI Alerts in your account settings.</p></div></div>
+<div id="ok" tabindex="-1" hidden><h2>Check your inbox</h2><p>We've sent you a link. Click it to confirm your sign-up.</p><p class="s">Already get FOI Weekly? We'll send you a sign-in link instead. Click it, then switch on ANI Alerts in your email preferences.</p></div></div>
 <p class="s">ANI is an independent transparency tool.</p></main>
 <aside class="r"><a href="./#significant"><h2>Significant</h2><p>Big enough to lead a story, a study or a campaign.</p></a><a href="./#notable"><h2>Notable</h2><p>One to know if you report on, research or work in the area.</p></a><a href="./#changed"><h2>Changed</h2><p>Smaller edits, kept on the record for when you need them.</p></a></aside>
 <script>{
@@ -51,7 +51,7 @@ if($('hp').value)return;
 $('go').disabled=true;$('go').textContent='Sending';err('');
 // If Ghost has no newsletter with that name yet, save the person with the label only, on no newsletter.
 const send=async newsletters=>{const t=await fetch(GHOST+'/members/api/integrity-token/');if(!t.ok)throw 0;
-return fetch(GHOST+'/members/api/send-magic-link/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email,emailType:'signup',labels:[LIST],newsletters,integrityToken:await t.text()})})};
+return fetch(GHOST+'/members/api/send-magic-link/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email,emailType:'signup',labels:[LIST],newsletters,redirect:GHOST+'/#/portal/account/newsletters',integrityToken:await t.text()})})};
 try{let r=await send([{name:LIST}]);if(r.status===400)r=await send([]);
 if(!r.ok)throw 0;$('in').hidden=true;$('ok').hidden=false;$('ok').focus()}
 catch{err("That didn't go through. Please try again in a minute.")}
