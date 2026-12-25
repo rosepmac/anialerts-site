@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en-AU"><head><meta charset="utf-8">
+<title>ANI Alerts</title>
+<meta name="claude:search" content="ANI Alerts tracks changes to Australian government websites. Readers browse portrait cards with red, navy or grey headline blocks and filter them by level, department or search. Also known as a government change tracker or transparency news feed.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Tracking changes to Australian government websites: what was added, reworded or removed, and why it matters.">
+<meta property="og:title" content="ANI Alerts"><meta property="og:description" content="Surveillance of the state, not by it. Tracking changes to Australian government websites.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath fill='%23c0392b' d='M0 0h3v8H0z'/%3E%3Cpath fill='%23111c2e' d='M3 0h3v8H3z'/%3E%3Cpath fill='%23aab3c3' d='M6 0h2v8H6z'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--red:#c0392b;--navy:#111c2e;--grey:#aab3c3;--bg:#f3f5f9;--mute:#566174}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--navy);font:16px/1.5 'Space Grotesk',system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1192px;margin:auto;padding-inline:max(16px,3vw)}
+.mono{font:500 13px/1.45 'JetBrains Mono',ui-monospace,monospace}
+a{color:inherit;text-underline-offset:3px}button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.note{background:#fff;border-bottom:1px solid #d5dae4;padding-block:10px}.note .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px}#tx{width:100%;min-height:70px}
+.top{background:var(--navy);color:#fff}
+.top header{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 24px;padding-block:20px}
+.top header b{font-size:22px}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px 56px;padding-block:28px 48px;align-items:end}
+.hero h1{margin:0;font-size:clamp(34px,5.2vw,56px);line-height:1.04;letter-spacing:-.02em;font-weight:700;text-wrap:balance}
+.hero p{margin:0;max-width:54ch;color:#dfe4ec}.hero p+p{margin-top:12px}.hero strong{color:#fff;font-size:19px;line-height:1.35}
+</style>
+<div class="note" id="draft" hidden><div class="w"><span><strong>Private preview.</strong> Tick each card once you have checked it against the source.</span> <button id="cp" class="ctl"></button><textarea id="tx" readonly hidden aria-label="Checked cards"></textarea></div></div>
+<div class="top"><div class="w">
+<header><b>ANI Alerts</b><span class="mono">Tracking changes to Australian government websites</span></header>
+<div class="hero"><h1>Surveillance of the state, not by it.</h1>
+<div><p><strong>Government transparency tackled at scale.</strong></p>
+<p>Governments change their websites every day, and usually nobody notices. ANI is an independent tool that compares each page with its last version, so you can see what was added, reworded or removed.</p></div></div>
+</div></div>
+<style>
+.batch{padding-block:40px 24px}
+.batch h2{margin:0;font-size:clamp(26px,3.4vw,36px);line-height:1.1;letter-spacing:-.01em}
+.batch>p{max-width:72ch;margin:14px 0 26px;font-size:17px}
+#bar{display:flex;gap:4px}
+#bar button{border:0;background:none;padding:0;text-align:left;cursor:pointer;min-width:104px}
+#bar i{display:block;height:22px;margin-bottom:10px;transition:height .15s}
+#bar button:hover i{filter:brightness(1.12)}
+#bar b{display:block;font-size:clamp(36px,5vw,52px);line-height:1;letter-spacing:-.02em}
+#bar button[aria-pressed=true] span{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
+#bar.on button[aria-pressed=false]{opacity:.45}
+</style>
+<main class="w"><section class="batch" id="latest"><h2 id="bh">Loading the latest changes</h2><p id="bb"></p><noscript><p>This page needs JavaScript to show the changes.</p></noscript>
+<div id="bar" role="group" aria-label="Filter by level"></div></section></main>
+<style>
+#tools{position:sticky;top:0;z-index:5;background:var(--bg);border-block:1px solid #d5dae4}
+#tools .w{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding-block:8px}
+.ctl{min-height:44px;border:1.5px solid var(--navy);background:#fff;padding:0 14px;cursor:pointer;border-radius:0;font-weight:500;text-align:left}
+#lv{display:flex}#lv button{margin-left:-1.5px}#lv button:first-child{margin:0}
+#lv button[aria-pressed=true]{background:var(--navy);color:#fff}
+#dw{position:relative;flex:0 1 270px}#db{width:100%;display:flex;justify-content:space-between;align-items:center;gap:10px}
+#db span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#dp{position:absolute;left:0;top:calc(100% + 4px);width:min(340px,calc(100vw - 32px));background:#fff;border:1.5px solid var(--navy);padding:10px;max-height:60vh;overflow:auto}
+#dp input,#q{width:100%;min-height:44px;border:1.5px solid var(--navy);background:#fff;padding:0 12px;border-radius:0;font-size:16px}
+#dp h3{margin:14px 6px 4px;font-size:14px;color:var(--mute);font-weight:500}
+#dp button{display:flex;justify-content:space-between;gap:12px;width:100%;min-height:42px;align-items:center;border:0;background:none;padding:6px;text-align:left;cursor:pointer}
+#dp button:hover,#dp button[aria-pressed=true]{background:var(--bg)}#dp button[aria-pressed=true]{font-weight:700}
+#sb{width:44px;padding:0;display:grid;place-items:center}#q{flex:1 1 180px;width:auto}
+#ct{margin-left:auto;color:var(--mute)}#cl{border:0;background:none;text-decoration:underline;min-height:44px;cursor:pointer;padding:0 6px}
+[hidden]{display:none!important}
+@media(max-width:780px){.ctl{padding:0 10px}#dw{flex-basis:165px}#sb{padding:0}}
+@media(max-width:620px){#lv{width:100%}#lv button{flex:1 1 auto;padding:0 6px;font-size:14px;text-align:center}#dw{flex:1 1 180px}#ct{margin-left:0}}
+</style>
+<div id="tools"><div class="w"><div id="lv" role="group" aria-label="Level"></div>
+<div id="dw"><button id="db" class="ctl" aria-expanded="false" aria-controls="dp"><span>All departments</span><svg width="12" height="8" aria-hidden="true"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+<div id="dp" hidden><input id="df" type="text" placeholder="Type to find a department" aria-label="Find a department" autocomplete="off"><div id="dl"></div></div></div>
+<button id="sb" class="ctl" aria-label="Search the changes" aria-expanded="false"><svg width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7.5" cy="7.5" r="5.5"/><path d="M12 12l5 5"/></svg></button>
+<input id="q" type="search" placeholder="Search the changes" aria-label="Search words" hidden>
+<button id="cl" hidden>Clear filters</button><span id="ct" class="mono" aria-live="polite"></span></div></div>
+<style>
+#g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px;padding-block:24px 56px}
+article{min-height:450px;background:#fff;display:flex;flex-direction:column}
+.h{padding:18px 20px 22px;flex:0 0 auto;min-height:207px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.h div{display:flex;justify-content:space-between;gap:12px}.h time{white-space:nowrap}
+.h h3{margin:0;font-size:25px;line-height:1.14;letter-spacing:-.01em;text-wrap:balance;overflow-wrap:break-word}
+.S{background:var(--red);color:#fff}.N{background:var(--navy);color:#fff}.C{background:var(--grey)}
+.t{padding:18px 20px 20px;flex:1;display:flex;flex-direction:column;gap:10px;line-height:1.42}
+.t p{margin:0}.f{margin-top:auto;padding-top:6px;display:flex;justify-content:space-between;align-items:end;gap:12px}
+.f a{font-weight:700;padding-block:8px;white-space:nowrap}.f span{color:var(--mute);text-align:right;padding-block:8px}
+.old{grid-column:1/-1;border-top:2px solid var(--navy);padding-top:20px;margin-top:28px}.old h2{margin:0;font-size:clamp(22px,2.8vw,30px);line-height:1.15}.old p{max-width:72ch;margin:10px 0 4px}
+.ck{border-top:1px solid #d5dae4;margin:0 20px;padding:4px 0;display:flex;justify-content:space-between;align-items:center;gap:12px}.ck label{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}.ck input{width:20px;height:20px;accent-color:var(--navy)}
+#more{display:block;margin:0 auto 56px}
+.none{grid-column:1/-1;padding:40px 0;font-size:19px}
+footer{background:var(--navy);color:#dfe4ec;padding-block:36px}
+footer .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px 48px}
+footer h2{color:#fff;font-size:18px;margin:0 0 6px}footer p{margin:0}
+</style>
+<div class="w" id="g"></div><button id="more" class="ctl" hidden>Show more changes</button>
+<footer><div class="w"><div><h2>How the levels work</h2><p>Significant changes could stand alone as a news story. Notable ones matter to a reporter on that beat. Changed means worth having on the record.</p></div>
+<div><h2>Corrections</h2><p>Corrected cards will carry a dated note. Spotted a mistake? Email <a href="mailto:rosepmackenzie@gmail.com">rosepmackenzie@gmail.com</a>.</p></div></div></footer>
+<script>{
+const L=['Significant','Notable','Changed'],col=['var(--red)','var(--navy)','var(--grey)'],PAGE=50;
+const $=i=>document.getElementById(i),e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const MN='January February March April May June July August September October November December'.split(' ');
+const day=(s,y)=>{const[a,b,c]=s.split('-');return +c+' '+(y?MN[b-1]+' '+a:MN[b-1].slice(0,3))};
+const span=b=>{const[a,c]=[b.from,b.to];return a===c?day(c,1):(a.slice(0,4)===c.slice(0,4)?day(a,1).replace(/ \d{4}$/,''):day(a,1))+' to '+day(c,1)};
+let B=[],lv='',dep='',q='',lim=PAGE,ok=new Set();
+const all=()=>B.flatMap(b=>b.cards),cnt=f=>all().filter(f).length;
+const KEY='ani-checked';
+function list(){const uniq=k=>[...new Set(all().map(d=>d[k]).filter(Boolean))].sort(),s=$('df').value.trim().toLowerCase(),row=(k,v)=>`<button data-d="${e(k+':'+v)}" aria-pressed="${dep===k+':'+v}"><span>${e(v)}</span><span class="mono">${cnt(d=>d[k]===v)}</span></button>`;
+const a=uniq('source').filter(v=>v.toLowerCase().includes(s)),b=uniq('agency').filter(v=>v.toLowerCase().includes(s));
+$('dl').innerHTML=(s?'':`<button data-d="" aria-pressed="${!dep}">All departments</button>`)+(a.length?'<h3>Websites</h3>'+a.map(v=>row('source',v)).join(''):'')+(b.length?'<h3>Agencies named on cards</h3>'+b.map(v=>row('agency',v)).join(''):'')+(a.length+b.length?'':'<h3>No department matches</h3>')}
+const card=(d,dr)=>`<article><div class="h ${d.level[0]}"><div class="mono"><span>${e(d.source)}${d.agency?', '+e(d.agency):''}<br>${e(d.level)}</span><time datetime="${e(d.date)}">${day(d.date)}</time></div><h3>${e(d.headline.replace(/-/g,'\u2011'))}</h3></div><div class="t"><p><strong>What changed:</strong> ${e(d.changed)}</p><p><strong>Why it matters:</strong> ${e(d.why)}</p><div class="f"><a href="${e(d.link)}" target="_blank" rel="noopener" aria-label="See the change: ${e(d.headline)}">See the change</a>${d.ref?`<span class="mono">${e(d.ref)}</span>`:''}</div></div>${dr?`<div class="ck"><label><input type="checkbox" data-k="${e(d.ids[0])}" ${ok.has(d.ids[0])?'checked':''}>Checked</label><a href="${e(d.page)}" target="_blank" rel="noopener">Source page</a></div>`:''}</article>`;
+function draw(){const i=dep.indexOf(':'),k=dep.slice(0,i),v=dep.slice(i+1),on=!!(lv||dep||q);
+const hit=d=>(!lv||d.level===lv)&&(!dep||d[k]===v)&&(!q||[d.headline,d.changed,d.why,d.source,d.agency,d.ref].join(' ').toLowerCase().includes(q));
+let n=0,h='';B.forEach((b,x)=>{const r=b.cards.filter(hit),t=r.slice(0,Math.max(0,lim-n));if(t.length){if(x)h+=`<div class="old"><h2>${span(b)}</h2>${on?'':`<p>${e(b.blurb)}</p>`}</div>`;h+=t.map(d=>card(d,b.draft)).join('')}n+=r.length});
+$('g').innerHTML=h||'<p class="none">Nothing matches those filters. Try clearing one.</p>';$('more').hidden=n<=lim;
+document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===lv)));
+$('bar').classList.toggle('on',!!lv);$('db').firstElementChild.textContent=dep?v:'All departments';
+const T=all().length;$('ct').textContent=n===T?T+' changes':n+' of '+T;$('cl').hidden=!on;list()}
+function head(){const b=B[0];$('bh').textContent='Changes found '+span(b);$('bb').textContent=b.blurb;
+$('bar').innerHTML=L.map((k,i)=>{const n=b.cards.filter(d=>d.level===k).length;return n?`<button data-l="${k}" style="flex:${n}"><i style="background:${col[i]}"></i><b>${n}</b><span>${k}</span></button>`:''}).join('');
+$('draft').hidden=!b.draft;tick()}
+function tick(){const c=B[0].cards;$('cp').textContent=`Copy my checks (${c.filter(d=>ok.has(d.ids[0])).length} of ${c.length})`}
+$('lv').innerHTML=`<button class="ctl" data-l="">All</button>`+L.map(k=>`<button class="ctl" data-l="${k}">${k}</button>`).join('');
+const top=()=>{lim=PAGE;draw();const t=$('tools');if(t.getBoundingClientRect().top<=0)scrollTo(0,$('g').offsetTop-t.offsetHeight)};
+document.addEventListener('click',x=>{const b=x.target.closest('[data-l]'),c=x.target.closest('[data-d]');
+if(b){lv=lv===b.dataset.l?'':b.dataset.l;top()}
+else if(c){dep=c.dataset.d;$('df').value='';open(false);top();$('db').focus({preventScroll:true})}
+else if(!x.target.closest('#dw'))open(false)});
+function open(o){$('dp').hidden=!o;$('db').setAttribute('aria-expanded',String(o))}
+$('db').onclick=()=>{const o=$('dp').hidden;open(o);if(o)$('df').focus({preventScroll:true})};
+$('df').oninput=list;$('df').onkeydown=x=>{if(x.key==='Enter')$('dl').querySelector('[data-d]')?.click()};
+document.addEventListener('keydown',x=>{if(x.key==='Escape'&&!$('dp').hidden){open(false);$('db').focus()}});
+$('sb').onclick=()=>{const o=$('q').hidden;$('q').hidden=!o;$('sb').setAttribute('aria-expanded',String(o));if(o)$('q').focus();else{$('q').value=q='';draw()}};
+$('q').oninput=()=>{q=$('q').value.trim().toLowerCase();lim=PAGE;draw()};
+$('cl').onclick=()=>{lv=dep=q='';$('q').value='';top()};
+$('more').onclick=()=>{lim+=PAGE;draw()};
+$('g').addEventListener('change',x=>{const k=x.target.dataset.k;if(!k)return;x.target.checked?ok.add(k):ok.delete(k);try{localStorage.setItem(KEY,JSON.stringify([...ok]))}catch{}tick()});
+$('cp').onclick=async()=>{const t='Checked: '+(B[0].cards.map(d=>d.ids[0]).filter(i=>ok.has(i)).join(' ')||'none');try{await navigator.clipboard.writeText(t);$('cp').textContent='Copied. Paste it in our chat'}catch{$('tx').hidden=false;$('tx').value=t;$('tx').select()}};
+(async()=>{try{ok=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch{}
+const get=async f=>{const r=await fetch('batches/'+f+'.json',{cache:'no-cache'});if(!r.ok)throw Error(f);return r.json()};
+try{const ix=await get('index');if(!ix.length){$('bh').textContent='The first changes are coming soon';$('tools').hidden=true;return}
+B=[await get(ix[0])];head();draw();for(const f of ix.slice(1)){try{B.push(await get(f))}catch{}}if(ix.length>1)draw()}
+catch{$('bh').textContent='The changes could not be loaded';$('bb').textContent='Please try again in a few minutes.'}})();
+}</script></body></html>
