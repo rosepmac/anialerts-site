@@ -1,0 +1,1544 @@
+{
+ "id": "2026-12-29",
+ "from": "2026-12-25",
+ "to": "2026-12-29",
+ "blurb": "Parliament has switched off e-petitions as a precaution against cyber threats, and Home Affairs took online forms offline after a cyber incident. FOI documents put the cost of Nauru processing at $371.5m for an average of 95 people. Backpackers will soon need four months of work, not three, for a second visa.",
+ "draft": false,
+ "cards": [
+  {
+   "ids": [
+    "589969"
+   ],
+   "level": "Significant",
+   "source": "Parliament",
+   "agency": "",
+   "ref": "",
+   "headline": "Parliament switches off e-petitions over cyber threats",
+   "changed": "The petitions page was replaced by a notice saying people cannot sign or lodge petitions until the new year.",
+   "why": "Parliament calls it a precaution and says its website was not hit by a cyber incident.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/f95604d25bce16e02f7d25943bd23d88"
+  },
+  {
+   "ids": [
+    "588125",
+    "590288"
+   ],
+   "level": "Significant",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Home Affairs takes online forms offline after cyber incident",
+   "changed": "A banner now says the department is responding to an incident in a public-facing system outside its core operations.",
+   "why": "The department oversees national cyber security policy, and says it found and contained the incident itself.",
+   "date": "2026-12-27",
+   "link": "https://anialerts.com/link/83d55286c86d14a4be27d22ad4324d53"
+  },
+  {
+   "ids": [
+    "590132",
+    "590116"
+   ],
+   "level": "Significant",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "FOI release",
+   "headline": "Nauru processing cost $371.5m for 95 people",
+   "changed": "A cost table was released showing $371.5m spent in 2024-25, and $278.6m in 2025-26 up to 31 March.",
+   "why": "A separate release puts the average Nauru population at 95 people across 2024-25.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/a337b73cb4942ad0c6094850c6b21d91"
+  },
+  {
+   "ids": [
+    "590151"
+   ],
+   "level": "Significant",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "FOI release",
+   "headline": "US seeks access to Australian databases to screen travellers",
+   "changed": "Briefings were released on a border security partnership raised for talks between Tony Burke and Kristi Noem.",
+   "why": "They warn Australia could lose visa waiver access to the US without it. No agreement is shown.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/01520556775621e504ac1375762c0753"
+  },
+  {
+   "ids": [
+    "590317",
+    "590403",
+    "590307",
+    "590293",
+    "590173",
+    "590071",
+    "589820",
+    "589800",
+    "589741",
+    "589413",
+    "589296",
+    "588403",
+    "588151",
+    "587836"
+   ],
+   "level": "Significant",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Backpackers must work four months for second visa",
+   "changed": "The work requirement for a second visa rose from three months. From 1 March 2027, applicants must also register and be invited before applying.",
+   "why": "It applies to second and third working holiday visas, which are tied to specified work.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/9a9433447474263000275c57873fcf08"
+  },
+  {
+   "ids": [
+    "590335",
+    "588676",
+    "588460"
+   ],
+   "level": "Significant",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Asylum seekers lose right to travel while claims are decided",
+   "changed": "From 1 November 2026, people awaiting a protection visa decision cannot get a Bridging visa B.",
+   "why": "That is the visa that lets people leave Australia and return while they wait.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/50bc3528075268ffc1c1910e6522a1dc"
+  },
+  {
+   "ids": [
+    "587767",
+    "587654",
+    "587653",
+    "587652",
+    "587651",
+    "587650",
+    "587649",
+    "587648",
+    "587647",
+    "587646",
+    "587645",
+    "587644",
+    "587643",
+    "587642",
+    "587641",
+    "587640",
+    "587639",
+    "587638",
+    "587637",
+    "587636",
+    "587635",
+    "587633",
+    "587632",
+    "587631",
+    "587630",
+    "587629",
+    "587628",
+    "587627",
+    "587626",
+    "587625",
+    "587624",
+    "587623",
+    "587622",
+    "587621",
+    "587620",
+    "587619",
+    "587617",
+    "587616",
+    "587614",
+    "587613",
+    "587612",
+    "587611",
+    "587610",
+    "587609",
+    "587608",
+    "587607",
+    "587606",
+    "587605",
+    "587604",
+    "587603",
+    "587601",
+    "587600",
+    "587599",
+    "587598",
+    "587597",
+    "587596",
+    "587595",
+    "587594",
+    "587593",
+    "587592",
+    "587591",
+    "587590",
+    "587589",
+    "587588",
+    "587587",
+    "587586",
+    "587585",
+    "587584",
+    "587583",
+    "587582",
+    "587581",
+    "587580",
+    "587579",
+    "587578",
+    "587577",
+    "587576",
+    "587575",
+    "587574",
+    "587573",
+    "587572",
+    "587571",
+    "587570",
+    "587569",
+    "587568",
+    "587567",
+    "587566",
+    "587565",
+    "587564",
+    "587563",
+    "587562",
+    "587561",
+    "587560",
+    "587559",
+    "587558",
+    "587557",
+    "587556",
+    "587554",
+    "587553",
+    "587552",
+    "587551",
+    "587549",
+    "587548",
+    "587547",
+    "587546",
+    "587543",
+    "587542",
+    "587541",
+    "587540",
+    "587539",
+    "587538",
+    "587536",
+    "587535",
+    "587534",
+    "587533",
+    "587532",
+    "587531",
+    "587530",
+    "587529",
+    "587528",
+    "587527",
+    "587526",
+    "587525",
+    "587524",
+    "587521",
+    "587520",
+    "587506",
+    "587505",
+    "587499",
+    "587498",
+    "587496",
+    "587493",
+    "587491",
+    "587490",
+    "587489",
+    "587468"
+   ],
+   "level": "Significant",
+   "source": "Vic Premier and Cabinet",
+   "agency": "Education",
+   "ref": "",
+   "headline": "\"Education State\" section removed from 135 Victorian education pages",
+   "changed": "The section and its 10 linked stories about schools and students were taken off the pages' menus.",
+   "why": "The changes follow November's change of government.",
+   "date": "2026-12-26",
+   "link": "https://anialerts.com/link/39bc0722d993b022282e663c5e486ec7"
+  },
+  {
+   "ids": [
+    "589697"
+   ],
+   "level": "Notable",
+   "source": "Parliament",
+   "agency": "",
+   "ref": "",
+   "headline": "Government response added to Senate PFAS inquiry",
+   "changed": "A \"Government Response\" link was added to the inquiry's additional documents page.",
+   "why": "The inquiry examined the \"forever chemicals\" known as PFAS.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/4e97968a4240dba35266b553da95b750"
+  },
+  {
+   "ids": [
+    "589761",
+    "589256"
+   ],
+   "level": "Notable",
+   "source": "Treasury",
+   "agency": "",
+   "ref": "",
+   "headline": "Cyber Wardens drops off Treasury's small business page",
+   "changed": "A section describing the free online cyber security training for small business was removed.",
+   "why": "The program is worth $23.4m. The page does not say it has ended.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/7d10e476331c52e5f82cf5c13057e770"
+  },
+  {
+   "ids": [
+    "589250"
+   ],
+   "level": "Notable",
+   "source": "Treasury",
+   "agency": "",
+   "ref": "FOI release",
+   "headline": "FOI watchdog tells Treasury to improve its disclosure log",
+   "changed": "A 5 August 2026 letter was released, asking for a searchable log and publication within 10 working days.",
+   "why": "The FOI Commissioner also wants agencies to report the right number of log entries.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/d11ec92811925d03a81b3994dfd320f8"
+  },
+  {
+   "ids": [
+    "588481",
+    "589264"
+   ],
+   "level": "Notable",
+   "source": "Treasury",
+   "agency": "",
+   "ref": "",
+   "headline": "Treasury reshuffles its top economic jobs",
+   "changed": "Brenton Goldsworthy was named to lead the Macroeconomic Group. Katrina Di Marco moved to Revenue, Small Business and Law.",
+   "why": "They replace Angelia Grant and Diane Brown as deputy secretaries.",
+   "date": "2026-12-27",
+   "link": "https://anialerts.com/link/15fd0ab731857eb1432f0eecd292d840"
+  },
+  {
+   "ids": [
+    "588469",
+    "589266",
+    "589267"
+   ],
+   "level": "Notable",
+   "source": "Treasury",
+   "agency": "Tax Office",
+   "ref": "",
+   "headline": "Tax office gets first new statement of expectations since 2019",
+   "changed": "A December 2026 statement replaced the 2019 version, with the tax office's statement of intent in reply.",
+   "why": "It asks for a smaller tax gap, stronger cyber security and support for vulnerable taxpayers.",
+   "date": "2026-12-27",
+   "link": "https://anialerts.com/link/14a0d7a3982fda22e5b557dfd03dba50"
+  },
+  {
+   "ids": [
+    "588463"
+   ],
+   "level": "Notable",
+   "source": "Treasury",
+   "agency": "",
+   "ref": "",
+   "headline": "New body replaces accounting and auditing standards boards",
+   "changed": "External Reporting Australia was added to the portfolio page, and entries for the two boards' offices were removed.",
+   "why": "It sets the rules for company accounts, audits and sustainability reports.",
+   "date": "2026-12-27",
+   "link": "https://anialerts.com/link/d04e6e0145dbbcbbf02d2b8895171a17"
+  },
+  {
+   "ids": [
+    "590233"
+   ],
+   "level": "Notable",
+   "source": "Treasury",
+   "agency": "",
+   "ref": "",
+   "headline": "Treasury opens review of merger notification thresholds",
+   "changed": "The \"Merger notification thresholds review\" was added to the reviews list, marked open.",
+   "why": "The thresholds decide which deals must be cleared by the ACCC before they go ahead.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/460a70b615e4fc2727a7b6bc6c1b2b8d"
+  },
+  {
+   "ids": [
+    "589802",
+    "590370",
+    "588919"
+   ],
+   "level": "Notable",
+   "source": "Treasury",
+   "agency": "",
+   "ref": "",
+   "headline": "Treasury consults on a new payments system plan",
+   "changed": "Consultations were added on the payments plan, coerced company directorships and super death benefits paid to perpetrators.",
+   "why": "Closing dates run into February 2027.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/93a8232da981cc90f196d9bdeba61bd5"
+  },
+  {
+   "ids": [
+    "590074",
+    "588911"
+   ],
+   "level": "Notable",
+   "source": "Treasury",
+   "agency": "",
+   "ref": "",
+   "headline": "Treasury posts 2026-27 tax breaks statement",
+   "changed": "The Tax Expenditures and Insights Statement was added, among 14 new publications.",
+   "why": "The yearly statement estimates how much revenue tax concessions cost the budget.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/2401254a78929e54a5a6bd96cf6a9ef4"
+  },
+  {
+   "ids": [
+    "589252"
+   ],
+   "level": "Notable",
+   "source": "Treasury",
+   "agency": "",
+   "ref": "FOI release",
+   "headline": "Treasury could not verify modelling on super for teenagers",
+   "changed": "A 21 July 2026 reply was released, saying Treasury could not check the estimates in the time given.",
+   "why": "The estimates covered retirement balances and the gender gap in super.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/0d4f81dfbe1a5f9283dd9a97a623bdd4"
+  },
+  {
+   "ids": [
+    "589253"
+   ],
+   "level": "Notable",
+   "source": "Treasury",
+   "agency": "",
+   "ref": "FOI release",
+   "headline": "Treasurer's office called NAB twice on day of results",
+   "changed": "A call log was released, showing two calls on 17 August 2026 and one back the next morning.",
+   "why": "The log does not say what was discussed. NAB emailed its results to officials that morning.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/464f33350a04ea035c5428fa5f027879"
+  },
+  {
+   "ids": [
+    "590141"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "FOI release",
+   "headline": "KPMG asked to clear Nauru staff over whistleblower claims",
+   "changed": "June 2026 emails were released, with KPMG confirming no one on its $235,400 Nauru contract was involved.",
+   "why": "The department later told KPMG the work would not extend past 30 June.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/9821d7cafbfd07fefb38b438bba56c4d"
+  },
+  {
+   "ids": [
+    "590127",
+    "589034"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Companies keep paying ransoms, first mandatory reports show",
+   "changed": "The first report on the reporting scheme was published, listing 32 valid payment reports to 31 October 2026.",
+   "why": "It says businesses are confused about their obligations. Another 167 reports did not qualify.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/d3cc885032f0137676308e754cc1cc89"
+  },
+  {
+   "ids": [
+    "590288"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Customs body paid $41,000 for Home Affairs official's accreditation trip",
+   "changed": "The July to September register was published, including $41,070.68 in travel costs met by the World Customs Organization.",
+   "why": "A new list shows 10 senior officials hold free airline lounge memberships.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/b1f07612d90cf42855c26696985deada"
+  },
+  {
+   "ids": [
+    "590521",
+    "590524",
+    "590518"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "More than 110,000 people refused protection visas remain in Australia",
+   "changed": "The October update was published, putting the figure at 110,662, down from 111,032 in September.",
+   "why": "The count goes back to 1994 and includes people still appealing.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/914eb7c0a981d21eec02bb78615519cb"
+  },
+  {
+   "ids": [
+    "590527"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Australia cancelled 779 visas on character grounds in 2025-26",
+   "changed": "New statistics were published, also showing 38,680 cancellations on general grounds.",
+   "why": "New Zealanders were the largest group among character cancellations.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/ec3eb4b362df6486c8c80ca3e1bc3a09"
+  },
+  {
+   "ids": [
+    "590134",
+    "590129"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "Border Force",
+   "ref": "FOI release",
+   "headline": "Explosives shipment to France worth $6.5m listed in export records",
+   "changed": "A record was released for 292.8 tonnes of hexogen, also known as RDX, cleared in 2025.",
+   "why": "It had a Defence permit. The exporter's and buyer's details are blacked out.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/564d1a63f7597265b517cca7596eea9a"
+  },
+  {
+   "ids": [
+    "590135",
+    "590131"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "Border Force",
+   "ref": "FOI release",
+   "headline": "Border Force sought surveillance plane for Indian Ocean islands",
+   "changed": "Tender papers were released for crewed patrols around Christmas Island and the Cocos (Keeling) Islands.",
+   "why": "They asked for at least 100 flying hours a week, possibly running to the end of 2027.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/7c0bed3b162262f30fdca890159ba8b0"
+  },
+  {
+   "ids": [
+    "590137"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "FOI release",
+   "headline": "Anti-Islamophobia grants costed at $41.3m over five years",
+   "changed": "Budget papers were released with agreed costs for 2025-26 to 2029-30.",
+   "why": "Of that, $38.9m is for the program and $2.4m is for running it.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/329d898212dd4902896616e97441491d"
+  },
+  {
+   "ids": [
+    "588775"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Home Affairs slows down on personal information requests",
+   "changed": "The share finished within 30 days fell from 42% to 27% between the March and September quarters.",
+   "why": "The average wait improved over the same period, from 119 days to 104.",
+   "date": "2026-12-27",
+   "link": "https://anialerts.com/link/d6ff5b6dc8a6fa030cc1455dd86a1a3a"
+  },
+  {
+   "ids": [
+    "588524"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Home Affairs adds automated decisions to its privacy policy",
+   "changed": "A section on \"Automated Decision Making\" was added, along with details on collecting data about importers and exporters.",
+   "why": "The policy tells people how the department uses their personal information.",
+   "date": "2026-12-27",
+   "link": "https://anialerts.com/link/20a64896d030d3233e04df1401b86737"
+  },
+  {
+   "ids": [
+    "588784"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "Border Force",
+   "ref": "",
+   "headline": "Two more employers barred from hiring migrant workers",
+   "changed": "The prohibited employer register went from one name to three.",
+   "why": "One of the new entries lists a $1.6m Fair Work penalty, and the other $265,000.",
+   "date": "2026-12-27",
+   "link": "https://anialerts.com/link/a711c410feb6d1685467f2abdb72f4ff"
+  },
+  {
+   "ids": [
+    "590265",
+    "590271",
+    "590242",
+    "590226",
+    "590195",
+    "590182",
+    "590159",
+    "589821",
+    "589727"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Extra charge begins for visa applications made inside Australia",
+   "changed": "An \"Onshore Application Charge\" was added to family, student guardian and graduate visa pages, from 28 November 2026.",
+   "why": "It is charged per person on graduate visas, on top of the usual fee.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/c8ef9dfeedd7b15bcadd5e02119661e1"
+  },
+  {
+   "ids": [
+    "590195"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Graduate visa holders face new limits on bringing family",
+   "changed": "From 13 November 2026, family can generally be included only if they were on the earlier student visa.",
+   "why": "Exceptions cover PhD graduates, some Pacific and ASEAN nationals, and newborn children.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/bab103b52b0177eb57446b0288c5eb17"
+  },
+  {
+   "ids": [
+    "590169",
+    "590326",
+    "590320",
+    "590318",
+    "590247",
+    "589809",
+    "589793",
+    "589746",
+    "589641",
+    "589627",
+    "589444",
+    "589430",
+    "589105",
+    "589074",
+    "589069",
+    "589068",
+    "589063",
+    "589037",
+    "588822",
+    "588531",
+    "588517",
+    "588514",
+    "588444",
+    "588404",
+    "588292",
+    "588281",
+    "588270",
+    "588206",
+    "588191",
+    "588134",
+    "588125",
+    "588012",
+    "587964",
+    "587957",
+    "587952",
+    "587934",
+    "587850"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "New points test for skilled migrants starts July 2027",
+   "changed": "A notice was added saying the new test begins on 1 July 2027.",
+   "why": "Points decide who is invited to apply for skilled visas.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/f78ac89aa0330d12d57c21f40b4eff2f"
+  },
+  {
+   "ids": [
+    "589780",
+    "590144"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "New visa character rules spell out forced marriage and violence",
+   "changed": "Ministerial Direction 123 replaced Direction 110 from 31 October 2026.",
+   "why": "It guides decisions to refuse or cancel visas, or to reverse a cancellation.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/79c98c03bb14380fb571b6fb78291f2d"
+  },
+  {
+   "ids": [
+    "589660"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Temporary skilled visa waits fall from 134 days to 57",
+   "changed": "Processing times were updated from August to November. Student visas fell from 22 days to 14.",
+   "why": "Permanent skilled visas went the other way, from eight months to nine.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/bcdc1cfcf2fca6d8a9e62847f65d3c3b"
+  },
+  {
+   "ids": [
+    "589354"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Asylum fact sheets removed in most languages",
+   "changed": "Fact sheets, FAQs and briefing documents were removed, and YouTube animations were added.",
+   "why": "The page is for people seeking protection who need information in their own language.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/8c883adbc9e37168f5586479bad665cf"
+  },
+  {
+   "ids": [
+    "590176",
+    "590529",
+    "590526"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Home Affairs shields two tenders from being paused",
+   "changed": "Public interest certificates were published for cargo X-ray equipment and the migration agents' final assessment.",
+   "why": "They let the tenders continue while any complaints are considered.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/cdc5edeb6bad18b88df51e72f5635979"
+  },
+  {
+   "ids": [
+    "590504",
+    "590450",
+    "590406",
+    "590290",
+    "590287",
+    "590286",
+    "590283",
+    "590261",
+    "590255",
+    "590230",
+    "590176",
+    "589870",
+    "589815",
+    "589784",
+    "589751",
+    "589361",
+    "589061",
+    "588789",
+    "588668",
+    "588535",
+    "588216",
+    "588167"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Government consults on blocking cyber threats at scale",
+   "changed": "Two consultations opened: a national threat sharing and blocking framework, and a voluntary code for internet providers.",
+   "why": "The code would cover the security of devices at the edge of a network.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/2d412a936a923e0670357a6c4c090c5e"
+  },
+  {
+   "ids": [
+    "590511",
+    "590510",
+    "590509",
+    "590490",
+    "590484",
+    "590478",
+    "590461",
+    "590445",
+    "590438",
+    "590404",
+    "590392",
+    "590386",
+    "590331",
+    "590232",
+    "590227",
+    "590171",
+    "590158",
+    "590078",
+    "589897",
+    "589796",
+    "589790",
+    "589789",
+    "589787",
+    "589783",
+    "589782",
+    "589777",
+    "589776",
+    "589775",
+    "589774",
+    "589773",
+    "589772",
+    "589705",
+    "589667",
+    "589377",
+    "589367",
+    "588941",
+    "588929",
+    "588928",
+    "588793",
+    "588762",
+    "588614",
+    "588587",
+    "588525",
+    "588521",
+    "588520",
+    "588519",
+    "588518",
+    "588516",
+    "588515",
+    "588513",
+    "588485",
+    "588468",
+    "588464",
+    "588447",
+    "588424",
+    "588376",
+    "588284",
+    "588194",
+    "588179",
+    "588130",
+    "588129",
+    "588105",
+    "587983",
+    "587848"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Government answers Senate inquiry into offshore processing",
+   "changed": "A link to the government's response was added to the inquiries menu.",
+   "why": "The committee examined offshore processing and resettlement arrangements.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/21193c0646f43516190ddac4ed05fe11"
+  },
+  {
+   "ids": [
+    "590086"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Community safety orders went unused in 2025-26",
+   "changed": "The annual report was published, showing no applications and no orders.",
+   "why": "The law allows for supervision and detention orders, and requires a report each year.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/6e377a9ffb468d0614cc0438df962c88"
+  },
+  {
+   "ids": [
+    "588006",
+    "587807"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Digital passenger cards to reach all international airports by 2027",
+   "changed": "The word \"pilot\" was dropped, and the page now lists six airports using the Australia Travel Declaration.",
+   "why": "Seaports are due to follow the same timeline.",
+   "date": "2026-12-27",
+   "link": "https://anialerts.com/link/4bf14157635d0df2d31db699fdffdf9d"
+  },
+  {
+   "ids": [
+    "590474"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Travellers from three countries face Ebola health screening",
+   "changed": "The page now lists enhanced border checks for the DRC, Uganda and South Sudan.",
+   "why": "It replaced outdated text about a 2015 declaration that Ebola was over.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/984efdac47a9c93b19c331b580f4cd8b"
+  },
+  {
+   "ids": [
+    "588668"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Stored value card rules move to next stage",
+   "changed": "The page changed from \"publicly consulting\" to \"progressing revised thresholds\" after submissions closed on 16 October.",
+   "why": "The consultation paper was also taken off the page.",
+   "date": "2026-12-27",
+   "link": "https://anialerts.com/link/7eaebb5ea9402da7f81b78a4dceab8cc"
+  },
+  {
+   "ids": [
+    "589823"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Refugee skilled worker pilot to become permanent",
+   "changed": "The pilot's end date moved from 30 June to 31 December 2026.",
+   "why": "A permanent program is expected to start in early 2027.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/b702bd5ae17fb05bfa45e755d9ac9966"
+  },
+  {
+   "ids": [
+    "587736"
+   ],
+   "level": "Notable",
+   "source": "Vic Premier and Cabinet",
+   "agency": "Transport and Planning",
+   "ref": "",
+   "headline": "Kinetic replaces Go-Ahead in bid to run Melbourne trains",
+   "changed": "\"Go-Ahead Australia\" was replaced by \"Kinetic Rail\" in the Go Places Melbourne consortium.",
+   "why": "It is one of three groups bidding to run the city's trains.",
+   "date": "2026-12-26",
+   "link": "https://anialerts.com/link/65fe6300cfed5ee067010b6f28a63bce"
+  },
+  {
+   "ids": [
+    "587664"
+   ],
+   "level": "Notable",
+   "source": "Vic Premier and Cabinet",
+   "agency": "Liquor Control Victoria",
+   "ref": "",
+   "headline": "Victoria's liquor regulator loses its harm minimisation division",
+   "changed": "The Legal, Policy and Harm Minimisation division was removed, leaving two divisions.",
+   "why": "Its work moved to the Justice department. Two commissioners are also no longer listed.",
+   "date": "2026-12-26",
+   "link": "https://anialerts.com/link/1fa87497f9fb5d15a3ea1c86539f8ab6"
+  },
+  {
+   "ids": [
+    "587602"
+   ],
+   "level": "Notable",
+   "source": "Vic Premier and Cabinet",
+   "agency": "",
+   "ref": "",
+   "headline": "Victorian Multicultural Commission dropped from government social media list",
+   "changed": "The commission's section was removed, and one called \"Multicultural and Multifaith Victoria\" was added.",
+   "why": "The page does not say whether the commission itself has changed.",
+   "date": "2026-12-25",
+   "link": "https://anialerts.com/link/0631239c64521cc9cd01034395042c50"
+  },
+  {
+   "ids": [
+    "587626"
+   ],
+   "level": "Notable",
+   "source": "Vic Premier and Cabinet",
+   "agency": "Education",
+   "ref": "",
+   "headline": "Victoria's high-achiever program no longer covers years 11 and 12",
+   "changed": "Eligibility changed from \"Foundation to Year 12\" to \"Foundation to Year 10\".",
+   "why": "That takes the final two years of school out of the program.",
+   "date": "2026-12-26",
+   "link": "https://anialerts.com/link/76862750a2218ab5b21180dea894523b"
+  },
+  {
+   "ids": [
+    "587759"
+   ],
+   "level": "Notable",
+   "source": "Vic Premier and Cabinet",
+   "agency": "",
+   "ref": "",
+   "headline": "Who qualifies for Victorian emergency payments disappears from page",
+   "changed": "\"Who can apply for a payment\" was removed on 23 December, along with its three conditions.",
+   "why": "The page helps people prepare to claim emergency relief, and it changed during fire season.",
+   "date": "2026-12-26",
+   "link": "https://anialerts.com/link/72e21dec1fb77ba9a86ae98e266bccc8"
+  },
+  {
+   "ids": [
+    "587681",
+    "587680",
+    "587678",
+    "587677",
+    "587676",
+    "587675",
+    "587618",
+    "587615"
+   ],
+   "level": "Notable",
+   "source": "Vic Premier and Cabinet",
+   "agency": "Skills",
+   "ref": "",
+   "headline": "Victorian university support links removed from eight pages",
+   "changed": "Links to a university support package and to government partnership agreements were removed from the menu.",
+   "why": "The documents themselves may still be online.",
+   "date": "2026-12-26",
+   "link": "https://anialerts.com/link/efa0a32cc9035b0080f4841255d1ed2d"
+  },
+  {
+   "ids": [
+    "587665"
+   ],
+   "level": "Notable",
+   "source": "Vic Treasury and Finance",
+   "agency": "",
+   "ref": "",
+   "headline": "\"Environment\" and \"Climate\" drop out of Victorian department's name",
+   "changed": "\"Energy, Environment and Climate Action\" became \"Energy, Agriculture and Resources\" in a supplier table.",
+   "why": "Two other departments were renamed earlier in December.",
+   "date": "2026-12-26",
+   "link": "https://anialerts.com/link/dae3458dccd187f185ad40452a864c03"
+  },
+  {
+   "ids": [
+    "588935",
+    "588413",
+    "588422"
+   ],
+   "level": "Changed",
+   "source": "Parliament",
+   "agency": "",
+   "ref": "",
+   "headline": "One Nation now listed with five senators, two MPs",
+   "changed": "The Senate page now shows One Nation up from four, Labor up from 29 to 30 and the Coalition down to 26.",
+   "why": "ANI last checked the page in March, so these moves happened over several months.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/3320526ff1bda5a6dd7a6b992e892312"
+  },
+  {
+   "ids": [
+    "588846",
+    "588813",
+    "588811",
+    "588810",
+    "588808",
+    "588806",
+    "588797",
+    "588794",
+    "588786",
+    "588780",
+    "588779",
+    "588777",
+    "588776",
+    "588774",
+    "588773",
+    "588771",
+    "588770",
+    "588768",
+    "588766",
+    "588764",
+    "588763",
+    "588760",
+    "588759",
+    "588758",
+    "588757",
+    "588756",
+    "588753",
+    "588752",
+    "588751",
+    "588750",
+    "588749",
+    "588748",
+    "588747",
+    "588746",
+    "588745",
+    "588744",
+    "588742",
+    "588741",
+    "588737",
+    "588734",
+    "588732",
+    "588731",
+    "588730",
+    "588729",
+    "588728",
+    "588726",
+    "588725",
+    "588723",
+    "588722",
+    "588721",
+    "588719",
+    "588718",
+    "588716",
+    "588715",
+    "588714",
+    "588713",
+    "588712",
+    "588711",
+    "588710",
+    "588709",
+    "588707",
+    "588706",
+    "588705",
+    "588704"
+   ],
+   "level": "Changed",
+   "source": "Parliament",
+   "agency": "House of Representatives",
+   "ref": "",
+   "headline": "House of Representatives department publishes AI transparency statement",
+   "changed": "A link to the statement was added to the department's menu, with its 2025-26 annual report.",
+   "why": "Such statements set out how an agency uses AI.",
+   "date": "2026-12-27",
+   "link": "https://anialerts.com/link/a930a50e28a7d1da08753d55db85c022"
+  },
+  {
+   "ids": [
+    "589271"
+   ],
+   "level": "Changed",
+   "source": "Treasury",
+   "agency": "",
+   "ref": "",
+   "headline": "Treasury publishes 2025-26 annual report",
+   "changed": "The report for the year to 30 June 2026 was published.",
+   "why": "It includes audited accounts and performance results.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/4441e0422120455ed3010608b028ba80"
+  },
+  {
+   "ids": [
+    "588486"
+   ],
+   "level": "Changed",
+   "source": "Treasury",
+   "agency": "",
+   "ref": "",
+   "headline": "Treasury spent $22.2m on legal services in 2025-26",
+   "changed": "Spending of $22,178,840 was added to the page, covering internal and external costs.",
+   "why": "A new reporting method applies, so earlier years may not be comparable.",
+   "date": "2026-12-27",
+   "link": "https://anialerts.com/link/8dd6ffe31861688c28aeea8732100058"
+  },
+  {
+   "ids": [
+    "589263"
+   ],
+   "level": "Changed",
+   "source": "Treasury",
+   "agency": "AFSA",
+   "ref": "",
+   "headline": "Government sets expectations for bankruptcy regulator",
+   "changed": "A November 2026 statement was published for the Australian Financial Security Authority.",
+   "why": "It asks the regulator to support vulnerable people while limiting red tape.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/f872eb7b5591e3a82a334c436d8ef79c"
+  },
+  {
+   "ids": [
+    "589269"
+   ],
+   "level": "Changed",
+   "source": "Treasury",
+   "agency": "",
+   "ref": "FOI release",
+   "headline": "Construction still leads company insolvencies",
+   "changed": "Monthly updates from May to August 2026 were released, putting construction at 25% of insolvencies.",
+   "why": "They say any effect of the Middle East conflict had yet to show up.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/3903f5e7b89db7ad743adfccff7959b6"
+  },
+  {
+   "ids": [
+    "590420"
+   ],
+   "level": "Changed",
+   "source": "Treasury",
+   "agency": "",
+   "ref": "FOI release",
+   "headline": "Treasury's conflict of interest rules released",
+   "changed": "The policy for identifying, declaring and managing conflicts was released.",
+   "why": "It covers employees, office holders and contractors.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/05725ca6fbf8380fcbb63580bfcb28b2"
+  },
+  {
+   "ids": [
+    "588501"
+   ],
+   "level": "Changed",
+   "source": "Treasury",
+   "agency": "",
+   "ref": "",
+   "headline": "Treasury publishes 2026 staff census results",
+   "changed": "A link to the 2026 results was added above the 2025 ones.",
+   "why": "The census asks staff about leadership, workload and culture.",
+   "date": "2026-12-27",
+   "link": "https://anialerts.com/link/001ef30264af1048488867deee120a44"
+  },
+  {
+   "ids": [
+    "589258",
+    "589257"
+   ],
+   "level": "Changed",
+   "source": "Treasury",
+   "agency": "",
+   "ref": "",
+   "headline": "Australia and Japan set yearly finance ministers' talks",
+   "changed": "The outcome of the 5 October 2026 meeting in Tokyo was published, with a cooperation agreement.",
+   "why": "The talks cover critical minerals, energy security and supply chains. The agreement is not binding.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/c749c2a434cfbb2b453eb61bd0da7b3e"
+  },
+  {
+   "ids": [
+    "590520",
+    "590516",
+    "590523",
+    "590528"
+   ],
+   "level": "Changed",
+   "source": "Finance",
+   "agency": "",
+   "ref": "",
+   "headline": "Senior officials told which data duties they cannot delegate",
+   "changed": "Four guides were published for senior executives and chief data officers.",
+   "why": "Senior executives must stay across their area's data themselves.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/eb3e555c0256ba66e309e9d83e8dedc0"
+  },
+  {
+   "ids": [
+    "590207",
+    "590296",
+    "590225",
+    "590219",
+    "590182",
+    "590180",
+    "589717",
+    "589666",
+    "589660"
+   ],
+   "level": "Changed",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "New ministerial directions reset family visa queues",
+   "changed": "Directions 118 and 124 replaced Directions 103 and 117 from 15 December 2026.",
+   "why": "Existing priorities mostly stay, with partner applicants already in Australia still favoured.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/830dc64a7c5855d4b64aeb1d8bc0183b"
+  },
+  {
+   "ids": [
+    "590138",
+    "590139"
+   ],
+   "level": "Changed",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "FOI release",
+   "headline": "Migration mix to cost budget $335m over four years",
+   "changed": "Papers were released on the 2026-27 program, which stays at 185,000 places.",
+   "why": "Receipts fall because 70% of places go to people already in Australia.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/4dfe0fb20ba6a13faa679c63558563f0"
+  },
+  {
+   "ids": [
+    "590128"
+   ],
+   "level": "Changed",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "FOI release",
+   "headline": "Home Affairs maps its technology plans to 2036",
+   "changed": "The Digital Investment Plan was released, setting out six missions over three stages.",
+   "why": "It aims to replace outdated systems and make use of AI.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/619398141fbe472bb17bffeea1cf26c7"
+  },
+  {
+   "ids": [
+    "590145"
+   ],
+   "level": "Changed",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "FOI release",
+   "headline": "Rules for placing immigration detainees released",
+   "changed": "The instruction staff follow when deciding where detainees are held was released.",
+   "why": "It bars using placement as punishment, and says children are detained only as a last resort.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/efd3f48a5743e84db33b3ae3907561a1"
+  },
+  {
+   "ids": [
+    "590133"
+   ],
+   "level": "Changed",
+   "source": "Home Affairs",
+   "agency": "Border Force",
+   "ref": "FOI release",
+   "headline": "Border Force rules for operations without warrants released",
+   "changed": "The procedure for visits carried out by consent was released.",
+   "why": "Officers must leave at once if the occupant refuses or withdraws consent.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/1b719d88ec219863cee92e2f71807cf0"
+  },
+  {
+   "ids": [
+    "590109"
+   ],
+   "level": "Changed",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "FOI release",
+   "headline": "Four in 10 Moroccan visitor visas refused",
+   "changed": "Figures were released showing a 40.29% refusal rate in 2025-26.",
+   "why": "It was 22.76% in 2019-20.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/a897dc52ed1c741209d34736a9b9721a"
+  },
+  {
+   "ids": [
+    "590110"
+   ],
+   "level": "Changed",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "FOI release",
+   "headline": "Regional skilled visa queue reaches 27,052",
+   "changed": "Subclass 191 figures to 31 July 2026 were released.",
+   "why": "July 2026 had the most applications of any month shown, with 4,364.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/2e5efa4c14309fbf9efbecedd48bc7c4"
+  },
+  {
+   "ids": [
+    "590136"
+   ],
+   "level": "Changed",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "FOI release",
+   "headline": "Officials weighed higher backpacker visa caps and ages",
+   "changed": "Tables were released recommending possible increases for partner countries.",
+   "why": "They also show where talks on new and existing arrangements stood.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/3b1710f90d30e564a0448e4307604164"
+  },
+  {
+   "ids": [
+    "590532"
+   ],
+   "level": "Changed",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Home Affairs publishes 2025-26 annual report",
+   "changed": "The report for the year to 30 June 2026 was published.",
+   "why": "It includes audited accounts and performance results.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/e401e13c86b63d8a78f5e919594cf90d"
+  },
+  {
+   "ids": [
+    "590083"
+   ],
+   "level": "Changed",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Home Affairs staff want simpler processes and career paths",
+   "changed": "A 2026 Census Action Plan was published in response to staff feedback.",
+   "why": "It promises clearer priorities, sustainable workloads and more visible leaders.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/901a297cd09d982ddaebf6ba4653bc39"
+  },
+  {
+   "ids": [
+    "590502",
+    "590268"
+   ],
+   "level": "Changed",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Home Affairs drops intelligence stream from graduate program",
+   "changed": "The intelligence stream was removed from the list of graduate pathways.",
+   "why": "The page also now says graduates can advance to APS5 after finishing.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/25ed2cf97661f8addc269808497f2a26"
+  },
+  {
+   "ids": [
+    "589798"
+   ],
+   "level": "Changed",
+   "source": "Home Affairs",
+   "agency": "Border Force",
+   "ref": "",
+   "headline": "Ten more sponsors sanctioned by Border Force",
+   "changed": "The register of sanctioned sponsors rose from 1,850 to 1,860 entries.",
+   "why": "It lists businesses penalised over their obligations to sponsored workers.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/c1fd6bb9cb0be7f708d1a1a70959edd6"
+  },
+  {
+   "ids": [
+    "589886",
+    "590327",
+    "590279",
+    "589384",
+    "587800"
+   ],
+   "level": "Changed",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Home Affairs starts calling Nauru \"Naoero\"",
+   "changed": "\"Nauru, Republic of\" became \"Naoero, Republic of\" in the department's country lists.",
+   "why": "It reflects the country's change of official name.",
+   "date": "2026-12-28",
+   "link": "https://anialerts.com/link/955a82dbb2a9d402bafc253e9eddd0da"
+  },
+  {
+   "ids": [
+    "588125"
+   ],
+   "level": "Changed",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Water damage shuts Home Affairs Brisbane office",
+   "changed": "A notice says the Adelaide Street office is closed from 14 December until further notice.",
+   "why": "All appointments there have been rescheduled.",
+   "date": "2026-12-27",
+   "link": "https://anialerts.com/link/83d55286c86d14a4be27d22ad4324d53"
+  },
+  {
+   "ids": [
+    "588659"
+   ],
+   "level": "Changed",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Muslim community security grants open",
+   "changed": "The page now says the Security Uplift for Muslim Communities round is open until 15 February 2027.",
+   "why": "Only groups that succeeded at the expression of interest stage can apply.",
+   "date": "2026-12-27",
+   "link": "https://anialerts.com/link/5f9e6bec05495556e3e63c9b4e13930c"
+  },
+  {
+   "ids": [
+    "588611",
+    "590118",
+    "590120",
+    "590121"
+   ],
+   "level": "Changed",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "African Australian community grants open, worth $2.46m",
+   "changed": "Applications opened for the program's second stream, with a closing date extended to 21 January 2027.",
+   "why": "Groups can seek up to $150,000 over two years.",
+   "date": "2026-12-27",
+   "link": "https://anialerts.com/link/efb213c32ddb22a3c018363d93bb2fb5"
+  },
+  {
+   "ids": [
+    "588613",
+    "588616",
+    "588615",
+    "588612",
+    "588611",
+    "588610",
+    "588608",
+    "588606",
+    "588605",
+    "588604",
+    "588603",
+    "588597",
+    "588595",
+    "588584"
+   ],
+   "level": "Changed",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "New grant listed for Australian Jewish community projects",
+   "changed": "A link to \"Australian Jewish Community Priority Projects\" was added across the grants pages.",
+   "why": "ANI's record does not show how much is on offer.",
+   "date": "2026-12-27",
+   "link": "https://anialerts.com/link/db9dc5db972534804599d3e823f0f81e"
+  },
+  {
+   "ids": [
+    "587498"
+   ],
+   "level": "Changed",
+   "source": "Vic Premier and Cabinet",
+   "agency": "Education",
+   "ref": "",
+   "headline": "Four schools drop off Victorian closures page",
+   "changed": "Osbornes Flat, Wooragee and two St Joseph's schools were removed, and \"closures\" became \"impacts\".",
+   "why": "They were listed as relocating or closed on 14 December.",
+   "date": "2026-12-25",
+   "link": "https://anialerts.com/link/92dda4eba7135cfb8581dbe85030e0d4"
+  },
+  {
+   "ids": [
+    "587757"
+   ],
+   "level": "Changed",
+   "source": "Vic Premier and Cabinet",
+   "agency": "Housing Registrar",
+   "ref": "",
+   "headline": "Victorian community housing finances updated",
+   "changed": "The tables now include 2025-26, and the measures are grouped under four themes.",
+   "why": "They track the sector's homes, debt and operating results.",
+   "date": "2026-12-26",
+   "link": "https://anialerts.com/link/23cebf1511cbf01ed252d1615643b2c0"
+  },
+  {
+   "ids": [
+    "587523"
+   ],
+   "level": "Changed",
+   "source": "Vic Premier and Cabinet",
+   "agency": "Education",
+   "ref": "",
+   "headline": "Victorian student teacher placement payments rise",
+   "changed": "The page was updated for 2027, with some specialist school rates rising from $200 to $300 a day.",
+   "why": "Specialist campuses in all Victorian government schools now qualify.",
+   "date": "2026-12-25",
+   "link": "https://anialerts.com/link/599a94aa3ae6a74c264744bccf315f8a"
+  },
+  {
+   "ids": [
+    "587460"
+   ],
+   "level": "Changed",
+   "source": "Vic Justice",
+   "agency": "",
+   "ref": "",
+   "headline": "Victorian Justice department redraws its structure",
+   "changed": "Police and Emergency Services became one portfolio, and \"Victim Support\" was folded into other sections.",
+   "why": "The Victims of Crime Commissioner was added to the chart.",
+   "date": "2026-12-25",
+   "link": "https://anialerts.com/link/c4ec310e0d93ebf06286e51cea42e699"
+  }
+ ]
+}
