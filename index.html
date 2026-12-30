@@ -89,8 +89,8 @@ article{min-height:450px;background:#fff;display:flex;flex-direction:column}
 .h h3{margin:0;font-size:25px;line-height:1.14;letter-spacing:-.01em;text-wrap:balance;overflow-wrap:break-word}
 .S{background:var(--red);color:#fff}.N{background:var(--navy);color:#fff}.C{background:var(--grey)}
 .t{padding:18px 20px 20px;flex:1;display:flex;flex-direction:column;gap:10px;line-height:1.42}
-.t p{margin:0}.f{margin-top:auto;padding-top:6px;display:flex;justify-content:space-between;align-items:end;gap:12px}
-.f a{font-weight:700;padding-block:8px;white-space:nowrap}.f span{color:var(--mute);text-align:right;padding-block:8px}
+.t p{margin:0}.f{margin-top:auto;padding-top:6px;display:flex;align-items:end;flex-wrap:wrap;gap:0 16px}
+.h h3 a{text-decoration:none}.h h3 a:hover{text-decoration:underline;text-decoration-thickness:2px}.f a{font-weight:700;padding-block:8px;white-space:nowrap}.f span{margin-left:auto;color:var(--mute);text-align:right;padding-block:8px}
 .old{grid-column:1/-1;border-top:2px solid var(--navy);padding-top:20px;margin-top:28px}.old h2{margin:0;font-size:clamp(22px,2.8vw,30px);line-height:1.15}.old p{max-width:72ch;margin:10px 0 4px}
 #more{display:block;margin:0 auto 56px}
 .none{grid-column:1/-1;padding:40px 0;font-size:19px}
@@ -101,6 +101,7 @@ footer h2{color:#fff;font-size:18px;margin:0 0 6px}footer p{margin:0}
 <div class="w" id="g"></div><button id="more" class="ctl" hidden>Show more changes</button>
 <footer><div class="w"><div><h2>How the levels work</h2><p>Significant changes are big enough to lead a story, a study or a campaign. Notable ones are worth knowing if you report on, research or work in the area. Changed means smaller edits, kept on the record for when you need them.</p></div>
 <div><h2>Corrections</h2><p>Corrected cards will carry a dated note. Spotted a mistake? Email <a href="mailto:rosepmackenzie@gmail.com">rosepmackenzie@gmail.com</a>.</p></div></div></footer>
+<script src="share.js"></script>
 <script>{
 const L=['Significant','Notable','Changed'],col=['var(--red)','var(--navy)','var(--grey)'],PAGE=50;
 const $=i=>document.getElementById(i),e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -118,7 +119,9 @@ function signup(){const on=!!(SIGNUP||B[0]?.draft);$('su1').hidden=$('ts').hidde
 function list(){const uniq=k=>[...new Set(all().map(d=>d[k]).filter(Boolean))].sort(),s=$('df').value.trim().toLowerCase(),row=(k,v)=>`<button data-d="${e(k+':'+v)}" aria-pressed="${dep===k+':'+v}"><span>${e(v)}</span><span class="mono">${cnt(d=>d[k]===v)}</span></button>`;
 const a=uniq('source').filter(v=>v.toLowerCase().includes(s)),b=uniq('agency').filter(v=>v.toLowerCase().includes(s));
 $('dl').innerHTML=(s?'':`<button data-d="" aria-pressed="${!dep}">All departments</button>`)+(a.length?'<h3>Websites</h3>'+a.map(v=>row('source',v)).join(''):'')+(b.length?'<h3>Agencies named on cards</h3>'+b.map(v=>row('agency',v)).join(''):'')+(a.length+b.length?'':'<h3>No department matches</h3>')}
-const card=d=>`<article><div class="h ${d.level[0]}"><div class="mono"><span>${e(d.source)}${d.agency?', '+e(d.agency):''}<br>${e(d.level)}</span><time datetime="${e(d.date)}">${day(d.date)}</time></div><h3>${e(d.headline.replace(/-/g,'\u2011'))}</h3></div><div class="t"><p><strong>What changed:</strong> ${e(d.changed)}</p><p><strong>Why it matters:</strong> ${e(d.why)}</p><div class="f"><a href="${e(d.link)}" target="_blank" rel="noopener" aria-label="See the change: ${e(d.headline)}">See the change</a>${d.ref?`<span class="mono">${e(d.ref)}</span>`:''}</div></div></article>`;
+// Each card's own page, made by build_cards.py.
+const cardUrl=d=>'https://www.anialerts.com/c/'+encodeURIComponent(d.slug)+'/',hl=d=>e(d.headline.replace(/-/g,'\u2011'));
+const card=d=>`<article><div class="h ${d.level[0]}"><div class="mono"><span>${e(d.source)}${d.agency?', '+e(d.agency):''}<br>${e(d.level)}</span><time datetime="${e(d.date)}">${day(d.date)}</time></div><h3>${!d.slug?hl(d):`<a href="${cardUrl(d)}">${hl(d)}</a>`}</h3></div><div class="t"><p><strong>What changed:</strong> ${e(d.changed)}</p><p><strong>Why it matters:</strong> ${e(d.why)}</p><div class="f"><a href="${e(d.link)}" target="_blank" rel="noopener" aria-label="See the change: ${e(d.headline)}">See the change</a>${!d.slug?'':`<a href="${cardUrl(d)}" data-s aria-label="Share: ${e(d.headline)}">Share</a>`}${d.ref?`<span class="mono">${e(d.ref)}</span>`:''}</div></div></article>`;
 function draw(){const i=dep.indexOf(':'),k=dep.slice(0,i),v=dep.slice(i+1),on=!!(lv||dep||q);
 const hit=d=>(!lv||d.level===lv)&&(!dep||d[k]===v)&&(!q||[d.headline,d.changed,d.why,d.source,d.agency,d.ref].join(' ').toLowerCase().includes(q));
 let n=0,h='';B.forEach((b,x)=>{const r=b.cards.filter(hit),t=r.slice(0,Math.max(0,lim-n));if(t.length){if(x)h+=`<div class="old"><h2>Changes: ${span(b)}</h2>${on?'':`<p>${e(b.blurb)}</p>`}</div>`;h+=t.map(d=>card(d)).join('');if(!on&&t.length===r.length&&(SIGNUP||B[0].draft))h+=box()}n+=r.length});
@@ -132,7 +135,7 @@ $('bar').innerHTML=L.map((k,i)=>{const n=b.cards.filter(d=>d.level===k).length;r
 addEventListener('hashchange',()=>{lv=fromUrl();lim=PAGE;if(B.length)draw()});
 $('lv').innerHTML=`<button class="ctl" data-l="">All</button>`+L.map(k=>`<button class="ctl" data-l="${k}">${k}</button>`).join('');
 const top=()=>{lim=PAGE;try{history.replaceState(null,'',lv?'#'+lv.toLowerCase():location.pathname+location.search)}catch{}draw();const t=$('tools');if(t.getBoundingClientRect().top<=0)scrollTo(0,$('g').offsetTop-t.offsetHeight)};
-document.addEventListener('click',x=>{const b=x.target.closest('[data-l]'),c=x.target.closest('[data-d]');
+document.addEventListener('click',x=>{const s=x.target.closest('[data-s]');if(s&&!(x.metaKey||x.ctrlKey||x.shiftKey)){x.preventDefault();shareCard(s,s.href,s.closest('article').querySelector('h3').textContent.replace(/\u2011/g,'-'));return}const b=x.target.closest('[data-l]'),c=x.target.closest('[data-d]');
 if(b){lv=lv===b.dataset.l?'':b.dataset.l;top()}
 else if(c){dep=c.dataset.d;$('df').value='';open(false);top();$('db').focus({preventScroll:true})}
 else if(!x.target.closest('#dw'))open(false)});
