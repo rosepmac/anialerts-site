@@ -1,0 +1,811 @@
+{
+ "id": "2026-12-31",
+ "from": "2026-12-29",
+ "to": "2026-12-30",
+ "blurb": "A rule on paying small government subcontractors on time lapses on 1 January. The NDIS timeline cuts the window for making claims from two years to 90 days, and Health has taken its hearing services portal offline over the holidays as a cyber precaution.",
+ "draft": false,
+ "cards": [
+  {
+   "ids": [
+    "591624"
+   ],
+   "level": "Significant",
+   "source": "Treasury",
+   "agency": "",
+   "ref": "",
+   "headline": "Rule on paying small subcontractors on time to lapse",
+   "changed": "A notice says the policy lapses on 1 January 2027. It will still cover contracts that already include its clauses.",
+   "why": "Large contractors had to pay subcontracts up to $1m within 20 days. Faster terms are now an expectation.",
+   "date": "2026-12-30",
+   "link": "https://anialerts.com/link/fcb5a5a900eced456ebc59ade5544a33",
+   "page": "https://treasury.gov.au/publication/p2021-183909",
+   "slug": "591624"
+  },
+  {
+   "ids": [
+    "590628"
+   ],
+   "level": "Significant",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Allied health workforce strategy slips from 2025 to 2027",
+   "changed": "\"We expect to complete the strategy in 2025\" became \"we expect to publish the strategy in 2027\".",
+   "why": "Allied health professionals make up more than a quarter of the health workforce, according to the department.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/32432f0cd4bc204f4e1020dbaffa813e",
+   "page": "https://www.health.gov.au/our-work/national-allied-health-workforce-strategy",
+   "slug": "590628"
+  },
+  {
+   "ids": [
+    "591272"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Fifteen more statements on long-term detention tabled",
+   "changed": "Government responses to the Ombudsman's assessments rose from 426 to 441, with new ones dated September and November.",
+   "why": "The Ombudsman assesses the cases of people held in immigration detention for more than two years.",
+   "date": "2026-12-30",
+   "link": "https://anialerts.com/link/649d7200e99fa6c5ea51cb15f596868a",
+   "page": "https://www.homeaffairs.gov.au/reports-and-publications/reports/ombudsman-assessments",
+   "slug": "591272"
+  },
+  {
+   "ids": [
+    "591332"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Immigration detention numbers steady at 1,160",
+   "changed": "Statistics for September, October and November were added.",
+   "why": "The total was 1,158 in August. The average time held rose from 441 days to 454.",
+   "date": "2026-12-30",
+   "link": "https://anialerts.com/link/638fb0a680bfb1ff6b356f925d0b0565",
+   "page": "https://www.homeaffairs.gov.au/research-and-statistics/statistics/visa-statistics/live/immigration-detention",
+   "slug": "591332"
+  },
+  {
+   "ids": [
+    "591535"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Iran visa help widened to those with six months left",
+   "changed": "The page now covers people whose visa ends within six months, up from three.",
+   "why": "It sets out who may be invited to seek a temporary humanitarian stay. People cannot apply directly.",
+   "date": "2026-12-30",
+   "link": "https://anialerts.com/link/65d0d3d7086d704405092b9d1ae5c58b",
+   "page": "https://www.homeaffairs.gov.au/help-and-support/iran-visa-support",
+   "slug": "591535"
+  },
+  {
+   "ids": [
+    "591207",
+    "590231"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Home Affairs opens a library of its operational policies",
+   "changed": "An Operational Information Repository was added to the department's freedom of information pages.",
+   "why": "It holds a selection of policies and procedures, and the department says more will be added.",
+   "date": "2026-12-30",
+   "link": "https://anialerts.com/link/f802ade51ac733ea2a3a58769f4ea976",
+   "page": "https://www.homeaffairs.gov.au/access-and-accountability/freedom-of-information/information-publication-scheme",
+   "slug": "591207"
+  },
+  {
+   "ids": [
+    "591274"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Police computer access warrants more than double",
+   "changed": "The 2025-26 surveillance devices report was added, showing 92 computer access warrants, up from 42.",
+   "why": "Surveillance device warrants fell from 743 to 636, and none were refused.",
+   "date": "2026-12-30",
+   "link": "https://anialerts.com/link/22b8fb6d1ec28abb4e784f6086c8f8d8",
+   "page": "https://www.homeaffairs.gov.au/about-us/our-portfolios/criminal-justice/electronic-surveillance/surveillance-devices-act-2004-annual-reports",
+   "slug": "591274"
+  },
+  {
+   "ids": [
+    "591241",
+    "591303"
+   ],
+   "level": "Notable",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Border Force reports seven managed deliveries of illicit goods",
+   "changed": "The 2025-26 summary was added, listing six involving controlled precursors and one involving performance and image enhancing drugs.",
+   "why": "The law requires reports to Parliament on officers handling goods in ways that would otherwise be an offence.",
+   "date": "2026-12-30",
+   "link": "https://anialerts.com/link/318baad9aa9ec54f865c9fa01137cf1a",
+   "page": "https://www.homeaffairs.gov.au/reports-and-publications/reports/reports-to-parliament",
+   "slug": "591241"
+  },
+  {
+   "ids": [
+    "591588",
+    "591020",
+    "591026",
+    "590928"
+   ],
+   "level": "Notable",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "NDIS claim window cut from two years to 90 days",
+   "changed": "The reform timeline now lists the shorter window from 1 December 2026, and a one-year pause on plan indexation from July 2027.",
+   "why": "Price caps will also be held at 2026-27 levels through 2027-28.",
+   "date": "2026-12-30",
+   "link": "https://anialerts.com/link/d89fe040b1b5b38c55ae45f0200e50d4",
+   "page": "https://www.health.gov.au/resources/publications/securing-the-ndis-for-future-generations-timeline-0",
+   "slug": "591588"
+  },
+  {
+   "ids": [
+    "590886"
+   ],
+   "level": "Notable",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "NDIS advisers seek views on chiropractic, osteopathy and play therapy",
+   "changed": "A new public consultation on the three supports was added, closing on 7 February 2027.",
+   "why": "The committee will advise the government on whether the supports are safe, suitable and cost-effective.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/563d35e50943dde7100b860daf595a33",
+   "page": "https://www.health.gov.au/committees-and-groups/ndis-evidence-advisory-committee/how-to-get-involved-with-the-ndis-evidence-advisory-committee",
+   "slug": "590886"
+  },
+  {
+   "ids": [
+    "590839"
+   ],
+   "level": "Notable",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Gippsland disability advocacy service drops off national list",
+   "changed": "Gippsland Disability Advocacy Inc was removed from the National Disability Advocacy Program page. No other provider was removed.",
+   "why": "The program helps people with disability understand and exercise their rights.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/0f745163bf5e89bedbaf08f7b68a5a47",
+   "page": "https://www.health.gov.au/our-work/ndap",
+   "slug": "590839"
+  },
+  {
+   "ids": [
+    "590642"
+   ],
+   "level": "Notable",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Fifteen Commonwealth disability royal commission recommendations complete",
+   "changed": "The 2026 progress report was added, covering all 222 recommendations.",
+   "why": "The Commonwealth is solely or jointly responsible for 172 of them, and lists 80 as in progress.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/da307c57c21149d3f4ce29b7fa24b753",
+   "page": "https://www.health.gov.au/our-work/disability-royal-commission-response/implementing-recommendations",
+   "slug": "590642"
+  },
+  {
+   "ids": [
+    "590702",
+    "591100",
+    "590738"
+   ],
+   "level": "Notable",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Health takes hearing portal offline, citing holiday cyber risk",
+   "changed": "A notice says the Hearing Services Program portal is unavailable from 24 December to 4 January.",
+   "why": "The page calls it a precaution against increased cyber security risks over the holidays.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/e80640f965f2732ed18cf25020d0b88e",
+   "page": "https://www.health.gov.au/our-work/hearing-services-program?utm_source=hearingservices.gov.au&utm_medium=callout-home&utm_campaign=digital_transformation",
+   "slug": "590702"
+  },
+  {
+   "ids": [
+    "591559"
+   ],
+   "level": "Notable",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Report on IVF patients' and donors' experiences delayed until 2027",
+   "changed": "The public summary report moved from \"later in 2026\" to \"early 2027\".",
+   "why": "It covers a national survey and focus groups with donor-conceived people, donors and people who used fertility services.",
+   "date": "2026-12-30",
+   "link": "https://anialerts.com/link/eafaf2b35129b341bf619cb1dcdc49ec",
+   "page": "https://www.health.gov.au/our-work/assisted-reproductive-technology-sector-reforms",
+   "slug": "591559"
+  },
+  {
+   "ids": [
+    "590705"
+   ],
+   "level": "Notable",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Cancer nurse program funding rises $47m to $453m",
+   "changed": "The commitment since November 2023 went from $406m to $453m.",
+   "why": "Prostate cancer nurses move from the Prostate Cancer Foundation to the McGrath Foundation from 1 July 2027.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/e70f2f602f7f4f99f0e083834bf3c9dc",
+   "page": "https://www.health.gov.au/our-work/australian-cancer-nursing-and-navigation-program",
+   "slug": "590705"
+  },
+  {
+   "ids": [
+    "590826"
+   ],
+   "level": "Notable",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Brain cancer research mission extended under wider program",
+   "changed": "The page now says funding has been extended, and the mission joins the Australian Cancer Research Program from 2027.",
+   "why": "Its $126.4m in government and partner funding is now described as running to 2026-27.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/ab3ecbc164da74709ab86eb822843cdc",
+   "page": "https://www.health.gov.au/our-work/mrff-australian-brain-cancer-mission",
+   "slug": "590826"
+  },
+  {
+   "ids": [
+    "590711"
+   ],
+   "level": "Notable",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Child mental health survey results pushed to late 2027",
+   "changed": "The expected date moved from \"2027\" to \"late 2027\", and the page now says fieldwork has finished.",
+   "why": "The study will update how common mental health disorders are among Australian children and adolescents.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/e0d55a157939628bc69a76f44bb4e3bc",
+   "page": "https://www.health.gov.au/our-work/national-child-and-adolescent-mental-health-and-wellbeing-study",
+   "slug": "590711"
+  },
+  {
+   "ids": [
+    "590825"
+   ],
+   "level": "Notable",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Medicare review of audiometrists drops off current list",
+   "changed": "The review was removed from the committee's current reviews, and one on case conferencing was added.",
+   "why": "It examined whether audiometrists should count as allied health professionals for some Medicare hearing services.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/928538675bcd5e3ebb5eecebba430884",
+   "page": "https://www.health.gov.au/committees-and-groups/medicare-benefits-schedule-mbs-review-advisory-committee-mrac/mrac-current-reviews",
+   "slug": "590825"
+  },
+  {
+   "ids": [
+    "590845"
+   ],
+   "level": "Notable",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Aged care satisfaction highest since resident survey began",
+   "changed": "New 2025 results show 89% would recommend their home, up from 85% in 2023.",
+   "why": "Food remained the lowest-rated question, with 69% saying they liked it.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/fe90c19d185d194206429e157e05b273",
+   "page": "https://www.health.gov.au/our-work/residents-experience-survey/findings",
+   "slug": "590845"
+  },
+  {
+   "ids": [
+    "591064"
+   ],
+   "level": "Notable",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Twelve aged care homes exempt from 24-hour nurse rule",
+   "changed": "A list dated 27 October names the homes with current exemptions, and those whose exemptions have expired.",
+   "why": "Most are in New South Wales, and most rely on nurses on call.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/84e9e3b494847791c6e561db49808e63",
+   "page": "https://www.health.gov.au/sites/default/files/2026-10/registered-providers-with-an-exemption-from-the-24-7-registered-nurse-requirement.pdf",
+   "slug": "591064"
+  },
+  {
+   "ids": [
+    "590778"
+   ],
+   "level": "Notable",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Second midwives at home births to be covered from January",
+   "changed": "From 1 January 2027, they will be covered under the primary midwife's indemnity policy.",
+   "why": "An exemption that let midwives attend home births without insurance ends on 31 December 2026.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/7f21685023653357d482dfd5a9d84e8e",
+   "page": "https://www.health.gov.au/our-work/midwife-professional-indemnity-scheme-mpis",
+   "slug": "590778"
+  },
+  {
+   "ids": [
+    "590644",
+    "590777"
+   ],
+   "level": "Notable",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Vaccine advisers warn on counterfeit rabies products",
+   "changed": "Guidance for travellers and healthcare providers was added, along with statements on dengue vaccine and RSV protection.",
+   "why": "It covers counterfeit vaccines and immunoglobulin reported overseas.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/343721b51c698560eb63a2e754d247a8",
+   "page": "https://www.health.gov.au/committees-and-groups/atagi/statements",
+   "slug": "590644"
+  },
+  {
+   "ids": [
+    "590745",
+    "590742"
+   ],
+   "level": "Notable",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Health seeks views on a national medicines record",
+   "changed": "A consultation notice and a page describing the proposed record were added.",
+   "why": "The record would help people and health providers share medicines information. Submissions close on 5 February 2027.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/c17a952b56ce74157ea82efcabec2e36",
+   "page": "https://www.health.gov.au/topics/health-technologies-and-digital-health",
+   "slug": "590745"
+  },
+  {
+   "ids": [
+    "590694"
+   ],
+   "level": "Notable",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Final report on food standards law review published",
+   "changed": "The report on the Food Standards Australia New Zealand Act was added, dated 23 October 2026.",
+   "why": "Any changes to the Act would need agreement from both the Australian and New Zealand governments.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/88651e35797b42213283b8ffd11939f1",
+   "page": "https://www.health.gov.au/topics/food-and-nutrition",
+   "slug": "590694"
+  },
+  {
+   "ids": [
+    "590788"
+   ],
+   "level": "Notable",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Health adds seven privacy assessments to its register",
+   "changed": "New entries include an urgent care clinic survey, aged care worker screening data and Medicare's mental health check-in service.",
+   "why": "The register had last been updated in November 2025.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/8f215703b2f45a035db5e414e0174623",
+   "page": "https://www.health.gov.au/using-our-websites/website-privacy-policy/privacy-impact-assessment-register",
+   "slug": "590788"
+  },
+  {
+   "ids": [
+    "590818"
+   ],
+   "level": "Notable",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Health's FOI log grows by 78 entries",
+   "changed": "New titles include 1800MEDICARE spending, NDIS participant reductions and waiting times for home aged care.",
+   "why": "The log went from 767 to 845 entries, with the latest dated 16 December.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/fbd4cebd57983aa664f0bc65965bc909",
+   "page": "https://www.health.gov.au/resources/foi-disclosure-log?page=0",
+   "slug": "590818"
+  },
+  {
+   "ids": [
+    "590830"
+   ],
+   "level": "Notable",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Stoma appliance review still awaiting government decision",
+   "changed": "\"Outcomes will be considered by Government in the first half of 2025\" became \"currently with government for consideration\".",
+   "why": "The review looks at whether stoma products are clinically appropriate and fairly priced.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/da87130101efd08e52c7dac512ebc6d6",
+   "page": "https://www.health.gov.au/our-work/stoma-appliance-scheme/stoma-appliance-scheme-schedule-review",
+   "slug": "590830"
+  },
+  {
+   "ids": [
+    "590646"
+   ],
+   "level": "Notable",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Aged care accommodation census report published",
+   "changed": "Instructions for completing the census were replaced by a link to the 2026 report.",
+   "why": "Trade reporting on the census says about 12,000 beds could need major redevelopment within five years.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/a220a3d76b96e97e3d6e6a3d55639775",
+   "page": "https://www.health.gov.au/our-work/residential-aged-care/managing/places-to-people-embedding-choice-in-residential-aged-care",
+   "slug": "590646"
+  },
+  {
+   "ids": [
+    "591402"
+   ],
+   "level": "Notable",
+   "source": "Infrastructure",
+   "agency": "",
+   "ref": "",
+   "headline": "Norfolk Island assembly members to be paid $39,000 a year",
+   "changed": "The transition assembly's questions and answers grew from three pages to seven, adding pay, voting and candidate rules.",
+   "why": "The part-time members will develop recommendations on the island's future governance. Voting will not be compulsory.",
+   "date": "2026-12-30",
+   "link": "https://anialerts.com/link/cf114a729a99bfbee1ad10855599609b",
+   "page": "https://www.infrastructure.gov.au/sites/default/files/documents/norfolk-island-transition-assembly-faqs.pdf",
+   "slug": "591402"
+  },
+  {
+   "ids": [
+    "591255",
+    "591393",
+    "591394",
+    "591396",
+    "591390"
+   ],
+   "level": "Changed",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Four agencies report no use of unexplained wealth powers",
+   "changed": "Annual reports for 2025-26 were added for ACT, Northern Territory and South Australian police and the NSW Crime Commission.",
+   "why": "Each reported zero production orders and zero notices to financial institutions under the national scheme.",
+   "date": "2026-12-30",
+   "link": "https://anialerts.com/link/ea5c777df204f2d439a11b6e2884129e",
+   "page": "https://www.homeaffairs.gov.au/about-us/our-portfolios/criminal-justice/proceeds-of-crime-act",
+   "slug": "591255"
+  },
+  {
+   "ids": [
+    "591389",
+    "591248",
+    "591252"
+   ],
+   "level": "Changed",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Home Affairs approves 10 new assumed identities",
+   "changed": "The 2025-26 report was added, showing 10 authorities granted, three cancelled and none refused.",
+   "why": "Officers used them for surveillance in customs and migration investigations.",
+   "date": "2026-12-30",
+   "link": "https://anialerts.com/link/baee481a188e5317aa740f1a53e2aa9b",
+   "page": "https://www.homeaffairs.gov.au/reports-and-pubs/files/assumed-identities-report-annual-report-2025-26.pdf",
+   "slug": "591389"
+  },
+  {
+   "ids": [
+    "591386"
+   ],
+   "level": "Changed",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Import controls extended to 10 more drugs",
+   "changed": "A customs notice says importing them has needed permission since 30 November 2026.",
+   "why": "Export controls were also extended to nine drugs, in line with United Nations decisions and Australian medicine scheduling.",
+   "date": "2026-12-30",
+   "link": "https://anialerts.com/link/8c8a7aef684fdf8773f94a0b092c96f8",
+   "page": "https://www.abf.gov.au/help-and-support-subsite/CustomsNotices/2026-38.pdf",
+   "slug": "591386"
+  },
+  {
+   "ids": [
+    "591385"
+   ],
+   "level": "Changed",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Customs duty cuts start 1 January under three trade deals",
+   "changed": "A notice lists lower rates for some British cheese, iron and steel, and some Emirati iron, steel and aluminium.",
+   "why": "Concessions for car testing goods and machinery parts were also widened, backdated to July 2026.",
+   "date": "2026-12-30",
+   "link": "https://anialerts.com/link/0eac68a9e8bed93e28177ecc20ff8ac4",
+   "page": "https://www.abf.gov.au/help-and-support-subsite/CustomsNotices/2026-40.pdf",
+   "slug": "591385"
+  },
+  {
+   "ids": [
+    "591031",
+    "590542",
+    "591141",
+    "591035"
+   ],
+   "level": "Changed",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Multicultural council consulted on 2027-28 migration program",
+   "changed": "The council's 1 December communique says Home Affairs sought its views.",
+   "why": "Members discussed the program's size, the mix of skilled and family migration, and pathways to permanent residence.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/20f6f3d52a6e447537f54cc1ceeb9939",
+   "page": "https://www.homeaffairs.gov.au/mca/PDFs/communique-amc-meeting-1-december-2026.pdf",
+   "slug": "591031"
+  },
+  {
+   "ids": [
+    "591600",
+    "590206"
+   ],
+   "level": "Changed",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Skilled visa expressions of interest move to ImmiAccount",
+   "changed": "SkillSelect password instructions were replaced by guidance on signing in through ImmiAccount.",
+   "why": "People seeking skilled visas now create, view and manage their expressions of interest there.",
+   "date": "2026-12-30",
+   "link": "https://anialerts.com/link/cc42c9cc932803f69bb222ae5129a82b",
+   "page": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skillselect/expression-of-interest/change-a-skillselect-password",
+   "slug": "591600"
+  },
+  {
+   "ids": [
+    "591148",
+    "591538",
+    "591250",
+    "591446",
+    "591462"
+   ],
+   "level": "Changed",
+   "source": "Home Affairs",
+   "agency": "",
+   "ref": "",
+   "headline": "Citizenship pages spell out when applications cannot be approved",
+   "changed": "New sections cover grounds such as identity, national security and having recently ceased to be a citizen.",
+   "why": "The grounds vary between pages. Some also list criminal charges and prison sentences.",
+   "date": "2026-12-30",
+   "link": "https://anialerts.com/link/a2c3907250e18fb92071e6d925a9e3eb",
+   "page": "https://immi.homeaffairs.gov.au/citizenship-subsite/Pages/Conferral/born-in-australia-and-stateless.aspx",
+   "slug": "591148"
+  },
+  {
+   "ids": [
+    "590691",
+    "590693",
+    "590758",
+    "590794",
+    "591112",
+    "590755"
+   ],
+   "level": "Changed",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Health corrects outdated hours for youth mental health service",
+   "changed": "Six pages changed eheadspace's hours from \"9am to 1am\" to \"3pm to 10pm\".",
+   "why": "The service changed its hours in July 2025, so the pages had been out of date for over a year.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/c790e502fb6d8e5e657e28ebd11a98bf",
+   "page": "https://www.health.gov.au/topics/alcohol/alcohol-throughout-life/alcohol-and-young-people",
+   "slug": "590691"
+  },
+  {
+   "ids": [
+    "590704"
+   ],
+   "level": "Changed",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Phone number replaced by full stop on palliative care page",
+   "changed": "The number for Carers Australia, 1800 242 636, was replaced by a single full stop.",
+   "why": "The page lists contacts for people seeking palliative care support.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/b102b1a86cb0fa24a98d3e94cefff242",
+   "page": "https://www.health.gov.au/topics/palliative-care/palliative-care-contacts",
+   "slug": "590704"
+  },
+  {
+   "ids": [
+    "591395",
+    "591404",
+    "591397",
+    "591398",
+    "591400",
+    "590631"
+   ],
+   "level": "Changed",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Home support manual drops July 2027 transition date",
+   "changed": "The manual no longer says the program will move to Support at Home from July 2027, and adds its extension to 2029.",
+   "why": "The Commonwealth Home Support Program is an entry-level aged care service for older people.",
+   "date": "2026-12-30",
+   "link": "https://anialerts.com/link/40cfaaabfc91e20798321fc888b59588",
+   "page": "https://www.health.gov.au/sites/default/files/2026-09/summary_of_changes_-_september_2026.pdf",
+   "slug": "591395"
+  },
+  {
+   "ids": [
+    "590793"
+   ],
+   "level": "Changed",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Medical research fund grows to $26.2b",
+   "changed": "The September 2026 figure replaced a March 2026 figure of $25.4b.",
+   "why": "The government uses some of the fund's net interest to pay for medical research.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/7ddc228699ceddb9e411b37c86748ea5",
+   "page": "https://www.health.gov.au/our-work/mrff/about",
+   "slug": "590793"
+  },
+  {
+   "ids": [
+    "591560",
+    "590861"
+   ],
+   "level": "Changed",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Two reviews of surgical implant listings run late",
+   "changed": "Final reports on shoulder components and spinal fusion cages moved from November 2026 into 2027.",
+   "why": "The reviews inform advice on the Prescribed List, which sets what private insurers pay for implants.",
+   "date": "2026-12-30",
+   "link": "https://anialerts.com/link/7a8e897f238a88a10eaf8c080a3cdf0f",
+   "page": "https://www.health.gov.au/our-work/shoulder-humeral-components-prescribed-list-post-listing-review",
+   "slug": "591560"
+  },
+  {
+   "ids": [
+    "590662"
+   ],
+   "level": "Changed",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Sexual health advice adds doxy-PEP and mpox vaccination",
+   "changed": "The prevention page now suggests asking a health professional about both, depending on eligibility.",
+   "why": "Doxy-PEP can reduce the risk of some infections if taken soon after sexual contact.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/825d5f8332f4904a94c3826463c289ab",
+   "page": "https://www.health.gov.au/sti/prevention",
+   "slug": "590662"
+  },
+  {
+   "ids": [
+    "591126"
+   ],
+   "level": "Changed",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Menopause hormone therapy advice reworded",
+   "changed": "Benefits \"will outweigh the risks\" became \"usually outweigh the risks\", for healthy women within 10 years of menopause.",
+   "why": "The earlier version referred to healthy people \"at the expected age of menopause\".",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/edb69a0fb531de486de4a2a2b0df9076",
+   "page": "https://www.health.gov.au/perimenopause/understanding/myths-and-facts",
+   "slug": "591126"
+  },
+  {
+   "ids": [
+    "590911"
+   ],
+   "level": "Changed",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Five autism strategy documents replaced by one",
+   "changed": "The first-year update had separate files on five reviews, including diagnosis and employment. It now has a single file.",
+   "why": "The listed date also went backwards, from 6 October to 6 March 2026.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/4e64eedb8379624c42ec9a21ee3e83b9",
+   "page": "https://www.health.gov.au/resources/publications/national-autism-strategy-2025-31-first-year-implementation-update-2025",
+   "slug": "590911"
+  },
+  {
+   "ids": [
+    "590630"
+   ],
+   "level": "Changed",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Rural doctor skills payment made ongoing",
+   "changed": "The page had limited payments to the period ending 31 December 2026.",
+   "why": "Eligible doctors can receive up to $21,000 a year for primary care combined with emergency or advanced skills.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/5af464428d0e75e737ddbd8adf4f9374",
+   "page": "https://www.health.gov.au/our-work/workforce-incentive-program/workforce-incentive-program-rural-advanced-skills-stream",
+   "slug": "590630"
+  },
+  {
+   "ids": [
+    "590674"
+   ],
+   "level": "Changed",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Health network \"audits\" become \"assurance\"",
+   "changed": "\"Audit program\" became \"assurance program\", and primary health networks are now \"reviewed\" rather than \"audited\".",
+   "why": "The program checks whether the networks are operating in line with their funding agreements.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/a9be4c9905d156bd1ea83b53e46cea09",
+   "page": "https://www.health.gov.au/our-work/phn/how-we-support-PHNs",
+   "slug": "590674"
+  },
+  {
+   "ids": [
+    "590632"
+   ],
+   "level": "Changed",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "NSW takes over as chair of health chiefs forum",
+   "changed": "NSW Health Secretary Susan Pearce replaced South Australia's chief executive as chair.",
+   "why": "The forum supports the work of federal, state and territory health ministers.",
+   "date": "2026-12-29",
+   "link": "https://anialerts.com/link/1fc9518adf8c80482b6d7d39fbc6c95c",
+   "page": "https://www.health.gov.au/committees-and-groups/health-chief-executives-forum-hcef",
+   "slug": "590632"
+  },
+  {
+   "ids": [
+    "591401"
+   ],
+   "level": "Changed",
+   "source": "Infrastructure",
+   "agency": "",
+   "ref": "",
+   "headline": "Television reception problems in Shortland under review",
+   "changed": "A privacy assessment for the Shortland Household Television Reception Initiative was added, dated 15 December.",
+   "why": "The initiative is investigating the cause of reported reception problems.",
+   "date": "2026-12-30",
+   "link": "https://anialerts.com/link/363dcc372f5fd6a53407abbb83e77d77",
+   "page": "https://www.infrastructure.gov.au/sites/default/files/documents/pia-register-publication-table-august-2026.pdf",
+   "slug": "591401"
+  }
+ ]
+}

@@ -25,9 +25,9 @@ PAGE = '''<!DOCTYPE html>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../card.css"></head><body>
 <header><div class="w"><a href="../../"><b>ANI Alerts</b></a><a href="../../signup.html">Sign up for updates</a></div></header>
-<main class="w"><article><div class="h {css}"><div class="mono"><span>{where}<br>{level}</span><time datetime="{iso}">{day}</time></div><h1>{shown}</h1></div>
+<main class="w"><article><div class="h {css}"><div class="mono"><span>{where}<br>{level}</span><time datetime="{iso}">Detected<br>{day}</time></div><h1>{shown}</h1></div>
 <div class="t"><p><strong>What changed:</strong> {changed}</p><p><strong>Why it matters:</strong> {why}</p>
-<div class="f"><a href="{link}" target="_blank" rel="noopener">See the change</a><button id="s" hidden>Share</button>{ref}</div></div></article>
+<div class="f"><div><a href="{link}" target="_blank" rel="noopener">See the change</a>{page}</div><button id="s" hidden>Share</button>{ref}</div></div></article>
 <p class="beta">Please note ANI Alerts is in beta. The interpretation of the changes should be checked directly via the See the change link.</p>
 <p><a class="all" href="../../">See all changes</a></p>
 <p class="fix">Spotted a mistake? Email <a href="mailto:rosepmackenzie@gmail.com">rosepmackenzie@gmail.com</a>.</p></main>
@@ -63,6 +63,7 @@ def main():
                 changed=e(c['changed']), why=e(c['why']), css=c['level'][0], level=e(c['level']),
                 where=e(c['source'] + (', ' + c['agency'] if c.get('agency') else '')),
                 iso=e(c['date']), day=f'{d.day} {d:%b %Y}', link=e(c['link']),
+                page=f'<a class="pg" href="{e(c["page"])}" target="_blank" rel="noopener">Go to page</a>' if c.get('page', '').startswith(('http://', 'https://')) else '',
                 ref=f'<span class="mono">{e(c["ref"])}</span>' if c.get('ref') else '')
         if added:
             (ROOT / f'batches/{name}.json').write_text(json.dumps(batch, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
