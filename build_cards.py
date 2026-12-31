@@ -26,7 +26,7 @@ PAGE = '''<!DOCTYPE html>
 <link rel="stylesheet" href="../../card.css"></head><body>
 <header><div class="w"><a href="../../"><b>ANI Alerts</b></a><a href="../../signup.html">Sign up for updates</a></div></header>
 <main class="w"><article><div class="h {css}"><div class="mono"><span>{where}<br>{level}</span><time datetime="{iso}">Detected<br>{day}</time></div><h1>{shown}</h1></div>
-<div class="t"><p><strong>What changed:</strong> {changed}</p><p><strong>Why it matters:</strong> {why}</p>
+<div class="t"><p><strong>What changed:</strong> {changed}</p>{why}
 <div class="f"><div><a href="{link}" target="_blank" rel="noopener">See the change</a>{page}</div><button id="s" hidden>Share</button>{ref}</div></div></article>
 <p class="beta">Please note ANI Alerts is in beta. The interpretation of the changes should be checked directly via the See the change link.</p>
 <p><a class="all" href="../../">See all changes</a></p>
@@ -60,7 +60,7 @@ def main():
             d = date.fromisoformat(c['date'])
             pages[cid] = PAGE.format(
                 url=f'{SITE}c/{cid}/', headline=e(c['headline']), shown=e(c['headline'].replace('-', '\u2011')),
-                changed=e(c['changed']), why=e(c['why']), css=c['level'][0], level=e(c['level']),
+                changed=e(c['changed']), why=f'<p><strong>Why it matters:</strong> {e(c["why"])}</p>' if c.get('why') else '', css=c['level'][0], level=e(c['level']),
                 where=e(c['source'] + (', ' + c['agency'] if c.get('agency') else '')),
                 iso=e(c['date']), day=f'{d.day} {d:%b %Y}', link=e(c['link']),
                 page=f'<a class="pg" href="{e(c["page"])}" target="_blank" rel="noopener">Go to page</a>' if c.get('page', '').startswith(('http://', 'https://')) else '',
