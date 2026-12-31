@@ -27,7 +27,7 @@ PAGE = '''<!DOCTYPE html>
 <header><div class="w"><a href="../../"><b>ANI Alerts</b></a><a href="../../signup.html">Sign up for updates</a></div></header>
 <main class="w"><article><div class="h {css}"><div class="mono"><span>{where}<br>{level}</span><time datetime="{iso}">Detected<br>{day}</time></div><h1>{shown}</h1></div>
 <div class="t"><p><strong>What changed:</strong> {changed}</p>{why}
-<div class="f"><div><a href="{link}" target="_blank" rel="noopener">See the change</a>{page}</div><button id="s" hidden>Share</button>{ref}</div></div></article>
+<div class="f"><div><a href="{link}" target="_blank" rel="noopener">See the change</a>{page}<button id="s" class="pg" hidden>Share</button></div>{ref}</div></div></article>
 <p class="beta">Please note ANI Alerts is in beta. The interpretation of the changes should be checked directly via the See the change link.</p>
 <p><a class="all" href="../../">See all changes</a></p>
 <p class="fix">Spotted a mistake? Email <a href="mailto:rosepmackenzie@gmail.com">rosepmackenzie@gmail.com</a>.</p></main>
