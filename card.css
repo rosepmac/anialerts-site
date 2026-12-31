@@ -7,7 +7,7 @@ a{color:inherit;text-underline-offset:3px}
 .mono{font:500 13px/1.45 'JetBrains Mono',ui-monospace,monospace}
 .w{max-width:1192px;margin:auto;padding-inline:max(16px,3vw)}
 header{background:var(--navy);color:#fff}header .w{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 24px;padding-block:14px}
-header a{padding-block:6px}header b{font-size:22px}header a:first-child{text-decoration:none}
+header a{padding-block:6px}header b{font-size:22px}nav{display:flex;flex-wrap:wrap;gap:0 24px}header .w>a{text-decoration:none}
 main.w{max-width:680px;padding-block:32px 56px}main>p{margin:18px 0 0}
 article{background:#fff}
 .h{padding:22px 26px 28px;min-height:230px;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
