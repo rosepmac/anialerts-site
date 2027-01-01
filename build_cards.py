@@ -24,7 +24,7 @@ PAGE = '''<!DOCTYPE html>
 <meta name="twitter:card" content="summary_large_image">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../card.css"></head><body>
-<header><div class="w"><a href="../../"><b>ANI Alerts</b></a><nav><a href="../../about.html">About</a><a href="../../coverage.html">Coverage</a><a href="../../signup.html">Sign up for updates</a></nav></div></header>
+<header><div class="w"><a href="../../"><b>ANI Alerts</b></a><nav><a href="../../about.html">About</a><a href="../../coverage.html">Coverage</a><a href="../../foi-weekly.html">FOI Weekly</a><a href="../../signup.html">Sign up for updates</a></nav></div></header>
 <main class="w"><article><div class="h {css}"><div class="mono"><span>{where}<br>{level}</span><time datetime="{iso}">Detected<br>{day}</time></div><h1>{shown}</h1></div>
 <div class="t"><p><strong>What changed:</strong> {changed}</p>{why}
 <div class="f"><div><a href="{link}" target="_blank" rel="noopener">See the change</a>{page}<button id="s" class="pg" hidden>Share</button></div>{ref}</div></div></article>
