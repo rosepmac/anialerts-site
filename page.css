@@ -12,3 +12,15 @@ main.page{max-width:1192px;padding-block:8px 56px}
 @media(max-width:700px){.page section{grid-template-columns:minmax(0,1fr)}}
 .page .steps{list-style:decimal;padding-left:1.4em}
 .page ul.dots{list-style:disc;padding-left:1.4em;margin-block:10px 14px}.page ul.dots li{padding-block:3px;border:0}
+/* FOI Weekly page */
+.page .lead{margin:0;padding-block:32px 28px;max-width:60ch;font-size:clamp(19px,2.2vw,23px);line-height:1.45;border:0}
+.page .lead+section{border-top:1px solid #d5dae4}
+.page .sub{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);align-items:center;gap:20px 48px;background:var(--navy);color:#fff;padding:34px clamp(20px,4vw,40px);margin-top:32px;border:0}
+.sub h2{font-size:clamp(26px,3vw,34px)}.page .sub p{color:#dfe4ec;margin-top:6px}.sub form{display:flex;gap:10px}
+.sub input[type=email]{flex:1;min-height:54px;border:0;border-radius:0;padding:0 16px;font:inherit;background:#fff;color:var(--navy)}.sub input::placeholder{color:#667085}
+.sub button{min-height:54px;border:0;border-radius:0;padding:0 26px;font:inherit;font-weight:700;background:var(--red);color:#fff;cursor:pointer}.sub button:hover{background:#a93226}.sub button:disabled{opacity:.7}
+.sub :focus-visible{outline-color:#fff}.sub #ok{grid-column:1/-1;outline:0}.page .sub #er{color:#ffc9c2;margin-top:8px}.page .sm{font-size:15px}.hp{position:absolute;left:-9999px}
+.page .arch{border:0;padding-top:44px}.arch article{background:none;padding-block:22px;border-bottom:1px solid #d5dae4}.arch article:first-child{padding-top:0}
+.arch h3{margin:0;font-size:20px;line-height:1.25;letter-spacing:-.005em}.arch h3 a{text-decoration-thickness:1px}.arch h3 a:hover{text-decoration-thickness:3px}.page .arch article p{margin-top:8px}
+.arch summary{display:inline-flex;align-items:center;min-height:44px;margin-top:24px;padding:0 18px;background:var(--navy);color:#fff;font-weight:700;cursor:pointer;list-style:none}.arch summary::-webkit-details-marker{display:none}.arch details[open] summary{margin-bottom:12px}.page .arch details .sm{color:var(--mute)}.arch details article{padding-block:14px}.arch details h3{font-size:18px}
+@media(max-width:700px){.page .sub{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){.sub form{flex-direction:column}.sub input[type=email]{flex:none}}
