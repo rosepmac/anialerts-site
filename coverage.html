@@ -15,6 +15,29 @@
 <section><h2>Federal departments</h2><div><ul><li>Department of Defence</li><li>Department of Education</li><li>Department of Finance</li><li>Department of Health, Disability and Ageing</li><li>Department of Home Affairs</li><li>Department of Industry, Science and Resources</li><li>Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts</li><li>Department of the Prime Minister and Cabinet</li><li>Parliament of Australia (aph.gov.au)</li><li>The Treasury</li></ul></div></section>
 <section><h2>Federal agencies</h2><div><ul><li>Australian Curriculum, Assessment and Reporting Authority</li><li>AusTender (tenders.gov.au)</li><li>Commonwealth Ombudsman</li><li>National Disability Insurance Agency (NDIS)</li><li>Office of the Australian Information Commissioner</li><li>Services Australia</li></ul></div></section>
 <section><h2>Currently paused</h2><div><p>Victorian government departments. Earlier changes from these sites are still on ANI Alerts.</p></div></section>
-<section><h2>Missing something?</h2><div><p>Suggest a website to track by emailing <a href="mailto:rosepmackenzie@gmail.com">rosepmackenzie@gmail.com</a>.</p></div></section>
+<section id="request"><h2>Missing something?</h2><div><div id="in"><p>Request a department or agency to be added to ANI's coverage.</p>
+<form id="f" class="req" novalidate><label for="ag">Department or agency</label><input id="ag" type="text" name="agency" maxlength="200" aria-describedby="er" required>
+<label for="em">Your email address</label><input id="em" type="email" name="email" maxlength="254" autocomplete="email" aria-describedby="er" required>
+<input class="hp" id="hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true"><p id="er" aria-live="polite"></p><button id="go">Send request</button></form>
+<p class="sm">We'll only use your email to follow up on this request.</p></div>
+<div id="ok" tabindex="-1" hidden><p><b>Request sent</b></p><p>Thanks. We've recorded your request for <span id="what"></span>.</p><p><button id="again" class="link" type="button">Request another</button></p></div></div></section>
 <p class="go"><a class="all" href="./">See the latest changes</a></p></main>
+<script>{
+// Saves requests to the "Coverage requests" tab of the private ANI Alerts Google Sheet, through the same Apps Script web app as signup.html.
+// The script replies "requested" once saved. The body is JSON so that a script without request support rejects it instead of adding a subscriber.
+const SHEET='https://script.google.com/macros/s/AKfycbwf3IEgAoNv0o8z-2C3cbNM4AEJCxaeIKpf09NJl_lTNENSN72OqKGt8Gy2n15svyg/exec';
+const $=i=>document.getElementById(i),err=(t,el)=>{$('er').textContent=t;for(const i of['ag','em'])$(i).setAttribute('aria-invalid',i===el);if(el)$(el).focus()};
+$('ag').oninput=$('em').oninput=()=>err('');
+$('f').onsubmit=async x=>{x.preventDefault();const agency=$('ag').value.trim(),email=$('em').value.trim();
+if(!agency)return err('Enter a department or agency.','ag');
+if(!email||!$('em').checkValidity())return err('Enter a valid email address.','em');
+if($('hp').value)return;
+$('go').disabled=true;$('go').textContent='Sending';err('');
+try{const r=await fetch(SHEET+'?type=request',{method:'POST',body:JSON.stringify({agency,email})});
+if(!r.ok||(await r.text()).trim()!=='requested')throw 0;
+$('what').textContent=agency;$('in').hidden=true;$('ok').hidden=false;$('ok').focus()}
+catch(e){err("That didn't go through. Please try again in a minute, or email rosepmackenzie@gmail.com.")}
+$('go').disabled=false;$('go').textContent='Send request'};
+$('again').onclick=()=>{$('ag').value='';$('ok').hidden=true;$('in').hidden=false;$('ag').focus()};
+}</script>
 </body></html>
