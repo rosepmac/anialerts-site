@@ -19,7 +19,11 @@
    "date": "2026-12-30",
    "link": "https://anialerts.com/link/fcb5a5a900eced456ebc59ade5544a33",
    "page": "https://treasury.gov.au/publication/p2021-183909",
-   "slug": "591624"
+   "slug": "591624",
+   "keywords": [
+    "Small business",
+    "Contracts and tenders"
+   ]
   },
   {
    "ids": [
@@ -35,7 +39,11 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/32432f0cd4bc204f4e1020dbaffa813e",
    "page": "https://www.health.gov.au/our-work/national-allied-health-workforce-strategy",
-   "slug": "590628"
+   "slug": "590628",
+   "keywords": [
+    "Health workforce",
+    "Delays"
+   ]
   },
   {
    "ids": [
@@ -51,7 +59,11 @@
    "date": "2026-12-30",
    "link": "https://anialerts.com/link/649d7200e99fa6c5ea51cb15f596868a",
    "page": "https://www.homeaffairs.gov.au/reports-and-publications/reports/ombudsman-assessments",
-   "slug": "591272"
+   "slug": "591272",
+   "keywords": [
+    "Detention and offshore processing",
+    "Inquiries and responses"
+   ]
   },
   {
    "ids": [
@@ -67,7 +79,11 @@
    "date": "2026-12-30",
    "link": "https://anialerts.com/link/638fb0a680bfb1ff6b356f925d0b0565",
    "page": "https://www.homeaffairs.gov.au/research-and-statistics/statistics/visa-statistics/live/immigration-detention",
-   "slug": "591332"
+   "slug": "591332",
+   "keywords": [
+    "Detention and offshore processing",
+    "Statistics"
+   ]
   },
   {
    "ids": [
@@ -83,7 +99,11 @@
    "date": "2026-12-30",
    "link": "https://anialerts.com/link/65d0d3d7086d704405092b9d1ae5c58b",
    "page": "https://www.homeaffairs.gov.au/help-and-support/iran-visa-support",
-   "slug": "591535"
+   "slug": "591535",
+   "keywords": [
+    "Visas and migration",
+    "Iran"
+   ]
   },
   {
    "ids": [
@@ -100,7 +120,11 @@
    "date": "2026-12-30",
    "link": "https://anialerts.com/link/f802ade51ac733ea2a3a58769f4ea976",
    "page": "https://www.homeaffairs.gov.au/access-and-accountability/freedom-of-information/information-publication-scheme",
-   "slug": "591207"
+   "slug": "591207",
+   "keywords": [
+    "Government transparency",
+    "FOI"
+   ]
   },
   {
    "ids": [
@@ -116,7 +140,11 @@
    "date": "2026-12-30",
    "link": "https://anialerts.com/link/22b8fb6d1ec28abb4e784f6086c8f8d8",
    "page": "https://www.homeaffairs.gov.au/about-us/our-portfolios/criminal-justice/electronic-surveillance/surveillance-devices-act-2004-annual-reports",
-   "slug": "591274"
+   "slug": "591274",
+   "keywords": [
+    "Annual reports",
+    "Police and surveillance powers"
+   ]
   },
   {
    "ids": [
@@ -133,7 +161,11 @@
    "date": "2026-12-30",
    "link": "https://anialerts.com/link/318baad9aa9ec54f865c9fa01137cf1a",
    "page": "https://www.homeaffairs.gov.au/reports-and-publications/reports/reports-to-parliament",
-   "slug": "591241"
+   "slug": "591241",
+   "keywords": [
+    "Borders and customs",
+    "Police and surveillance powers"
+   ]
   },
   {
    "ids": [
@@ -152,7 +184,11 @@
    "date": "2026-12-30",
    "link": "https://anialerts.com/link/d89fe040b1b5b38c55ae45f0200e50d4",
    "page": "https://www.health.gov.au/resources/publications/securing-the-ndis-for-future-generations-timeline-0",
-   "slug": "591588"
+   "slug": "591588",
+   "keywords": [
+    "NDIS and disability",
+    "New rules"
+   ]
   },
   {
    "ids": [
@@ -168,7 +204,11 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/563d35e50943dde7100b860daf595a33",
    "page": "https://www.health.gov.au/committees-and-groups/ndis-evidence-advisory-committee/how-to-get-involved-with-the-ndis-evidence-advisory-committee",
-   "slug": "590886"
+   "slug": "590886",
+   "keywords": [
+    "NDIS and disability",
+    "Reviews and consultations"
+   ]
   },
   {
    "ids": [
@@ -184,7 +224,14 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/0f745163bf5e89bedbaf08f7b68a5a47",
    "page": "https://www.health.gov.au/our-work/ndap",
-   "slug": "590839"
+   "slug": "590839",
+   "keywords": [
+    "NDIS and disability",
+    "Regional and rural",
+    "Information removed",
+    "Gippsland Disability Advocacy",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -200,7 +247,11 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/da307c57c21149d3f4ce29b7fa24b753",
    "page": "https://www.health.gov.au/our-work/disability-royal-commission-response/implementing-recommendations",
-   "slug": "590642"
+   "slug": "590642",
+   "keywords": [
+    "NDIS and disability",
+    "Inquiries and responses"
+   ]
   },
   {
    "ids": [
@@ -218,7 +269,11 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/e80640f965f2732ed18cf25020d0b88e",
    "page": "https://www.health.gov.au/our-work/hearing-services-program?utm_source=hearingservices.gov.au&utm_medium=callout-home&utm_campaign=digital_transformation",
-   "slug": "590702"
+   "slug": "590702",
+   "keywords": [
+    "Cyber security",
+    "Services offline or closed"
+   ]
   },
   {
    "ids": [
@@ -234,7 +289,11 @@
    "date": "2026-12-30",
    "link": "https://anialerts.com/link/eafaf2b35129b341bf619cb1dcdc49ec",
    "page": "https://www.health.gov.au/our-work/assisted-reproductive-technology-sector-reforms",
-   "slug": "591559"
+   "slug": "591559",
+   "keywords": [
+    "Reproductive and sexual health",
+    "Delays"
+   ]
   },
   {
    "ids": [
@@ -250,7 +309,14 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/e70f2f602f7f4f99f0e083834bf3c9dc",
    "page": "https://www.health.gov.au/our-work/australian-cancer-nursing-and-navigation-program",
-   "slug": "590705"
+   "slug": "590705",
+   "keywords": [
+    "Cancer and palliative care",
+    "Health workforce",
+    "Grants and funding",
+    "McGrath Foundation",
+    "Prostate Cancer Foundation"
+   ]
   },
   {
    "ids": [
@@ -266,7 +332,12 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/ab3ecbc164da74709ab86eb822843cdc",
    "page": "https://www.health.gov.au/our-work/mrff-australian-brain-cancer-mission",
-   "slug": "590826"
+   "slug": "590826",
+   "keywords": [
+    "Cancer and palliative care",
+    "Medical research",
+    "Grants and funding"
+   ]
   },
   {
    "ids": [
@@ -282,7 +353,12 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/e0d55a157939628bc69a76f44bb4e3bc",
    "page": "https://www.health.gov.au/our-work/national-child-and-adolescent-mental-health-and-wellbeing-study",
-   "slug": "590711"
+   "slug": "590711",
+   "keywords": [
+    "Mental health",
+    "Children and young people",
+    "Delays"
+   ]
   },
   {
    "ids": [
@@ -298,7 +374,12 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/928538675bcd5e3ebb5eecebba430884",
    "page": "https://www.health.gov.au/committees-and-groups/medicare-benefits-schedule-mbs-review-advisory-committee-mrac/mrac-current-reviews",
-   "slug": "590825"
+   "slug": "590825",
+   "keywords": [
+    "Medicare",
+    "Reviews and consultations",
+    "Information removed"
+   ]
   },
   {
    "ids": [
@@ -314,7 +395,11 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/fe90c19d185d194206429e157e05b273",
    "page": "https://www.health.gov.au/our-work/residents-experience-survey/findings",
-   "slug": "590845"
+   "slug": "590845",
+   "keywords": [
+    "Aged care",
+    "Statistics"
+   ]
   },
   {
    "ids": [
@@ -330,7 +415,11 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/84e9e3b494847791c6e561db49808e63",
    "page": "https://www.health.gov.au/sites/default/files/2026-10/registered-providers-with-an-exemption-from-the-24-7-registered-nurse-requirement.pdf",
-   "slug": "591064"
+   "slug": "591064",
+   "keywords": [
+    "Aged care",
+    "Health workforce"
+   ]
   },
   {
    "ids": [
@@ -346,7 +435,13 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/7f21685023653357d482dfd5a9d84e8e",
    "page": "https://www.health.gov.au/our-work/midwife-professional-indemnity-scheme-mpis",
-   "slug": "590778"
+   "slug": "590778",
+   "keywords": [
+    "Reproductive and sexual health",
+    "Health workforce",
+    "Insurance and risk",
+    "New rules"
+   ]
   },
   {
    "ids": [
@@ -363,7 +458,11 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/343721b51c698560eb63a2e754d247a8",
    "page": "https://www.health.gov.au/committees-and-groups/atagi/statements",
-   "slug": "590644"
+   "slug": "590644",
+   "keywords": [
+    "Medicines and treatments",
+    "Infectious diseases"
+   ]
   },
   {
    "ids": [
@@ -380,7 +479,13 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/c17a952b56ce74157ea82efcabec2e36",
    "page": "https://www.health.gov.au/topics/health-technologies-and-digital-health",
-   "slug": "590745"
+   "slug": "590745",
+   "keywords": [
+    "Medicines and treatments",
+    "Reviews and consultations",
+    "Privacy and data",
+    "Technology and digital services"
+   ]
   },
   {
    "ids": [
@@ -396,7 +501,12 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/88651e35797b42213283b8ffd11939f1",
    "page": "https://www.health.gov.au/topics/food-and-nutrition",
-   "slug": "590694"
+   "slug": "590694",
+   "keywords": [
+    "Reviews and consultations",
+    "Food and alcohol",
+    "New Zealand"
+   ]
   },
   {
    "ids": [
@@ -412,7 +522,12 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/8f215703b2f45a035db5e414e0174623",
    "page": "https://www.health.gov.au/using-our-websites/website-privacy-policy/privacy-impact-assessment-register",
-   "slug": "590788"
+   "slug": "590788",
+   "keywords": [
+    "Aged care",
+    "Medicare",
+    "Privacy and data"
+   ]
   },
   {
    "ids": [
@@ -428,7 +543,13 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/fbd4cebd57983aa664f0bc65965bc909",
    "page": "https://www.health.gov.au/resources/foi-disclosure-log?page=0",
-   "slug": "590818"
+   "slug": "590818",
+   "keywords": [
+    "NDIS and disability",
+    "Aged care",
+    "Medicare",
+    "FOI"
+   ]
   },
   {
    "ids": [
@@ -444,7 +565,12 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/da87130101efd08e52c7dac512ebc6d6",
    "page": "https://www.health.gov.au/our-work/stoma-appliance-scheme/stoma-appliance-scheme-schedule-review",
-   "slug": "590830"
+   "slug": "590830",
+   "keywords": [
+    "Medicines and treatments",
+    "Reviews and consultations",
+    "Delays"
+   ]
   },
   {
    "ids": [
@@ -460,7 +586,11 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/a220a3d76b96e97e3d6e6a3d55639775",
    "page": "https://www.health.gov.au/our-work/residential-aged-care/managing/places-to-people-embedding-choice-in-residential-aged-care",
-   "slug": "590646"
+   "slug": "590646",
+   "keywords": [
+    "Aged care",
+    "Statistics"
+   ]
   },
   {
    "ids": [
@@ -476,7 +606,13 @@
    "date": "2026-12-30",
    "link": "https://anialerts.com/link/cf114a729a99bfbee1ad10855599609b",
    "page": "https://www.infrastructure.gov.au/sites/default/files/documents/norfolk-island-transition-assembly-faqs.pdf",
-   "slug": "591402"
+   "slug": "591402",
+   "keywords": [
+    "Elections and Parliament",
+    "Regional and rural",
+    "External territories",
+    "Norfolk Island"
+   ]
   },
   {
    "ids": [
@@ -496,7 +632,17 @@
    "date": "2026-12-30",
    "link": "https://anialerts.com/link/ea5c777df204f2d439a11b6e2884129e",
    "page": "https://www.homeaffairs.gov.au/about-us/our-portfolios/criminal-justice/proceeds-of-crime-act",
-   "slug": "591255"
+   "slug": "591255",
+   "keywords": [
+    "Police and surveillance powers",
+    "New South Wales",
+    "South Australia",
+    "ACT",
+    "Northern Territory"
+   ],
+   "search": [
+    "Annual reports"
+   ]
   },
   {
    "ids": [
@@ -514,7 +660,11 @@
    "date": "2026-12-30",
    "link": "https://anialerts.com/link/baee481a188e5317aa740f1a53e2aa9b",
    "page": "https://www.homeaffairs.gov.au/reports-and-pubs/files/assumed-identities-report-annual-report-2025-26.pdf",
-   "slug": "591389"
+   "slug": "591389",
+   "keywords": [
+    "Annual reports",
+    "Police and surveillance powers"
+   ]
   },
   {
    "ids": [
@@ -530,7 +680,11 @@
    "date": "2026-12-30",
    "link": "https://anialerts.com/link/8c8a7aef684fdf8773f94a0b092c96f8",
    "page": "https://www.abf.gov.au/help-and-support-subsite/CustomsNotices/2026-38.pdf",
-   "slug": "591386"
+   "slug": "591386",
+   "keywords": [
+    "Borders and customs",
+    "New rules"
+   ]
   },
   {
    "ids": [
@@ -546,7 +700,13 @@
    "date": "2026-12-30",
    "link": "https://anialerts.com/link/0eac68a9e8bed93e28177ecc20ff8ac4",
    "page": "https://www.abf.gov.au/help-and-support-subsite/CustomsNotices/2026-40.pdf",
-   "slug": "591385"
+   "slug": "591385",
+   "keywords": [
+    "Borders and customs",
+    "Foreign relations",
+    "United Arab Emirates",
+    "United Kingdom"
+   ]
   },
   {
    "ids": [
@@ -565,7 +725,11 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/20f6f3d52a6e447537f54cc1ceeb9939",
    "page": "https://www.homeaffairs.gov.au/mca/PDFs/communique-amc-meeting-1-december-2026.pdf",
-   "slug": "591031"
+   "slug": "591031",
+   "keywords": [
+    "Visas and migration",
+    "Multicultural communities"
+   ]
   },
   {
    "ids": [
@@ -582,7 +746,11 @@
    "date": "2026-12-30",
    "link": "https://anialerts.com/link/cc42c9cc932803f69bb222ae5129a82b",
    "page": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skillselect/expression-of-interest/change-a-skillselect-password",
-   "slug": "591600"
+   "slug": "591600",
+   "keywords": [
+    "Visas and migration",
+    "Technology and digital services"
+   ]
   },
   {
    "ids": [
@@ -602,7 +770,11 @@
    "date": "2026-12-30",
    "link": "https://anialerts.com/link/a2c3907250e18fb92071e6d925a9e3eb",
    "page": "https://immi.homeaffairs.gov.au/citizenship-subsite/Pages/Conferral/born-in-australia-and-stateless.aspx",
-   "slug": "591148"
+   "slug": "591148",
+   "keywords": [
+    "Visas and migration",
+    "Citizenship"
+   ]
   },
   {
    "ids": [
@@ -623,7 +795,11 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/c790e502fb6d8e5e657e28ebd11a98bf",
    "page": "https://www.health.gov.au/topics/alcohol/alcohol-throughout-life/alcohol-and-young-people",
-   "slug": "590691"
+   "slug": "590691",
+   "keywords": [
+    "Mental health",
+    "headspace"
+   ]
   },
   {
    "ids": [
@@ -639,7 +815,11 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/b102b1a86cb0fa24a98d3e94cefff242",
    "page": "https://www.health.gov.au/topics/palliative-care/palliative-care-contacts",
-   "slug": "590704"
+   "slug": "590704",
+   "keywords": [
+    "Cancer and palliative care",
+    "Information removed"
+   ]
   },
   {
    "ids": [
@@ -660,7 +840,11 @@
    "date": "2026-12-30",
    "link": "https://anialerts.com/link/40cfaaabfc91e20798321fc888b59588",
    "page": "https://www.health.gov.au/sites/default/files/2026-09/summary_of_changes_-_september_2026.pdf",
-   "slug": "591395"
+   "slug": "591395",
+   "keywords": [
+    "Aged care",
+    "Information removed"
+   ]
   },
   {
    "ids": [
@@ -676,7 +860,11 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/7ddc228699ceddb9e411b37c86748ea5",
    "page": "https://www.health.gov.au/our-work/mrff/about",
-   "slug": "590793"
+   "slug": "590793",
+   "keywords": [
+    "Medical research",
+    "Grants and funding"
+   ]
   },
   {
    "ids": [
@@ -693,7 +881,13 @@
    "date": "2026-12-30",
    "link": "https://anialerts.com/link/7a8e897f238a88a10eaf8c080a3cdf0f",
    "page": "https://www.health.gov.au/our-work/shoulder-humeral-components-prescribed-list-post-listing-review",
-   "slug": "591560"
+   "slug": "591560",
+   "keywords": [
+    "Medicines and treatments",
+    "Reviews and consultations",
+    "Insurance and risk",
+    "Delays"
+   ]
   },
   {
    "ids": [
@@ -709,7 +903,12 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/825d5f8332f4904a94c3826463c289ab",
    "page": "https://www.health.gov.au/sti/prevention",
-   "slug": "590662"
+   "slug": "590662",
+   "keywords": [
+    "Medicines and treatments",
+    "Infectious diseases",
+    "Reproductive and sexual health"
+   ]
   },
   {
    "ids": [
@@ -725,7 +924,12 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/edb69a0fb531de486de4a2a2b0df9076",
    "page": "https://www.health.gov.au/perimenopause/understanding/myths-and-facts",
-   "slug": "591126"
+   "slug": "591126",
+   "keywords": [
+    "Medicines and treatments",
+    "Reproductive and sexual health",
+    "Renamed or reworded"
+   ]
   },
   {
    "ids": [
@@ -741,7 +945,11 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/4e64eedb8379624c42ec9a21ee3e83b9",
    "page": "https://www.health.gov.au/resources/publications/national-autism-strategy-2025-31-first-year-implementation-update-2025",
-   "slug": "590911"
+   "slug": "590911",
+   "keywords": [
+    "NDIS and disability",
+    "Autism"
+   ]
   },
   {
    "ids": [
@@ -757,7 +965,12 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/5af464428d0e75e737ddbd8adf4f9374",
    "page": "https://www.health.gov.au/our-work/workforce-incentive-program/workforce-incentive-program-rural-advanced-skills-stream",
-   "slug": "590630"
+   "slug": "590630",
+   "keywords": [
+    "Health workforce",
+    "Primary health care",
+    "Regional and rural"
+   ]
   },
   {
    "ids": [
@@ -773,7 +986,11 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/a9be4c9905d156bd1ea83b53e46cea09",
    "page": "https://www.health.gov.au/our-work/phn/how-we-support-PHNs",
-   "slug": "590674"
+   "slug": "590674",
+   "keywords": [
+    "Primary health care",
+    "Renamed or reworded"
+   ]
   },
   {
    "ids": [
@@ -789,7 +1006,12 @@
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/1fc9518adf8c80482b6d7d39fbc6c95c",
    "page": "https://www.health.gov.au/committees-and-groups/health-chief-executives-forum-hcef",
-   "slug": "590632"
+   "slug": "590632",
+   "keywords": [
+    "Senior appointments",
+    "New South Wales",
+    "South Australia"
+   ]
   },
   {
    "ids": [
@@ -805,7 +1027,11 @@
    "date": "2026-12-30",
    "link": "https://anialerts.com/link/363dcc372f5fd6a53407abbb83e77d77",
    "page": "https://www.infrastructure.gov.au/sites/default/files/documents/pia-register-publication-table-august-2026.pdf",
-   "slug": "591401"
+   "slug": "591401",
+   "keywords": [
+    "Privacy and data",
+    "New South Wales"
+   ]
   }
  ]
 }

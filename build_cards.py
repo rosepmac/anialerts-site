@@ -9,6 +9,7 @@ Never change or remove a slug once published: it is the card's public link.
 import json, pathlib, shutil
 from datetime import date
 from html import escape as e
+from urllib.parse import quote
 
 ROOT = pathlib.Path(__file__).resolve().parent
 SITE = 'https://www.anialerts.com/'
@@ -27,7 +28,7 @@ PAGE = '''<!DOCTYPE html>
 <header><div class="w"><a href="../../"><b>ANI Alerts</b></a><nav><a href="../../about.html">About</a><a href="../../coverage.html">Coverage</a><a href="../../foi-weekly.html">FOI Weekly</a><a href="../../signup.html">Sign up for updates</a></nav></div></header>
 <main class="w"><article><div class="h {css}"><div class="mono"><span>{where}<br>{level}</span><time datetime="{iso}">Detected<br>{day}</time></div><h1>{shown}</h1></div>
 <div class="t"><p><strong>What changed:</strong> {changed}</p>{why}
-<div class="f"><div><a href="{link}" target="_blank" rel="noopener">See the change</a>{page}<button id="s" class="pg" hidden>Share</button></div>{ref}</div></div></article>
+<div class="f"><div><a href="{link}" target="_blank" rel="noopener">See the change</a>{page}<button id="s" class="pg" hidden>Share</button></div>{ref}</div>{keywords}</div></article>
 <p class="beta">ANI Alerts is in beta. Change summaries should be checked via the See the change link.</p>
 <p><a class="all" href="../../">See all changes</a></p>
 <p class="fix">Spotted a mistake? Email <a href="mailto:rosepmackenzie@gmail.com">rosepmackenzie@gmail.com</a>.</p></main>
@@ -39,6 +40,12 @@ def main():
     names = json.loads((ROOT / 'batches/index.json').read_text(encoding='utf-8'))
     batches = {n: json.loads((ROOT / f'batches/{n}.json').read_text(encoding='utf-8')) for n in names}
     batches = {n: b for n, b in batches.items() if not b.get('draft')}
+    known = {k['name'] for k in json.loads((ROOT / 'keywords.json').read_text(encoding='utf-8'))}
+    for n, b in batches.items():
+        for c in b['cards']:
+            bad = set(c.get('keywords', [])) - known
+            if bad or not 2 <= len(c.get('keywords', [])) <= 5:
+                raise SystemExit(f'{n}: {c["headline"]!r} ' + (f'has keywords not in keywords.json: {sorted(bad)}' if bad else 'needs two to five keywords'))
     slugs = [c['slug'] for b in batches.values() for c in b['cards'] if c.get('slug')]
     used = set(slugs)
     if len(used) != len(slugs):
@@ -62,6 +69,7 @@ def main():
                 url=f'{SITE}c/{cid}/', headline=e(c['headline']), shown=e(c['headline'].replace('-', '\u2011')),
                 changed=e(c['changed']), why=f'<p><strong>Why it matters:</strong> {e(c["why"])}</p>' if c.get('why') else '', css=c['level'][0], level=e(c['level']),
                 where=e(c['source'] + (', ' + c['agency'] if c.get('agency') else '')),
+                keywords='<p class="k">Keywords: ' + ', '.join(f'<a href="../../?k={quote(k)}">{e(k)}</a>' for k in c['keywords']) + '</p>',
                 iso=e(c['date']), day=f'{d.day} {d:%b %Y}', link=e(c['link']),
                 page=f'<a class="pg" href="{e(c["page"])}" target="_blank" rel="noopener">Go to page</a>' if c.get('page', '').startswith(('http://', 'https://')) else '',
                 ref=f'<span class="mono">{e(c["ref"])}</span>' if c.get('ref') else '')

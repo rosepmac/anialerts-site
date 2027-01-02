@@ -18,7 +18,12 @@
    "why": "Parliament calls it a precaution and says its website was not hit by a cyber incident.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/f95604d25bce16e02f7d25943bd23d88",
-   "slug": "589969"
+   "slug": "589969",
+   "keywords": [
+    "Elections and Parliament",
+    "Cyber security",
+    "Services offline or closed"
+   ]
   },
   {
    "ids": [
@@ -34,7 +39,11 @@
    "why": "The department oversees national cyber security policy, and says it found and contained the incident itself.",
    "date": "2026-12-27",
    "link": "https://anialerts.com/link/83d55286c86d14a4be27d22ad4324d53",
-   "slug": "588125"
+   "slug": "588125",
+   "keywords": [
+    "Cyber security",
+    "Services offline or closed"
+   ]
   },
   {
    "ids": [
@@ -50,7 +59,14 @@
    "why": "That is about $3.9m a person, based on a separate release putting the average population at 95.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/a337b73cb4942ad0c6094850c6b21d91",
-   "slug": "590132"
+   "slug": "590132",
+   "keywords": [
+    "Asylum and refugees",
+    "Detention and offshore processing",
+    "Government spending",
+    "FOI",
+    "Nauru"
+   ]
   },
   {
    "ids": [
@@ -65,7 +81,14 @@
    "why": "They warn Australia could lose visa waiver access to the US without it. No agreement is shown.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/01520556775621e504ac1375762c0753",
-   "slug": "590151"
+   "slug": "590151",
+   "keywords": [
+    "Borders and customs",
+    "Foreign relations",
+    "Privacy and data",
+    "FOI",
+    "United States"
+   ]
   },
   {
    "ids": [
@@ -93,7 +116,11 @@
    "why": "It applies to second and third working holiday visas, which are tied to specified work.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/9a9433447474263000275c57873fcf08",
-   "slug": "590317"
+   "slug": "590317",
+   "keywords": [
+    "Visas and migration",
+    "New rules"
+   ]
   },
   {
    "ids": [
@@ -110,7 +137,12 @@
    "why": "That is the visa that lets people leave Australia and return while they wait.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/50bc3528075268ffc1c1910e6522a1dc",
-   "slug": "590335"
+   "slug": "590335",
+   "keywords": [
+    "Visas and migration",
+    "Asylum and refugees",
+    "New rules"
+   ]
   },
   {
    "ids": [
@@ -259,7 +291,12 @@
    "why": "The changes follow November's change of government.",
    "date": "2026-12-26",
    "link": "https://anialerts.com/link/39bc0722d993b022282e663c5e486ec7",
-   "slug": "587767"
+   "slug": "587767",
+   "keywords": [
+    "Schools and education",
+    "Information removed",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -274,7 +311,12 @@
    "why": "The inquiry examined the \"forever chemicals\" known as PFAS.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/4e97968a4240dba35266b553da95b750",
-   "slug": "589697"
+   "slug": "589697",
+   "keywords": [
+    "Inquiries and responses",
+    "Environment and energy",
+    "PFAS"
+   ]
   },
   {
    "ids": [
@@ -290,7 +332,12 @@
    "why": "The program is worth $23.4m. The page does not say it has ended.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/7d10e476331c52e5f82cf5c13057e770",
-   "slug": "589761"
+   "slug": "589761",
+   "keywords": [
+    "Cyber security",
+    "Small business",
+    "Information removed"
+   ]
   },
   {
    "ids": [
@@ -305,7 +352,11 @@
    "why": "Disclosure logs let the public see what has already been released under FOI.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/d11ec92811925d03a81b3994dfd320f8",
-   "slug": "589250"
+   "slug": "589250",
+   "keywords": [
+    "Government transparency",
+    "FOI"
+   ]
   },
   {
    "ids": [
@@ -321,7 +372,12 @@
    "why": "They replace Angelia Grant and Diane Brown as deputy secretaries.",
    "date": "2026-12-27",
    "link": "https://anialerts.com/link/15fd0ab731857eb1432f0eecd292d840",
-   "slug": "588481"
+   "slug": "588481",
+   "keywords": [
+    "Department restructures",
+    "Senior appointments",
+    "Economy and cost of living"
+   ]
   },
   {
    "ids": [
@@ -338,7 +394,11 @@
    "why": "It asks for a smaller tax gap, stronger cyber security and support for vulnerable taxpayers.",
    "date": "2026-12-27",
    "link": "https://anialerts.com/link/14a0d7a3982fda22e5b557dfd03dba50",
-   "slug": "588469"
+   "slug": "588469",
+   "keywords": [
+    "Statements of expectations",
+    "Tax and superannuation"
+   ]
   },
   {
    "ids": [
@@ -353,7 +413,11 @@
    "why": "It sets the rules for company accounts, audits and sustainability reports.",
    "date": "2026-12-27",
    "link": "https://anialerts.com/link/d04e6e0145dbbcbbf02d2b8895171a17",
-   "slug": "588463"
+   "slug": "588463",
+   "keywords": [
+    "Department restructures",
+    "Companies and insolvency"
+   ]
   },
   {
    "ids": [
@@ -368,7 +432,11 @@
    "why": "The thresholds decide which deals must be cleared by the ACCC before they go ahead.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/460a70b615e4fc2727a7b6bc6c1b2b8d",
-   "slug": "590233"
+   "slug": "590233",
+   "keywords": [
+    "Reviews and consultations",
+    "Companies and insolvency"
+   ]
   },
   {
    "ids": [
@@ -385,7 +453,14 @@
    "why": "Anyone affected can still have a say, with closing dates running into February 2027.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/93a8232da981cc90f196d9bdeba61bd5",
-   "slug": "589802"
+   "slug": "589802",
+   "keywords": [
+    "Reviews and consultations",
+    "Tax and superannuation",
+    "Banking and payments",
+    "Companies and insolvency",
+    "Family and sexual violence"
+   ]
   },
   {
    "ids": [
@@ -401,7 +476,11 @@
    "why": "The yearly statement estimates how much revenue tax concessions cost the budget.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/2401254a78929e54a5a6bd96cf6a9ef4",
-   "slug": "590074"
+   "slug": "590074",
+   "keywords": [
+    "Government spending",
+    "Tax and superannuation"
+   ]
   },
   {
    "ids": [
@@ -416,7 +495,12 @@
    "why": "The estimates covered retirement balances and the gender gap in super.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/0d4f81dfbe1a5f9283dd9a97a623bdd4",
-   "slug": "589252"
+   "slug": "589252",
+   "keywords": [
+    "Tax and superannuation",
+    "Children and young people",
+    "FOI"
+   ]
   },
   {
    "ids": [
@@ -431,7 +515,13 @@
    "why": "The log does not say what was discussed. NAB emailed its results to officials that morning.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/464f33350a04ea035c5428fa5f027879",
-   "slug": "589253"
+   "slug": "589253",
+   "keywords": [
+    "Integrity and disclosures",
+    "Banking and payments",
+    "FOI",
+    "NAB"
+   ]
   },
   {
    "ids": [
@@ -446,7 +536,17 @@
    "why": "The department later told KPMG the work would not extend past 30 June.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/9821d7cafbfd07fefb38b438bba56c4d",
-   "slug": "590141"
+   "slug": "590141",
+   "keywords": [
+    "Detention and offshore processing",
+    "Consultants",
+    "FOI",
+    "KPMG",
+    "Nauru"
+   ],
+   "search": [
+    "Asylum and refugees"
+   ]
   },
   {
    "ids": [
@@ -462,7 +562,11 @@
    "why": "It gives a first view of payments under mandatory reporting, though it says businesses are confused about their obligations.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/d3cc885032f0137676308e754cc1cc89",
-   "slug": "590127"
+   "slug": "590127",
+   "keywords": [
+    "Cyber security",
+    "Statistics"
+   ]
   },
   {
    "ids": [
@@ -477,7 +581,13 @@
    "why": "The register shows when outside organisations cover costs for the department's officials.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/b1f07612d90cf42855c26696985deada",
-   "slug": "590288"
+   "slug": "590288",
+   "keywords": [
+    "Borders and customs",
+    "Integrity and disclosures",
+    "Official travel",
+    "World Customs Organization"
+   ]
   },
   {
    "ids": [
@@ -494,7 +604,12 @@
    "why": "The count goes back to 1994 and includes people still appealing.",
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/914eb7c0a981d21eec02bb78615519cb",
-   "slug": "590521"
+   "slug": "590521",
+   "keywords": [
+    "Visas and migration",
+    "Asylum and refugees",
+    "Statistics"
+   ]
   },
   {
    "ids": [
@@ -509,7 +624,12 @@
    "why": "New Zealanders were the largest group among character cancellations.",
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/ec3eb4b362df6486c8c80ca3e1bc3a09",
-   "slug": "590527"
+   "slug": "590527",
+   "keywords": [
+    "Visas and migration",
+    "Statistics",
+    "New Zealand"
+   ]
   },
   {
    "ids": [
@@ -525,7 +645,13 @@
    "why": "It had a Defence permit. The exporter's and buyer's details are blacked out.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/564d1a63f7597265b517cca7596eea9a",
-   "slug": "590134"
+   "slug": "590134",
+   "keywords": [
+    "Borders and customs",
+    "Foreign relations",
+    "FOI",
+    "France"
+   ]
   },
   {
    "ids": [
@@ -541,7 +667,18 @@
    "why": "They asked for at least 100 flying hours a week, possibly running to the end of 2027.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/7c0bed3b162262f30fdca890159ba8b0",
-   "slug": "590135"
+   "slug": "590135",
+   "keywords": [
+    "Borders and customs",
+    "Aircraft",
+    "FOI",
+    "Christmas Island",
+    "Cocos (Keeling) Islands"
+   ],
+   "search": [
+    "Contracts and tenders",
+    "External territories"
+   ]
   },
   {
    "ids": [
@@ -556,7 +693,13 @@
    "why": "That averages about $8.3m a year, with almost all of it going to the program itself.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/329d898212dd4902896616e97441491d",
-   "slug": "590137"
+   "slug": "590137",
+   "keywords": [
+    "Multicultural communities",
+    "Grants and funding",
+    "Government spending",
+    "FOI"
+   ]
   },
   {
    "ids": [
@@ -571,7 +714,13 @@
    "why": "The average wait improved over the same period, from 119 days to 104.",
    "date": "2026-12-27",
    "link": "https://anialerts.com/link/d6ff5b6dc8a6fa030cc1455dd86a1a3a",
-   "slug": "588775"
+   "slug": "588775",
+   "keywords": [
+    "Department performance",
+    "Privacy and data",
+    "Statistics",
+    "Waiting times"
+   ]
   },
   {
    "ids": [
@@ -586,7 +735,11 @@
    "why": "The policy tells people how the department uses their personal information.",
    "date": "2026-12-27",
    "link": "https://anialerts.com/link/20a64896d030d3233e04df1401b86737",
-   "slug": "588524"
+   "slug": "588524",
+   "keywords": [
+    "Privacy and data",
+    "AI and automated decisions"
+   ]
   },
   {
    "ids": [
@@ -601,7 +754,11 @@
    "why": "One of the new entries lists a $1.6m Fair Work penalty, and the other $265,000.",
    "date": "2026-12-27",
    "link": "https://anialerts.com/link/a711c410feb6d1685467f2abdb72f4ff",
-   "slug": "588784"
+   "slug": "588784",
+   "keywords": [
+    "Visas and migration",
+    "Jobs and employment"
+   ]
   },
   {
    "ids": [
@@ -624,7 +781,11 @@
    "why": "It is charged per person on graduate visas, on top of the usual fee.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/c8ef9dfeedd7b15bcadd5e02119661e1",
-   "slug": "590265"
+   "slug": "590265",
+   "keywords": [
+    "Visas and migration",
+    "Fees and prices"
+   ]
   },
   {
    "ids": [
@@ -639,7 +800,11 @@
    "why": "Exceptions cover PhD graduates, some Pacific and ASEAN nationals, and newborn children.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/bab103b52b0177eb57446b0288c5eb17",
-   "slug": "590195"
+   "slug": "590195",
+   "keywords": [
+    "Visas and migration",
+    "New rules"
+   ]
   },
   {
    "ids": [
@@ -690,7 +855,11 @@
    "why": "Points decide who is invited to apply for skilled visas.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/f78ac89aa0330d12d57c21f40b4eff2f",
-   "slug": "590169"
+   "slug": "590169",
+   "keywords": [
+    "Visas and migration",
+    "New rules"
+   ]
   },
   {
    "ids": [
@@ -706,7 +875,12 @@
    "why": "It guides decisions to refuse or cancel visas, or to reverse a cancellation.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/79c98c03bb14380fb571b6fb78291f2d",
-   "slug": "589780"
+   "slug": "589780",
+   "keywords": [
+    "Visas and migration",
+    "Family and sexual violence",
+    "New rules"
+   ]
   },
   {
    "ids": [
@@ -721,7 +895,11 @@
    "why": "Applicants now wait less than half as long as they did in August.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/bcdc1cfcf2fca6d8a9e62847f65d3c3b",
-   "slug": "589660"
+   "slug": "589660",
+   "keywords": [
+    "Visas and migration",
+    "Waiting times"
+   ]
   },
   {
    "ids": [
@@ -736,7 +914,11 @@
    "why": "The page is for people seeking protection who need information in their own language.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/8c883adbc9e37168f5586479bad665cf",
-   "slug": "589354"
+   "slug": "589354",
+   "keywords": [
+    "Asylum and refugees",
+    "Information removed"
+   ]
   },
   {
    "ids": [
@@ -753,7 +935,12 @@
    "why": "They let the tenders continue while any complaints are considered.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/cdc5edeb6bad18b88df51e72f5635979",
-   "slug": "590176"
+   "slug": "590176",
+   "keywords": [
+    "Visas and migration",
+    "Borders and customs",
+    "Contracts and tenders"
+   ]
   },
   {
    "ids": [
@@ -789,7 +976,11 @@
    "why": "The code would cover the security of devices at the edge of a network.",
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/2d412a936a923e0670357a6c4c090c5e",
-   "slug": "590504"
+   "slug": "590504",
+   "keywords": [
+    "Reviews and consultations",
+    "Cyber security"
+   ]
   },
   {
    "ids": [
@@ -867,7 +1058,12 @@
    "why": "The committee examined offshore processing and resettlement arrangements.",
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/21193c0646f43516190ddac4ed05fe11",
-   "slug": "590511"
+   "slug": "590511",
+   "keywords": [
+    "Asylum and refugees",
+    "Detention and offshore processing",
+    "Inquiries and responses"
+   ]
   },
   {
    "ids": [
@@ -882,7 +1078,12 @@
    "why": "The law allows for supervision and detention orders, and requires a report each year.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/6e377a9ffb468d0614cc0438df962c88",
-   "slug": "590086"
+   "slug": "590086",
+   "keywords": [
+    "Annual reports",
+    "Police and surveillance powers",
+    "Crime and justice"
+   ]
   },
   {
    "ids": [
@@ -898,7 +1099,11 @@
    "why": "The digital declaration is replacing the paper card travellers fill in on arrival.",
    "date": "2026-12-27",
    "link": "https://anialerts.com/link/4bf14157635d0df2d31db699fdffdf9d",
-   "slug": "588006"
+   "slug": "588006",
+   "keywords": [
+    "Borders and customs",
+    "Technology and digital services"
+   ]
   },
   {
    "ids": [
@@ -913,7 +1118,12 @@
    "why": "It replaced outdated text about a 2015 declaration that Ebola was over.",
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/984efdac47a9c93b19c331b580f4cd8b",
-   "slug": "590474"
+   "slug": "590474",
+   "keywords": [
+    "Borders and customs",
+    "Infectious diseases",
+    "DR Congo, Uganda and South Sudan"
+   ]
   },
   {
    "ids": [
@@ -928,7 +1138,11 @@
    "why": "",
    "date": "2026-12-27",
    "link": "https://anialerts.com/link/7eaebb5ea9402da7f81b78a4dceab8cc",
-   "slug": "588668"
+   "slug": "588668",
+   "keywords": [
+    "Reviews and consultations",
+    "Banking and payments"
+   ]
   },
   {
    "ids": [
@@ -943,7 +1157,11 @@
    "why": "A permanent program is expected to start in early 2027.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/b702bd5ae17fb05bfa45e755d9ac9966",
-   "slug": "589823"
+   "slug": "589823",
+   "keywords": [
+    "Visas and migration",
+    "Asylum and refugees"
+   ]
   },
   {
    "ids": [
@@ -958,7 +1176,14 @@
    "why": "It is one of three groups bidding to run the city's trains.",
    "date": "2026-12-26",
    "link": "https://anialerts.com/link/65fe6300cfed5ee067010b6f28a63bce",
-   "slug": "587736"
+   "slug": "587736",
+   "keywords": [
+    "Public transport",
+    "Contracts and tenders",
+    "Go-Ahead",
+    "Kinetic",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -973,7 +1198,12 @@
    "why": "Its work moved to the Justice department. Two commissioners are also no longer listed.",
    "date": "2026-12-26",
    "link": "https://anialerts.com/link/1fa87497f9fb5d15a3ea1c86539f8ab6",
-   "slug": "587664"
+   "slug": "587664",
+   "keywords": [
+    "Department restructures",
+    "Food and alcohol",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -988,7 +1218,13 @@
    "why": "The page does not say whether the commission itself has changed.",
    "date": "2026-12-25",
    "link": "https://anialerts.com/link/0631239c64521cc9cd01034395042c50",
-   "slug": "587602"
+   "slug": "587602",
+   "keywords": [
+    "Multicultural communities",
+    "Information removed",
+    "Renamed or reworded",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -1003,7 +1239,12 @@
    "why": "That takes the final two years of school out of the program.",
    "date": "2026-12-26",
    "link": "https://anialerts.com/link/76862750a2218ab5b21180dea894523b",
-   "slug": "587626"
+   "slug": "587626",
+   "keywords": [
+    "Schools and education",
+    "Children and young people",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -1018,7 +1259,12 @@
    "why": "The page helps people prepare to claim emergency relief, and it changed during fire season.",
    "date": "2026-12-26",
    "link": "https://anialerts.com/link/72e21dec1fb77ba9a86ae98e266bccc8",
-   "slug": "587759"
+   "slug": "587759",
+   "keywords": [
+    "Emergencies and disasters",
+    "Information removed",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -1040,7 +1286,12 @@
    "why": "The documents themselves may still be online.",
    "date": "2026-12-26",
    "link": "https://anialerts.com/link/efa0a32cc9035b0080f4841255d1ed2d",
-   "slug": "587681"
+   "slug": "587681",
+   "keywords": [
+    "Schools and education",
+    "Information removed",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -1055,7 +1306,13 @@
    "why": "It is at least the third Victorian department renamed since November's election.",
    "date": "2026-12-26",
    "link": "https://anialerts.com/link/dae3458dccd187f185ad40452a864c03",
-   "slug": "587665"
+   "slug": "587665",
+   "keywords": [
+    "Department restructures",
+    "Environment and energy",
+    "Renamed or reworded",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -1072,7 +1329,11 @@
    "why": "ANI last checked the page in March, so these moves happened over several months.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/3320526ff1bda5a6dd7a6b992e892312",
-   "slug": "588935"
+   "slug": "588935",
+   "keywords": [
+    "Elections and Parliament",
+    "Political parties"
+   ]
   },
   {
    "ids": [
@@ -1150,7 +1411,11 @@
    "why": "Such statements set out how an agency uses AI.",
    "date": "2026-12-27",
    "link": "https://anialerts.com/link/a930a50e28a7d1da08753d55db85c022",
-   "slug": "588846"
+   "slug": "588846",
+   "keywords": [
+    "Annual reports",
+    "AI and automated decisions"
+   ]
   },
   {
    "ids": [
@@ -1165,7 +1430,11 @@
    "why": "",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/4441e0422120455ed3010608b028ba80",
-   "slug": "589271"
+   "slug": "589271",
+   "keywords": [
+    "Annual reports",
+    "Department performance"
+   ]
   },
   {
    "ids": [
@@ -1180,7 +1449,11 @@
    "why": "A new reporting method applies, so earlier years may not be comparable.",
    "date": "2026-12-27",
    "link": "https://anialerts.com/link/8dd6ffe31861688c28aeea8732100058",
-   "slug": "588486"
+   "slug": "588486",
+   "keywords": [
+    "Government spending",
+    "Legal services"
+   ]
   },
   {
    "ids": [
@@ -1195,7 +1468,11 @@
    "why": "It asks the regulator to support vulnerable people while limiting red tape.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/f872eb7b5591e3a82a334c436d8ef79c",
-   "slug": "589263"
+   "slug": "589263",
+   "keywords": [
+    "Statements of expectations",
+    "Companies and insolvency"
+   ]
   },
   {
    "ids": [
@@ -1210,7 +1487,12 @@
    "why": "They say any effect of the Middle East conflict had yet to show up.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/3903f5e7b89db7ad743adfccff7959b6",
-   "slug": "589269"
+   "slug": "589269",
+   "keywords": [
+    "Companies and insolvency",
+    "Housing and construction",
+    "FOI"
+   ]
   },
   {
    "ids": [
@@ -1225,7 +1507,11 @@
    "why": "It covers employees, office holders and contractors.",
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/05725ca6fbf8380fcbb63580bfcb28b2",
-   "slug": "590420"
+   "slug": "590420",
+   "keywords": [
+    "Integrity and disclosures",
+    "FOI"
+   ]
   },
   {
    "ids": [
@@ -1240,7 +1526,11 @@
    "why": "",
    "date": "2026-12-27",
    "link": "https://anialerts.com/link/001ef30264af1048488867deee120a44",
-   "slug": "588501"
+   "slug": "588501",
+   "keywords": [
+    "Public service staff",
+    "Workplace culture and behaviour"
+   ]
   },
   {
    "ids": [
@@ -1256,7 +1546,12 @@
    "why": "The talks cover critical minerals, energy security and supply chains. The agreement is not binding.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/c749c2a434cfbb2b453eb61bd0da7b3e",
-   "slug": "589258"
+   "slug": "589258",
+   "keywords": [
+    "Foreign relations",
+    "Economy and cost of living",
+    "Japan"
+   ]
   },
   {
    "ids": [
@@ -1274,7 +1569,11 @@
    "why": "Senior executives must stay across their area's data themselves.",
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/eb3e555c0256ba66e309e9d83e8dedc0",
-   "slug": "590520"
+   "slug": "590520",
+   "keywords": [
+    "Public service staff",
+    "Privacy and data"
+   ]
   },
   {
    "ids": [
@@ -1297,7 +1596,12 @@
    "why": "Existing priorities mostly stay, with partner applicants already in Australia still favoured.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/830dc64a7c5855d4b64aeb1d8bc0183b",
-   "slug": "590207"
+   "slug": "590207",
+   "keywords": [
+    "Visas and migration",
+    "New rules",
+    "Waiting times"
+   ]
   },
   {
    "ids": [
@@ -1313,7 +1617,12 @@
    "why": "Receipts fall because 70% of places go to people already in Australia.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/4dfe0fb20ba6a13faa679c63558563f0",
-   "slug": "590138"
+   "slug": "590138",
+   "keywords": [
+    "Visas and migration",
+    "Government spending",
+    "FOI"
+   ]
   },
   {
    "ids": [
@@ -1328,7 +1637,11 @@
    "why": "It aims to replace outdated systems and make use of AI.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/619398141fbe472bb17bffeea1cf26c7",
-   "slug": "590128"
+   "slug": "590128",
+   "keywords": [
+    "Technology and digital services",
+    "FOI"
+   ]
   },
   {
    "ids": [
@@ -1343,7 +1656,11 @@
    "why": "It bars using placement as punishment, and says children are detained only as a last resort.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/efd3f48a5743e84db33b3ae3907561a1",
-   "slug": "590145"
+   "slug": "590145",
+   "keywords": [
+    "Detention and offshore processing",
+    "FOI"
+   ]
   },
   {
    "ids": [
@@ -1358,7 +1675,12 @@
    "why": "Officers must leave at once if the occupant refuses or withdraws consent.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/1b719d88ec219863cee92e2f71807cf0",
-   "slug": "590133"
+   "slug": "590133",
+   "keywords": [
+    "Borders and customs",
+    "Police and surveillance powers",
+    "FOI"
+   ]
   },
   {
    "ids": [
@@ -1373,7 +1695,13 @@
    "why": "The refusal rate is up by more than three-quarters since 2019-20, when it was 22.76%.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/a897dc52ed1c741209d34736a9b9721a",
-   "slug": "590109"
+   "slug": "590109",
+   "keywords": [
+    "Visas and migration",
+    "FOI",
+    "Statistics",
+    "Morocco"
+   ]
   },
   {
    "ids": [
@@ -1388,7 +1716,14 @@
    "why": "July 2026 had the most applications of any month shown, with 4,364.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/2e5efa4c14309fbf9efbecedd48bc7c4",
-   "slug": "590110"
+   "slug": "590110",
+   "keywords": [
+    "Visas and migration",
+    "Regional and rural",
+    "FOI",
+    "Statistics",
+    "Waiting times"
+   ]
   },
   {
    "ids": [
@@ -1403,7 +1738,11 @@
    "why": "Higher caps or age limits would open working holidays to more young people from partner countries.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/3b1710f90d30e564a0448e4307604164",
-   "slug": "590136"
+   "slug": "590136",
+   "keywords": [
+    "Visas and migration",
+    "FOI"
+   ]
   },
   {
    "ids": [
@@ -1418,7 +1757,11 @@
    "why": "",
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/e401e13c86b63d8a78f5e919594cf90d",
-   "slug": "590532"
+   "slug": "590532",
+   "keywords": [
+    "Annual reports",
+    "Department performance"
+   ]
   },
   {
    "ids": [
@@ -1433,7 +1776,11 @@
    "why": "",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/901a297cd09d982ddaebf6ba4653bc39",
-   "slug": "590083"
+   "slug": "590083",
+   "keywords": [
+    "Public service staff",
+    "Workplace culture and behaviour"
+   ]
   },
   {
    "ids": [
@@ -1449,7 +1796,11 @@
    "why": "",
    "date": "2026-12-29",
    "link": "https://anialerts.com/link/25ed2cf97661f8addc269808497f2a26",
-   "slug": "590502"
+   "slug": "590502",
+   "keywords": [
+    "Public service staff",
+    "Information removed"
+   ]
   },
   {
    "ids": [
@@ -1464,7 +1815,11 @@
    "why": "It lists businesses penalised over their obligations to sponsored workers.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/c1fd6bb9cb0be7f708d1a1a70959edd6",
-   "slug": "589798"
+   "slug": "589798",
+   "keywords": [
+    "Visas and migration",
+    "Jobs and employment"
+   ]
   },
   {
    "ids": [
@@ -1483,7 +1838,12 @@
    "why": "It reflects the country's change of official name.",
    "date": "2026-12-28",
    "link": "https://anialerts.com/link/955a82dbb2a9d402bafc253e9eddd0da",
-   "slug": "589886"
+   "slug": "589886",
+   "keywords": [
+    "Foreign relations",
+    "Renamed or reworded",
+    "Nauru"
+   ]
   },
   {
    "ids": [
@@ -1498,7 +1858,11 @@
    "why": "All appointments there have been rescheduled.",
    "date": "2026-12-27",
    "link": "https://anialerts.com/link/83d55286c86d14a4be27d22ad4324d53",
-   "slug": "588125-2"
+   "slug": "588125-2",
+   "keywords": [
+    "Services offline or closed",
+    "Queensland"
+   ]
   },
   {
    "ids": [
@@ -1513,7 +1877,11 @@
    "why": "Only groups that succeeded at the expression of interest stage can apply.",
    "date": "2026-12-27",
    "link": "https://anialerts.com/link/5f9e6bec05495556e3e63c9b4e13930c",
-   "slug": "588659"
+   "slug": "588659",
+   "keywords": [
+    "Multicultural communities",
+    "Grants and funding"
+   ]
   },
   {
    "ids": [
@@ -1531,7 +1899,11 @@
    "why": "Groups can seek up to $150,000 over two years.",
    "date": "2026-12-27",
    "link": "https://anialerts.com/link/efb213c32ddb22a3c018363d93bb2fb5",
-   "slug": "588611"
+   "slug": "588611",
+   "keywords": [
+    "Multicultural communities",
+    "Grants and funding"
+   ]
   },
   {
    "ids": [
@@ -1559,7 +1931,11 @@
    "why": "",
    "date": "2026-12-27",
    "link": "https://anialerts.com/link/db9dc5db972534804599d3e823f0f81e",
-   "slug": "588613"
+   "slug": "588613",
+   "keywords": [
+    "Multicultural communities",
+    "Grants and funding"
+   ]
   },
   {
    "ids": [
@@ -1574,7 +1950,13 @@
    "why": "They were listed as relocating or closed on 14 December.",
    "date": "2026-12-25",
    "link": "https://anialerts.com/link/92dda4eba7135cfb8581dbe85030e0d4",
-   "slug": "587498"
+   "slug": "587498",
+   "keywords": [
+    "Schools and education",
+    "Information removed",
+    "Renamed or reworded",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -1589,7 +1971,11 @@
    "why": "They track the sector's homes, debt and operating results.",
    "date": "2026-12-26",
    "link": "https://anialerts.com/link/23cebf1511cbf01ed252d1615643b2c0",
-   "slug": "587757"
+   "slug": "587757",
+   "keywords": [
+    "Housing and construction",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -1604,7 +1990,11 @@
    "why": "Specialist campuses in all Victorian government schools now qualify.",
    "date": "2026-12-25",
    "link": "https://anialerts.com/link/599a94aa3ae6a74c264744bccf315f8a",
-   "slug": "587523"
+   "slug": "587523",
+   "keywords": [
+    "Schools and education",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -1619,7 +2009,12 @@
    "why": "",
    "date": "2026-12-25",
    "link": "https://anialerts.com/link/c4ec310e0d93ebf06286e51cea42e699",
-   "slug": "587460"
+   "slug": "587460",
+   "keywords": [
+    "Department restructures",
+    "Crime and justice",
+    "Victoria"
+   ]
   }
  ]
 }

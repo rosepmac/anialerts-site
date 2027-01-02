@@ -18,7 +18,12 @@
    "why": "The page changed on 30 November, two days after the state election.",
    "date": "2026-11-30",
    "link": "https://anialerts.com/link/fc694ef8289f4d61d0f69d4f6c02793b",
-   "slug": "567824"
+   "slug": "567824",
+   "keywords": [
+    "First Nations",
+    "Information removed",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -33,7 +38,13 @@
    "why": "The page shows which minister answers for each of the state's justice laws.",
    "date": "2026-12-12",
    "link": "https://anialerts.com/link/9f0ef0b78e6d7d4935d295469ade526b",
-   "slug": "578887"
+   "slug": "578887",
+   "keywords": [
+    "Ministers and portfolios",
+    "Crime and justice",
+    "Information removed",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -48,7 +59,13 @@
    "why": "It began at $14.6m in 2023, by limited tender with one supplier invited.",
    "date": "2026-12-06",
    "link": "https://anialerts.com/link/599813599fa6e7b46876310b699e6688",
-   "slug": "569111"
+   "slug": "569111",
+   "keywords": [
+    "Military equipment",
+    "Armoured vehicles",
+    "Contracts and tenders",
+    "Rheinmetall"
+   ]
   },
   {
    "ids": [
@@ -71,7 +88,13 @@
    "why": "Both were logged as administrative corrections, so AusTender's figure can depend on the day you look.",
    "date": "2026-12-15",
    "link": "https://anialerts.com/link/e9aed81d944975d5463379c89b0c9a4d",
-   "slug": "585866"
+   "slug": "585866",
+   "keywords": [
+    "Defence land and bases",
+    "Contracts and tenders",
+    "Canberra Airport",
+    "ACT"
+   ]
   },
   {
    "ids": [
@@ -86,7 +109,13 @@
    "why": "The Rheinmetall contract was originally listed at $4.12b in 2018.",
    "date": "2026-12-06",
    "link": "https://anialerts.com/link/876d34b507aa3846612115075f4c3ba0",
-   "slug": "577618"
+   "slug": "577618",
+   "keywords": [
+    "Military equipment",
+    "Armoured vehicles",
+    "Contracts and tenders",
+    "Rheinmetall"
+   ]
   },
   {
    "ids": [
@@ -101,7 +130,13 @@
    "why": "The branch doing the work is still listed under the First Peoples name.",
    "date": "2026-12-14",
    "link": "https://anialerts.com/link/ccd93e3b20fe98e2513c0c0a3d4ddbae",
-   "slug": "584115"
+   "slug": "584115",
+   "keywords": [
+    "Ministers and portfolios",
+    "First Nations",
+    "Renamed or reworded",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -121,7 +156,12 @@
    "why": "The names are changing page by page, so old and new are both in use.",
    "date": "2026-12-14",
    "link": "https://anialerts.com/link/26e107c634248278b3d150418303ca7b",
-   "slug": "584113"
+   "slug": "584113",
+   "keywords": [
+    "Department restructures",
+    "Renamed or reworded",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -140,7 +180,12 @@
    "why": "They record who met ministers, and flag registered lobbyists among them.",
    "date": "2026-12-13",
    "link": "https://anialerts.com/link/2172ea779d6041ec191a99b12323126b",
-   "slug": "583570"
+   "slug": "583570",
+   "keywords": [
+    "Integrity and disclosures",
+    "Ministers and portfolios",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -155,7 +200,18 @@
    "why": "It names each firm and the work it was hired for. Deloitte, EY, KPMG and Aurecon are among them.",
    "date": "2026-12-13",
    "link": "https://anialerts.com/link/bfba530fdfae7402090ce35207ce11b0",
-   "slug": "582825"
+   "slug": "582825",
+   "keywords": [
+    "Consultants",
+    "Government spending",
+    "KPMG",
+    "Victoria"
+   ],
+   "search": [
+    "Aurecon",
+    "Deloitte",
+    "EY"
+   ]
   },
   {
    "ids": [
@@ -170,7 +226,12 @@
    "why": "All four are small-town schools in the same corner of the state.",
    "date": "2026-12-14",
    "link": "https://anialerts.com/link/6d6daea08ebf7d53161bc84d7ea47a84",
-   "slug": "584178"
+   "slug": "584178",
+   "keywords": [
+    "Schools and education",
+    "Regional and rural",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -186,7 +247,11 @@
    "why": "A second notice sets at least 40 hours of training over three years for support coordinators.",
    "date": "2026-12-13",
    "link": "https://anialerts.com/link/40f03a5160ad60607c3ddcc80d9ae4a0",
-   "slug": "581705"
+   "slug": "581705",
+   "keywords": [
+    "Mental health",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -201,7 +266,12 @@
    "why": "The rules protect the route of a future rail tunnel, and restrict structures deeper than 15 metres.",
    "date": "2026-12-13",
    "link": "https://anialerts.com/link/d06ea3f06559fcd4537b0185d2ef7276",
-   "slug": "583421"
+   "slug": "583421",
+   "keywords": [
+    "Housing and construction",
+    "Public transport",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -216,7 +286,12 @@
    "why": "It sets priorities for Koorie learners, including workforce, languages and curriculum.",
    "date": "2026-12-13",
    "link": "https://anialerts.com/link/415d84dd76df493fa8dce15616f68571",
-   "slug": "582085"
+   "slug": "582085",
+   "keywords": [
+    "First Nations",
+    "Schools and education",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -231,7 +306,13 @@
    "why": "The same line still names the department's other example, protected disclosures.",
    "date": "2026-12-06",
    "link": "https://anialerts.com/link/3b583aa4095a8566f0800faf14e67589",
-   "slug": "568600"
+   "slug": "568600",
+   "keywords": [
+    "First Nations",
+    "Information removed",
+    "Renamed or reworded",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -246,7 +327,14 @@
    "why": "It found back-office staff numbers had already fallen since June 2025, the level the cap would use.",
    "date": "2026-11-30",
    "link": "https://anialerts.com/link/d067084fb49b0581ec59f73fa6941f4b",
-   "slug": "568379"
+   "slug": "568379",
+   "keywords": [
+    "Government spending",
+    "Public service staff",
+    "Elections and Parliament",
+    "Political parties",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -261,7 +349,13 @@
    "why": "The documents set Labor's own estimates beside Treasury's assessment of each promise.",
    "date": "2026-11-28",
    "link": "https://anialerts.com/link/56aac7912609b94532c042220bd36905",
-   "slug": "567823"
+   "slug": "567823",
+   "keywords": [
+    "Government spending",
+    "Elections and Parliament",
+    "Political parties",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -276,7 +370,11 @@
    "why": "The secretary is the department's most senior public servant.",
    "date": "2026-12-02",
    "link": "https://anialerts.com/link/a0df8cf97d632befb1a293e37a943f7b",
-   "slug": "568509"
+   "slug": "568509",
+   "keywords": [
+    "Senior appointments",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -291,7 +389,12 @@
    "why": "Even after the rise, the base services contract sits below its original $1.19b.",
    "date": "2026-12-06",
    "link": "https://anialerts.com/link/f19dfeb99804bd6832777adfd77f4aff",
-   "slug": "571962"
+   "slug": "571962",
+   "keywords": [
+    "Defence land and bases",
+    "Contracts and tenders",
+    "MSS Security"
+   ]
   },
   {
    "ids": [
@@ -306,7 +409,13 @@
    "why": "The contract covers aircraft component upgrades under the NGJ Cooperative Program.",
    "date": "2026-12-06",
    "link": "https://anialerts.com/link/44a05d37264b76741a81353ddf83ab49",
-   "slug": "573720"
+   "slug": "573720",
+   "keywords": [
+    "Military equipment",
+    "Aircraft",
+    "Contracts and tenders",
+    "Renamed or reworded"
+   ]
   },
   {
    "ids": [
@@ -321,7 +430,13 @@
    "why": "The aircraft sustainment work was awarded to Boeing Defence Australia by limited tender.",
    "date": "2026-12-06",
    "link": "https://anialerts.com/link/7d2ad726ffc55209b1b7983c048e8ba3",
-   "slug": "575495"
+   "slug": "575495",
+   "keywords": [
+    "Military equipment",
+    "Aircraft",
+    "Contracts and tenders",
+    "Boeing"
+   ]
   },
   {
    "ids": [
@@ -336,7 +451,13 @@
    "why": "The rise more than reverses a $12.6m cut made in August.",
    "date": "2026-12-06",
    "link": "https://anialerts.com/link/48c0d687aa6fe81f6ead7c7662947efa",
-   "slug": "575263"
+   "slug": "575263",
+   "keywords": [
+    "Military equipment",
+    "Aircraft",
+    "Contracts and tenders",
+    "CAE"
+   ]
   },
   {
    "ids": [
@@ -351,7 +472,12 @@
    "why": "It covers insurance for structures, property and possessions, and can be extended to 2029.",
    "date": "2026-12-06",
    "link": "https://anialerts.com/link/7aae36915506a7cdd2aeb9e52219de48",
-   "slug": "575747"
+   "slug": "575747",
+   "keywords": [
+    "Insurance and risk",
+    "Contracts and tenders",
+    "Marsh"
+   ]
   },
   {
    "ids": [
@@ -367,7 +493,13 @@
    "why": "Both cuts were logged as variations to the contract value, not as corrections.",
    "date": "2026-12-06",
    "link": "https://anialerts.com/link/9c0023167848a4fd0ce08fedffe2f302",
-   "slug": "576261"
+   "slug": "576261",
+   "keywords": [
+    "Military equipment",
+    "Naval ships",
+    "Contracts and tenders",
+    "Saab"
+   ]
   },
   {
    "ids": [
@@ -382,7 +514,13 @@
    "why": "Defence logged it as an option or extension built into the original contract.",
    "date": "2026-12-12",
    "link": "https://anialerts.com/link/7934d35543f3957fa50a68235bc0b15f",
-   "slug": "580818"
+   "slug": "580818",
+   "keywords": [
+    "Military equipment",
+    "Engineering services",
+    "Contracts and tenders",
+    "Thales"
+   ]
   },
   {
    "ids": [
@@ -397,7 +535,12 @@
    "why": "It was awarded by limited tender, with three suppliers invited.",
    "date": "2026-12-12",
    "link": "https://anialerts.com/link/fa1ab53c5a1d317b53e95411a0957b8f",
-   "slug": "580445"
+   "slug": "580445",
+   "keywords": [
+    "Engineering services",
+    "Contracts and tenders",
+    "Omni Executive"
+   ]
   },
   {
    "ids": [
@@ -413,7 +556,11 @@
    "why": "Agencies use the Management Advisory Services panel to hire consultants.",
    "date": "2026-12-06",
    "link": "https://anialerts.com/link/89289d0071367fce16f647fef847e0c2",
-   "slug": "569469"
+   "slug": "569469",
+   "keywords": [
+    "Consultants",
+    "Contracts and tenders"
+   ]
   },
   {
    "ids": [
@@ -428,7 +575,13 @@
    "why": "It aims to open up more jobs for Timorese people, at home and in Australia.",
    "date": "2026-12-13",
    "link": "https://anialerts.com/link/389215cc7a51a98d90a41e79f8e113d2",
-   "slug": "583831"
+   "slug": "583831",
+   "keywords": [
+    "Foreign relations",
+    "Jobs and employment",
+    "Contracts and tenders",
+    "Timor-Leste"
+   ]
   },
   {
    "ids": [
@@ -443,7 +596,14 @@
    "why": "It would power the Deep Space Advanced Radar Capability, at an estimated $80m to $100m.",
    "date": "2026-12-13",
    "link": "https://anialerts.com/link/e9779315e95c5b4aedd677189593eb80",
-   "slug": "581437"
+   "slug": "581437",
+   "keywords": [
+    "Defence land and bases",
+    "Environment and energy",
+    "Contracts and tenders",
+    "Western Australia",
+    "Harold E. Holt naval base"
+   ]
   },
   {
    "ids": [
@@ -458,7 +618,21 @@
    "why": "The project would replace ageing infrastructure at the WA naval communications base.",
    "date": "2026-12-13",
    "link": "https://anialerts.com/link/306d476f9517b3175d4b60f13a4fd456",
-   "slug": "581471"
+   "slug": "581471",
+   "keywords": [
+    "Defence land and bases",
+    "Housing and construction",
+    "Contracts and tenders",
+    "Western Australia",
+    "Harold E. Holt naval base"
+   ],
+   "search": [
+    "Built",
+    "CPB Contractors",
+    "Multiplex",
+    "Seymour Whyte",
+    "Sitzler"
+   ]
   },
   {
    "ids": [
@@ -473,7 +647,12 @@
    "why": "The tender covers recovering subsea equipment from the Laminaria and Corallina oil and gas fields.",
    "date": "2026-12-06",
    "link": "https://anialerts.com/link/bd11178e6063b737e1852efd9c10872a",
-   "slug": "568576"
+   "slug": "568576",
+   "keywords": [
+    "Environment and energy",
+    "Contracts and tenders",
+    "Delays"
+   ]
   },
   {
    "ids": [
@@ -488,7 +667,12 @@
    "why": "It says no commitment has been made to go to market at all.",
    "date": "2026-12-13",
    "link": "https://anialerts.com/link/d19f14c1525ae8b38717130cb50b4d68",
-   "slug": "581499"
+   "slug": "581499",
+   "keywords": [
+    "Public service staff",
+    "Jobs and employment",
+    "Contracts and tenders"
+   ]
   },
   {
    "ids": [
@@ -503,7 +687,12 @@
    "why": "It marks the change of ministers after the 28 November election.",
    "date": "2026-11-30",
    "link": "https://anialerts.com/link/1decd952c6cc11af5e74d427301100c7",
-   "slug": "567885"
+   "slug": "567885",
+   "keywords": [
+    "Ministers and portfolios",
+    "Elections and Parliament",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -518,7 +707,12 @@
    "why": "Agencies are told to keep using the 2026-27 framework for now.",
    "date": "2026-12-15",
    "link": "https://anialerts.com/link/49ce7171a1af7de47e739632a9ed4161",
-   "slug": "585710"
+   "slug": "585710",
+   "keywords": [
+    "Insurance and risk",
+    "Renamed or reworded",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -536,7 +730,12 @@
    "why": "Cladding rectification is now listed only as a service, not as building works.",
    "date": "2026-12-04",
    "link": "https://anialerts.com/link/58c281a4046fed888df62411263f9ece",
-   "slug": "568559"
+   "slug": "568559",
+   "keywords": [
+    "Housing and construction",
+    "Information removed",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -552,7 +751,12 @@
    "why": "The training is mandatory for people with a Working with Children clearance.",
    "date": "2026-12-14",
    "link": "https://anialerts.com/link/242dfd2d2401329e76740f6f697ec5ed",
-   "slug": "584180"
+   "slug": "584180",
+   "keywords": [
+    "Children and young people",
+    "Renamed or reworded",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -572,7 +776,11 @@
    "why": "The toolkit sets mandatory requirements for anyone working with or for the department.",
    "date": "2026-12-14",
    "link": "https://anialerts.com/link/693a7c1d21fd7d07050a6c7a3a28759c",
-   "slug": "584130"
+   "slug": "584130",
+   "keywords": [
+    "Children and young people",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -587,7 +795,11 @@
    "why": "Points last three years and can lead to suspensions of 24 hours to 28 days.",
    "date": "2026-12-13",
    "link": "https://anialerts.com/link/85c16683e08e97083c712162241b6d14",
-   "slug": "583033"
+   "slug": "583033",
+   "keywords": [
+    "Food and alcohol",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -603,7 +815,14 @@
    "why": "The menu lists programs kindergartens can choose from when spending this funding.",
    "date": "2026-12-15",
    "link": "https://anialerts.com/link/f8701ceed14236b556ef1952b13e35b5",
-   "slug": "585310"
+   "slug": "585310",
+   "keywords": [
+    "Grants and funding",
+    "Schools and education",
+    "Children and young people",
+    "Information removed",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -618,7 +837,17 @@
    "why": "The drought grant covered businesses in East Gippsland and Wellington shires.",
    "date": "2026-12-14",
    "link": "https://anialerts.com/link/afbd55d809c2fddc46ed89dfc3a80d94",
-   "slug": "584116"
+   "slug": "584116",
+   "keywords": [
+    "Mental health",
+    "Grants and funding",
+    "Small business",
+    "Emergencies and disasters",
+    "Victoria"
+   ],
+   "search": [
+    "Regional and rural"
+   ]
   },
   {
    "ids": [
@@ -633,7 +862,11 @@
    "why": "It puts more weight on care at home, and on conditions beyond cancer.",
    "date": "2026-12-12",
    "link": "https://anialerts.com/link/3457026cff3cefafcd12f4d438296658",
-   "slug": "579649"
+   "slug": "579649",
+   "keywords": [
+    "Cancer and palliative care",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -648,7 +881,12 @@
    "why": "Activity was still described as low. Flu notifications fell 13% in the same week.",
    "date": "2026-12-12",
    "link": "https://anialerts.com/link/2e569f2a0e0090081fd736779dbd8812",
-   "slug": "579927"
+   "slug": "579927",
+   "keywords": [
+    "Infectious diseases",
+    "Statistics",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -663,7 +901,13 @@
    "why": "",
    "date": "2026-12-12",
    "link": "https://anialerts.com/link/557a1870053a9d06de9adbffc0e1e60d",
-   "slug": "578601"
+   "slug": "578601",
+   "keywords": [
+    "Crime and justice",
+    "Children and young people",
+    "Renamed or reworded",
+    "Victoria"
+   ]
   },
   {
    "ids": [
@@ -678,7 +922,12 @@
    "why": "The notice now lists no active suppliers.",
    "date": "2026-12-06",
    "link": "https://anialerts.com/link/8d358ef20259b4025ce482df58010220",
-   "slug": "575527"
+   "slug": "575527",
+   "keywords": [
+    "Technology and digital services",
+    "Contracts and tenders",
+    "Oracle"
+   ]
   },
   {
    "ids": [
@@ -693,7 +942,14 @@
    "why": "Agencies can buy from suppliers on a standing offer on terms already agreed.",
    "date": "2026-12-06",
    "link": "https://anialerts.com/link/26d4ccc7eb10bf34e492c4184efa4acc",
-   "slug": "572025"
+   "slug": "572025",
+   "keywords": [
+    "Technology and digital services",
+    "Data centres",
+    "Contracts and tenders",
+    "Anduril",
+    "TPG"
+   ]
   },
   {
    "ids": [
@@ -710,7 +966,17 @@
    "why": "It suggests a reorganisation, though the notices don't say so.",
    "date": "2026-12-06",
    "link": "https://anialerts.com/link/c7dd5f7aefb652d97bb29a8cd189fa39",
-   "slug": "576331"
+   "slug": "576331",
+   "keywords": [
+    "Naval ships",
+    "Department restructures",
+    "Engineering services",
+    "Contracts and tenders",
+    "Saab"
+   ],
+   "search": [
+    "Military equipment"
+   ]
   },
   {
    "ids": [
@@ -728,7 +994,13 @@
    "why": "The June 2026 contracts were already past their listed end date.",
    "date": "2026-12-15",
    "link": "https://anialerts.com/link/f8698b0088a87c095f44d1d060b3e5a5",
-   "slug": "585832"
+   "slug": "585832",
+   "keywords": [
+    "Defence land and bases",
+    "Housing and construction",
+    "Contracts and tenders",
+    "Mott MacDonald"
+   ]
   }
  ]
 }
