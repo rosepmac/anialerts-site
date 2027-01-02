@@ -1,0 +1,600 @@
+{
+ "id": "2027-01-02",
+ "from": "2026-12-30",
+ "to": "2027-01-02",
+ "blurb": "A Defence study found elevated PFAS exposure risk from eating fish caught near RAAF Base Townsville. The Judge Advocate General says military discipline data has been unreliable since 2024, and Defence has given itself longer to acknowledge complaints of unacceptable behaviour.",
+ "draft": false,
+ "cards": [
+  {
+   "ids": [
+    "592188"
+   ],
+   "level": "Significant",
+   "source": "Defence",
+   "agency": "",
+   "ref": "",
+   "headline": "Study finds elevated PFAS risk in fish near Townsville base",
+   "changed": "A 2026 assessment identified elevated exposure risk for children eating more than one serve of fish monthly, and adults more than three, from four waterways.",
+   "why": "Queensland advises people not to eat seafood from the Town Common, lower Bohle River, Louisa Creek and Mundy Creek.",
+   "date": "2026-12-31",
+   "link": "https://anialerts.com/link/1e4604be87e09d67780ab7504a5fd240",
+   "page": "https://www.defence.gov.au/about/locations-property/pfas/pfas-management-sites/raaf-base-townsville",
+   "slug": "592188"
+  },
+  {
+   "ids": [
+    "592153"
+   ],
+   "level": "Significant",
+   "source": "Defence",
+   "agency": "",
+   "ref": "",
+   "headline": "Defence discipline data unreliable since 2024, Judge Advocate General says",
+   "changed": "The 2025 report on the military discipline system was added. It says only 2014 to 2023 data on summary authority proceedings is reliable.",
+   "why": "It blames a case system introduced in May 2024, with problems unlikely to be resolved within 2026.",
+   "date": "2026-12-31",
+   "link": "https://anialerts.com/link/9215329b929e0587de3d617c4f95a730",
+   "page": "https://www.defence.gov.au/about/accessing-information/defence-force-discipline-reports",
+   "slug": "592153"
+  },
+  {
+   "ids": [
+    "592143"
+   ],
+   "level": "Significant",
+   "source": "Defence",
+   "agency": "",
+   "ref": "",
+   "headline": "Defence allows longer to acknowledge unacceptable behaviour complaints",
+   "changed": "Complaints will be acknowledged within five business days. The page previously said within 24 hours.",
+   "why": "Unacceptable behaviour includes bullying, harassment and sexual violence. In 2025-26, 37.9% of personnel said they had experienced it.",
+   "date": "2026-12-31",
+   "link": "https://anialerts.com/link/bf754f0268e2317bda3096509e307310",
+   "page": "https://www.defence.gov.au/about/complaints-incident-reporting/unacceptable-behaviour",
+   "slug": "592143"
+  },
+  {
+   "ids": [
+    "591983",
+    "591981",
+    "592710",
+    "592301",
+    "591977",
+    "592740",
+    "592718",
+    "592291",
+    "592072",
+    "591999",
+    "591922"
+   ],
+   "level": "Notable",
+   "source": "Defence",
+   "agency": "",
+   "ref": "",
+   "headline": "Defence closes online complaint forms until 4 January",
+   "changed": "Forms for reporting fraud, unacceptable behaviour and IT vulnerabilities, and for Afghanistan compensation claims, say they will reopen on 4 January 2027.",
+   "why": "Email or postal contacts remain on the fraud, unacceptable behaviour and compensation pages.",
+   "date": "2026-12-31",
+   "link": "https://anialerts.com/link/ad69337b2fc58c26f96d2595c4469f4d",
+   "page": "https://www.defence.gov.au/about/governance/fraud-risk-management/fraud-corruption-complaint-form",
+   "slug": "591983"
+  },
+  {
+   "ids": [
+    "592215",
+    "592160"
+   ],
+   "level": "Notable",
+   "source": "Defence",
+   "agency": "",
+   "ref": "CASG/LSD/RFT/54755/1",
+   "headline": "Camp equipment tender shielded from suspension during complaints",
+   "changed": "A certificate dated 30 October 2026 says the deployable camp and logistics infrastructure tender will not be suspended while complaints or injunction applications are considered.",
+   "why": "Defence says a suspension would likely cause unrecoverable delays and hold up a priority capability.",
+   "date": "2026-12-31",
+   "link": "https://anialerts.com/link/b4a49cd2ce51a328bf29ae978111a099",
+   "page": "https://www.defence.gov.au/sites/default/files/2026-06/CASG-Public-Interest-Certificate.pdf",
+   "slug": "592215"
+  },
+  {
+   "ids": [
+    "592155"
+   ],
+   "level": "Notable",
+   "source": "Defence",
+   "agency": "",
+   "ref": "",
+   "headline": "Two senior military legal posts now listed as vacant",
+   "changed": "The Chief Judge Advocate and Deputy Judge Advocate General (Air Force) positions are now shown as vacant. Both were filled in early November.",
+   "why": "Both are statutory positions under the Defence Force Discipline Act, which governs military discipline.",
+   "date": "2026-12-31",
+   "link": "https://anialerts.com/link/a166f89803004f16c61dca9d5c809efc",
+   "page": "https://www.defence.gov.au/about/accessing-information/statutory-appointments",
+   "slug": "592155"
+  },
+  {
+   "ids": [
+    "592154",
+    "591905"
+   ],
+   "level": "Notable",
+   "source": "Defence",
+   "agency": "",
+   "ref": "FOI release",
+   "headline": "Defence adds more than 50 releases to its FOI log",
+   "changed": "Entries dated from 20 October include Senate Estimates briefings, Hunter class frigate weight, special forces recruitment and the departmental secretary's diary.",
+   "why": "Most of the released documents can be downloaded from the log.",
+   "date": "2026-12-31",
+   "link": "https://anialerts.com/link/1461a918f83ed152832b138621a87acd",
+   "page": "https://www.defence.gov.au/about/accessing-information/freedom-information-disclosure-log",
+   "slug": "592154"
+  },
+  {
+   "ids": [
+    "592743",
+    "592353",
+    "592356",
+    "592354",
+    "592373",
+    "592372",
+    "592375",
+    "592370",
+    "592358",
+    "592359",
+    "592376",
+    "592357",
+    "592374",
+    "592360",
+    "592355",
+    "592352"
+   ],
+   "level": "Notable",
+   "source": "Defence",
+   "agency": "",
+   "ref": "",
+   "headline": "Victoria Barracks and Point Cook to stay publicly owned",
+   "changed": "Defence's estate page now says Victoria Barracks in Sydney and Melbourne, Fort Queenscliff and Point Cook will remain in public hands after Defence leaves.",
+   "why": "Defence says the divestment process will include conditions to open the sites to the community and allow appropriate commercial use.",
+   "date": "2027-01-01",
+   "link": "https://anialerts.com/link/cc61f277170de8cd8237e1aee5507c4e",
+   "page": "https://www.defence.gov.au/about/locations-property/delivering-future-estate/about-divestment-program",
+   "slug": "592743"
+  },
+  {
+   "ids": [
+    "592057",
+    "592055",
+    "592054",
+    "592053",
+    "592052",
+    "592051",
+    "592049",
+    "592047"
+   ],
+   "level": "Notable",
+   "source": "Defence",
+   "agency": "",
+   "ref": "",
+   "headline": "Tasmanian Defence site sale sessions postponed to early 2027",
+   "changed": "Community information sessions on eight sites, scheduled for 7 and 8 December 2026, have been postponed. No new dates are listed.",
+   "why": "The sessions cover planned divestments including Stony Head, Buckland and DSTG Scottsdale.",
+   "date": "2026-12-31",
+   "link": "https://anialerts.com/link/286af83d18861a1a11b7e53d9d4ae57e",
+   "page": "https://www.defence.gov.au/about/locations-property/delivering-future-estate/devonport-training-ship-sheean",
+   "slug": "592057"
+  },
+  {
+   "ids": [
+    "591920",
+    "591998",
+    "591994",
+    "591992"
+   ],
+   "level": "Notable",
+   "source": "Defence",
+   "agency": "",
+   "ref": "",
+   "headline": "Defence retires Essential Eight questionnaire for industry security program",
+   "changed": "From 4 December 2026, members and applicants no longer complete the Essential Eight questionnaire. They answer questions about systems handling Defence information instead.",
+   "why": "The page previously required all members to meet the full Essential Eight at Maturity Level 2.",
+   "date": "2026-12-31",
+   "link": "https://anialerts.com/link/6b55483fd22b1ea8ecbbc5733fe9c3e6",
+   "page": "https://www.defence.gov.au/business-industry/industry-governance/industry-regulators/defence-industry-security-program/cyber-assurance",
+   "slug": "591920"
+  },
+  {
+   "ids": [
+    "592190"
+   ],
+   "level": "Notable",
+   "source": "Defence",
+   "agency": "",
+   "ref": "",
+   "headline": "Lake Windermere no longer a Jervis Bay drinking water source",
+   "changed": "The page says the Jervis Bay Territory pipeline now connects to the Shoalhaven network, and the Infrastructure department has stopped monitoring PFAS in the lake.",
+   "why": "The lake is near a Defence site where PFAS contamination is being managed.",
+   "date": "2026-12-31",
+   "link": "https://anialerts.com/link/ff147409a922120170e81c6780ee5fbd",
+   "page": "https://www.defence.gov.au/about/locations-property/pfas/pfas-management-sites/jervis-bay-range-facility",
+   "slug": "592190"
+  },
+  {
+   "ids": [
+    "592157"
+   ],
+   "level": "Notable",
+   "source": "Defence",
+   "agency": "",
+   "ref": "",
+   "headline": "Defence publishes special purpose flights for April to June 2026",
+   "changed": "The schedule lists hours and costs for flights used by the Prime Minister, Governor-General and ministers. A 2025 election supplement was also added.",
+   "why": "The Prime Minister's flights cost $668,757 over the three months, according to the schedule.",
+   "date": "2026-12-31",
+   "link": "https://anialerts.com/link/92d1724c9ea03b46403cdf0f5894a4fc",
+   "page": "https://www.defence.gov.au/about/accessing-information/special-purpose-flights",
+   "slug": "592157"
+  },
+  {
+   "ids": [
+    "592152"
+   ],
+   "level": "Notable",
+   "source": "Defence",
+   "agency": "",
+   "ref": "",
+   "headline": "Defence changes ADF Census date to May 2027",
+   "changed": "The next ADF Census is listed for 3 May 2027. The page previously said 27 May 2026.",
+   "why": "Previous census reports on the page are for 2015, 2019 and 2023.",
+   "date": "2026-12-31",
+   "link": "https://anialerts.com/link/0a2e62b898dbcab94076b9f95cbed0ad",
+   "page": "https://www.defence.gov.au/about/accessing-information/defence-census",
+   "slug": "592152"
+  },
+  {
+   "ids": [
+    "591927",
+    "592006"
+   ],
+   "level": "Notable",
+   "source": "Defence",
+   "agency": "",
+   "ref": "",
+   "headline": "Defence updates patrol vessel page to six ships, not 12",
+   "changed": "The project page now describes six Arafura class vessels. The previous version listed 12 and was marked current as at July 2019.",
+   "why": "The removed timetable forecast delivery of the first vessel in late 2021.",
+   "date": "2026-12-31",
+   "link": "https://anialerts.com/link/c6129f8de7924a8cb27653c69c1d8bde",
+   "page": "https://www.defence.gov.au/defence-activities/projects/offshore-patrol-vessels",
+   "slug": "591927"
+  },
+  {
+   "ids": [
+    "592089"
+   ],
+   "level": "Notable",
+   "source": "Defence",
+   "agency": "",
+   "ref": "",
+   "headline": "Defence publishes strategy to prevent workplace sexual violence",
+   "changed": "The strategy, launched on 26 November 2026, was added alongside new naval shipbuilding and guided weapons plans.",
+   "why": "It responds to a recommendation of the Royal Commission into Defence and Veteran Suicide.",
+   "date": "2026-12-31",
+   "link": "https://anialerts.com/link/c8b4d8746bcb909d02dea7e827f83203",
+   "page": "https://www.defence.gov.au/about/strategic-planning",
+   "slug": "592089"
+  },
+  {
+   "ids": [
+    "591909",
+    "592738",
+    "592123"
+   ],
+   "level": "Notable",
+   "source": "Defence",
+   "agency": "",
+   "ref": "",
+   "headline": "New National Armaments Director and guided weapons head listed",
+   "changed": "Kellie Parker replaced Nadine Williams in November 2026. Rear Admiral Nigel Smith is acting head of guided weapons and explosive ordnance.",
+   "why": "Nadine Williams had been listed as appointed on 1 July 2026.",
+   "date": "2026-12-31",
+   "link": "https://anialerts.com/link/a09f02943447b10be0efadac3f0508e0",
+   "page": "https://www.defence.gov.au/about/who-we-are/leaders",
+   "slug": "591909"
+  },
+  {
+   "ids": [
+    "592749"
+   ],
+   "level": "Notable",
+   "source": "Defence",
+   "agency": "",
+   "ref": "",
+   "headline": "MRH-90 crash inquiry report released, Defence page updated",
+   "changed": "The page now says the Inspector-General's report was publicly released on 30 November 2026. It previously said Defence was considering the report.",
+   "why": "The report examines the July 2023 crash near Lindeman Island that killed four soldiers.",
+   "date": "2027-01-01",
+   "link": "https://anialerts.com/link/b754bc968c615896e0beda9362db7836",
+   "page": "https://www.defence.gov.au/about/reviews-inquiries/mrh-90-helicopter-accident",
+   "slug": "592749"
+  },
+  {
+   "ids": [
+    "592628"
+   ],
+   "level": "Notable",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Chronic disease grants draw more than 500 applications",
+   "changed": "Round one closed on 17 June 2026. Agreements start from December 2026, and applicants will not receive individual feedback.",
+   "why": "The government has committed $148.2m over four years to the grants program.",
+   "date": "2027-01-01",
+   "link": "https://anialerts.com/link/4a4d6fe4a0f9013dc20b778c72fab4c5",
+   "page": "https://www.health.gov.au/topics/chronic-conditions/chronic-conditions-prevention-and-integrated-care-grants-program",
+   "slug": "592628"
+  },
+  {
+   "ids": [
+    "593185"
+   ],
+   "level": "Notable",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Health publishes standing disclosure for airline memberships",
+   "changed": "The October 2026 report joined the gifts register on 23 December. Gifts reported from July to September were also added.",
+   "why": "Health says it covers airline lounge and membership benefits officials received for official travel.",
+   "date": "2027-01-01",
+   "link": "https://anialerts.com/link/9ed0a591254d77add45915f54e4e55a7",
+   "page": "https://www.health.gov.au/resources/collections/reportable-gifts-received",
+   "slug": "593185"
+  },
+  {
+   "ids": [
+    "591683"
+   ],
+   "level": "Notable",
+   "source": "Treasury",
+   "agency": "",
+   "ref": "",
+   "headline": "Treasury wellbeing report finds some social cohesion measures weakening",
+   "changed": "The 2026 Measuring What Matters Statement, dated 4 December, lists mental health, cost of living pressures and weakening social cohesion measures as challenges.",
+   "why": "It also points to high life expectancy, resilient labour markets and progress towards clean energy.",
+   "date": "2026-12-31",
+   "link": "https://anialerts.com/link/80e8caf97de63f34f95cbb36762af4cd",
+   "page": "https://treasury.gov.au/publication?page=1",
+   "slug": "591683"
+  },
+  {
+   "ids": [
+    "591915"
+   ],
+   "level": "Changed",
+   "source": "Defence",
+   "agency": "",
+   "ref": "",
+   "headline": "Defence cuts supplier payment time from 30 to 20 days",
+   "changed": "The page now says Defence must pay within 20 calendar days of receiving goods, services or a correct invoice, whichever is later.",
+   "why": "The page now cites the Commonwealth policy on paying suppliers on time or paying interest.",
+   "date": "2026-12-31",
+   "link": "https://anialerts.com/link/fe8c8e6ea3fde3941551a7ca42753300",
+   "page": "https://www.defence.gov.au/about/governance/accounts-payable",
+   "slug": "591915"
+  },
+  {
+   "ids": [
+    "592183",
+    "592754",
+    "591950"
+   ],
+   "level": "Changed",
+   "source": "Defence",
+   "agency": "",
+   "ref": "",
+   "headline": "Defence moves discharge review process to new page",
+   "changed": "Reviews cover members who were medically unfit, could have separated for another reason, or whose service ended because of discriminatory policy.",
+   "why": "The Defence Regulations 2026 took effect in September.",
+   "date": "2026-12-31",
+   "link": "https://anialerts.com/link/078b6abde839778b8d5e8a5de01e96bd",
+   "page": "https://www.defence.gov.au/adf-members-families/military-life-cycle/transition/transition-support-members/financial-support",
+   "slug": "592183"
+  },
+  {
+   "ids": [
+    "592367",
+    "591900"
+   ],
+   "level": "Changed",
+   "source": "Defence",
+   "agency": "",
+   "ref": "",
+   "headline": "Defence industry grants get new guidelines and priorities",
+   "changed": "Guidelines that took effect on 3 November 2026 prioritise applications using a Grow, Guide and Monitor framework.",
+   "why": "The program provides about $250m and has been extended to 2029-30.",
+   "date": "2026-12-31",
+   "link": "https://anialerts.com/link/a67daf1d7fdb67a9545838484f9c6390",
+   "page": "https://www.defence.gov.au/sites/default/files/2025-05/FactSheetDefenceIndustryDevelopmentGrants.pdf",
+   "slug": "592367"
+  },
+  {
+   "ids": [
+    "592122"
+   ],
+   "level": "Changed",
+   "source": "Defence",
+   "agency": "",
+   "ref": "",
+   "headline": "Defence supply chain program passes $2.86b in contracts",
+   "changed": "The total rose from more than $2.35b and 307 suppliers in October 2025 to more than $2.86b and 370 suppliers.",
+   "why": "Defence says the program gives Australian businesses greater access to export markets.",
+   "date": "2026-12-31",
+   "link": "https://anialerts.com/link/b8a3301232e92d746c6b2b2b8d971bf2",
+   "page": "https://www.defence.gov.au/business-industry/industry-capability-programs/global-supply-chain-program",
+   "slug": "592122"
+  },
+  {
+   "ids": [
+    "592697"
+   ],
+   "level": "Changed",
+   "source": "Defence",
+   "agency": "",
+   "ref": "",
+   "headline": "Defence partners need written approval before claiming job support",
+   "changed": "Partners of ADF members must now have written approval before using services they want reimbursed. The page previously required only registration.",
+   "why": "The program reimburses up to $1,500 a financial year for costs such as career coaching, licences and training.",
+   "date": "2027-01-01",
+   "link": "https://anialerts.com/link/d6496eb9d80edaec1bffcc3628f6b094",
+   "page": "https://www.defence.gov.au/adf-members-families/family-programs-local-services/support-families/partner-employment-assistance-program",
+   "slug": "592697"
+  },
+  {
+   "ids": [
+    "592150"
+   ],
+   "level": "Changed",
+   "source": "Defence",
+   "agency": "",
+   "ref": "",
+   "headline": "Almost four in ten Defence personnel experienced unacceptable behaviour",
+   "changed": "The 2025-26 annual report says 37.9% experienced at least one form in the past 12 months, down from 38.8% a year earlier.",
+   "why": "Defence's target is that no personnel experience it.",
+   "date": "2026-12-31",
+   "link": "https://anialerts.com/link/893996d483024709e5d9e67a77a4030d",
+   "page": "https://www.defence.gov.au/about/accessing-information/annual-reports",
+   "slug": "592150"
+  },
+  {
+   "ids": [
+    "592152",
+    "592156"
+   ],
+   "level": "Changed",
+   "source": "Defence",
+   "agency": "",
+   "ref": "",
+   "headline": "Defence staff census shows 12% experienced bullying or harassment",
+   "changed": "The 2026 census of Defence public servants was added. The result rose one point, and 49% of those affected did not report it.",
+   "why": "The census had 13,421 responses from Defence, a 64% response rate.",
+   "date": "2026-12-31",
+   "link": "https://anialerts.com/link/0a2e62b898dbcab94076b9f95cbed0ad",
+   "page": "https://www.defence.gov.au/about/accessing-information/defence-census",
+   "slug": "592152-2"
+  },
+  {
+   "ids": [
+    "592078"
+   ],
+   "level": "Changed",
+   "source": "Defence",
+   "agency": "",
+   "ref": "",
+   "headline": "Ghost Shark submarine drone added to Defence sales page",
+   "changed": "Defence's strategic sales page now lists Ghost Shark, an extra-large uncrewed submarine, and BAE Systems' over-the-horizon radar.",
+   "why": "The office behind the page promotes Australian defence products to international markets.",
+   "date": "2026-12-31",
+   "link": "https://anialerts.com/link/d78e4c4c73ea126840183aae13677524",
+   "page": "https://www.defence.gov.au/business-industry/exporting/opportunities-services/defence-strategic-sales",
+   "slug": "592078"
+  },
+  {
+   "ids": [
+    "592125"
+   ],
+   "level": "Changed",
+   "source": "Defence",
+   "agency": "",
+   "ref": "",
+   "headline": "Armoured vehicle facilities project listed for Townsville barracks",
+   "changed": "Defence added the Armoured Fighting Vehicles Facilities Program at Lavarack Barracks to its infrastructure projects list.",
+   "why": "The project is pending parliamentary approval, with construction scheduled to start in mid 2027.",
+   "date": "2026-12-31",
+   "link": "https://anialerts.com/link/a19ef5b40002036d7fab1e4e0a6ce8d1",
+   "page": "https://www.defence.gov.au/about/locations-property/infrastructure-projects",
+   "slug": "592125"
+  },
+  {
+   "ids": [
+    "592621",
+    "592682"
+   ],
+   "level": "Changed",
+   "source": "Defence",
+   "agency": "",
+   "ref": "",
+   "headline": "Defence updates rules on accepting gifts and hospitality",
+   "changed": "A policy on accepting gifts, benefits and hospitality, dated 1 January 2027, was added to the governance list.",
+   "why": "Businesses dealing with Defence are asked to avoid offering gifts, benefits or hospitality to its officials.",
+   "date": "2026-12-31",
+   "link": "https://anialerts.com/link/cab0048751e65fd740a0a3e812e73d55",
+   "page": "https://www.defence.gov.au/business-industry/industry-governance?page=4",
+   "slug": "592621"
+  },
+  {
+   "ids": [
+    "592369",
+    "592277",
+    "592278"
+   ],
+   "level": "Changed",
+   "source": "Defence",
+   "agency": "",
+   "ref": "",
+   "headline": "Defence corrects Woomera permit holder numbers",
+   "changed": "Two advisory board reports now say resource permit holder counts were amended in November 2026, from 25 to 27 and 29 to 28.",
+   "why": "The notes say the changes were made to rectify an error.",
+   "date": "2026-12-31",
+   "link": "https://anialerts.com/link/508567a1df396753aedc062056665219",
+   "page": "https://www.defence.gov.au/sites/default/files/2025-05/WoomeraProhibitedAreaAdvisoryBoardDashboardReport-October2024-March2025.pdf",
+   "slug": "592369"
+  },
+  {
+   "ids": [
+    "591643"
+   ],
+   "level": "Changed",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Verbal consent for bulk billing expected to last until 2029",
+   "changed": "Updated FAQs say the transition period for verbal assignment is expected to run to 30 June 2029, subject to regulations.",
+   "why": "The transition period was due to end on 30 June 2027.",
+   "date": "2026-12-30",
+   "link": "https://anialerts.com/link/985e34728f6eff10e9288b8338d35219",
+   "page": "https://www.health.gov.au/resources/publications/assignment-of-medicare-benefits-for-bulk-billing-frequently-asked-questions",
+   "slug": "591643"
+  },
+  {
+   "ids": [
+    "593121"
+   ],
+   "level": "Changed",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Health publishes home care prices for early 2026",
+   "changed": "A national summary of Support at Home prices for January to March 2026 was added, dated 27 October.",
+   "why": "It gives price ranges for most services charged by providers.",
+   "date": "2027-01-01",
+   "link": "https://anialerts.com/link/0bb6679f6158b06a062ca5f469495b0c",
+   "page": "https://www.health.gov.au/resources/collections/support-at-home-pricing-resources",
+   "slug": "593121"
+  },
+  {
+   "ids": [
+    "593138"
+   ],
+   "level": "Changed",
+   "source": "Health",
+   "agency": "",
+   "ref": "",
+   "headline": "Medicare workforce review contact removed from Health page",
+   "changed": "The contact for the Working Better for Medicare Review team was removed from the rural health workforce contacts.",
+   "why": "The review examined how health workers are distributed across areas of need.",
+   "date": "2027-01-01",
+   "link": "https://anialerts.com/link/4b2f45b6d9cbc9fc4a6ca8c540239b8b",
+   "page": "https://www.health.gov.au/topics/rural-health-workforce/contacts",
+   "slug": "593138"
+  }
+ ]
+}
